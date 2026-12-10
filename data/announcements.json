@@ -1,6 +1,39 @@
 {
- "updated_at": "2026-12-10T14:07:23+08:00",
+ "updated_at": "2026-12-10T15:44:55+08:00",
  "items": [
+  {
+   "title": "“百万英才汇南粤”2026年秋季大型综合招聘会",
+   "url": "https://career.nankai.edu.cn/recruitment/content/type/1/id/394.html",
+   "date": "2026-12-12",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "“才聚孝感 共创未来”孝感市教育系统2027年度高层次和急需紧缺人才校园招聘-华中师范大学专场！",
+   "url": "https://career.nankai.edu.cn/recruitment/content/type/1/id/396.html",
+   "date": "2026-12-12",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "天津银行2027校园招聘",
+   "url": "https://career.nankai.edu.cn/recruitment/content/type/2/id/6342.html",
+   "date": "2026-12-11",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "央企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
   {
    "title": "江苏省2027年应届优秀大学毕业生选调县级以上机关职位（名校优生）成绩查询",
    "url": "https://rs.jshrss.jiangsu.gov.cn/index/cjcx/2027MjgYbxTXSearchInfo.html",
@@ -9,6 +42,7 @@
    "source_id": "js",
    "province": "江苏",
    "category": "选调生",
+   "track": "体制内",
    "first_seen": "2026-12-10",
    "extracted": {
     "准考证": "2026-12-07",
@@ -23,7 +57,125 @@
    "source_id": "js",
    "province": "江苏",
    "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2025年度辽宁省公安系统考试录用公务员（人民警察）资格审查（复审）公告",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/gwy_zhaokaogonggao/6203.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于2025年度辽宁省考试录用公务员笔试申论科目成绩复核结果查询的通知",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/gwy_zhaokaogonggao/6201.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10",
+   "extracted": {
+    "报名": "2025-04-13",
+    "笔试": "2025-04-13"
+   }
+  },
+  {
+   "title": "辽宁省2025年度选调应届优秀大学毕业生考试面试公告",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/gwy_zhaokaogonggao/6202.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于辽宁省2025年度选调应届优秀大学毕业生考试笔试申论科目成绩复核结果查询的通知",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/gwy_zhaokaogonggao/6199.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2025年度辽宁省公安系统考试录用公务员（人民警察）人才紧缺职位专业技能水平测试有关事项公告",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/gwy_zhaokaogonggao/6198.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2025年度辽宁省法院系统考试录用公务员面试前资格审查公告",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/gwy_zhaokaogonggao/6197.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2025年度辽宁省检察院系统考试录用公务员面试前资格审查公告",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/gwy_zhaokaogonggao/6196.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2025年辽宁省监狱戒毒系统考试录用公务员（人民警察）资格审查（复审）公告",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/gwy_zhaokaogonggao/6195.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于公布2025年度辽宁省考试录用公务员省直机关（单位）资格审查人选名单及资格审查地点的通知",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/gwy_zhaokaogonggao/6188.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于查询2025年度辽宁省考试录用公务员笔试成绩的通知",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/gwy_zhaokaogonggao/6186.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10",
+   "extracted": {
+    "笔试": "2026-04-09"
+   }
   },
   {
    "title": "中央机关及其直属机构2027年度考试录用公务员笔试温馨提醒",
@@ -33,6 +185,7 @@
    "source_id": "ha",
    "province": "河南",
    "category": "国考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -43,6 +196,7 @@
    "source_id": "ha",
    "province": "河南",
    "category": "国考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -53,6 +207,7 @@
    "source_id": "ha",
    "province": "河南",
    "category": "国考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -63,6 +218,7 @@
    "source_id": "ha",
    "province": "河南",
    "category": "国考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -73,6 +229,7 @@
    "source_id": "ha",
    "province": "河南",
    "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -83,6 +240,7 @@
    "source_id": "ha",
    "province": "河南",
    "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -93,6 +251,7 @@
    "source_id": "ha",
    "province": "河南",
    "category": "教师招聘",
+   "track": "体制内",
    "first_seen": "2026-12-10",
    "extracted": {
     "准考证": "2026-07-15",
@@ -107,46 +266,139 @@
    "source_id": "ha",
    "province": "河南",
    "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
-   "title": "2026年重庆市工程技术专业高级职称市科技研究院评委会评审通过人员公示",
-   "url": "https://rlsbj.cq.gov.cn/zwxx_182/gsxx/202612/t20261210_16721905.html",
+   "title": "关于陈志雄特种关节轴承加工技能大师工作室等3家技能大师工作室列为2013年国家级技能大师工作室建设项目的公示",
+   "url": "http://rst.fujian.gov.cn/zw/rsxx/zkpjlpy/201307/t20130710_915965.htm",
    "date": "2026-12-10",
-   "source": "重庆市人社局·人事考试",
-   "source_id": "cq",
-   "province": "重庆",
-   "category": "其他",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
-   "title": "2026年重庆市实验技术高级职称评审通过人员公示",
-   "url": "https://rlsbj.cq.gov.cn/zwxx_182/gsxx/202612/t20261210_16721897.html",
+   "title": "福建省2013年度考录公务员福建省人力资源和社会保障厅直属参公单位拟进入面试人员名单公示",
+   "url": "http://rst.fujian.gov.cn/zw/rsxx/zkpjlpy/201306/t20130603_915961.htm",
    "date": "2026-12-10",
-   "source": "重庆市人社局·人事考试",
-   "source_id": "cq",
-   "province": "重庆",
-   "category": "其他",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
-   "title": "2026年重庆市中等职业学校教师正高级职称评审通过人员公示",
-   "url": "https://rlsbj.cq.gov.cn/zwxx_182/gsxx/202612/t20261210_16721890.html",
+   "title": "大连医科大学2025年第二批公开招聘高层次人才公告",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/sydw_zhaopingonggao/6219.html",
    "date": "2026-12-10",
-   "source": "重庆市人社局·人事考试",
-   "source_id": "cq",
-   "province": "重庆",
-   "category": "教师招聘",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "高校教职",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
-   "title": "2026年重庆市中小学教师正高级职称评审通过人员公示",
-   "url": "https://rlsbj.cq.gov.cn/zwxx_182/gsxx/202612/t20261210_16721884.html",
+   "title": "辽宁工程技术大学2025年公开招聘高层次人才公告",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/sydw_zhaopingonggao/6210.html",
    "date": "2026-12-10",
-   "source": "重庆市人社局·人事考试",
-   "source_id": "cq",
-   "province": "重庆",
-   "category": "教师招聘",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "辽宁省农业科学院2025年赴高校公开招聘工作人员公告",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/sydw_zhaopingonggao/6209.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国医科大学及附属医院2025年公开招聘高层次和急需紧缺人才公告（第二批）",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/sydw_zhaopingonggao/6194.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "辽宁大学2025年面向社会公开招聘高层次和急需紧缺人才招聘公告（第二批）",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/sydw_zhaopingonggao/6187.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "辽宁省文物考古研究院2025年面向社会公开招聘高层次人才招聘公告",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/sydw_zhaopingonggao/6181.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "辽宁大学2025年面向社会公开招聘高层次和急需紧缺人才招聘公告（第一批）",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/sydw_zhaopingonggao/6180.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "辽宁省肿瘤医院2025年面向社会公开招聘高层次人才公告",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/sydw_zhaopingonggao/6179.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "辽宁省疾病预防控制中心2025年赴高校现场公开招聘面试考核的公告",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/sydw_zhaopingonggao/6172.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "辽宁石油化工大学2025年公开招聘高层次和急需紧缺人才公告（第一批）",
+   "url": "https://www.lnrsks.com/html/kaoshidongtai/sydw_zhaopingonggao/6164.html",
+   "date": "2026-12-10",
+   "source": "辽宁人事考试网（公务员/事业单位）",
+   "source_id": "ln",
+   "province": "辽宁",
+   "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -157,6 +409,429 @@
    "source_id": "gd",
    "province": "广东",
    "category": "军队文职",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年重庆市工程技术专业高级职称市科技研究院评委会评审通过人员公示",
+   "url": "https://rlsbj.cq.gov.cn/zwxx_182/gsxx/202612/t20261210_16721905.html",
+   "date": "2026-12-10",
+   "source": "重庆市人社局·人事考试",
+   "source_id": "cq",
+   "province": "重庆",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年重庆市实验技术高级职称评审通过人员公示",
+   "url": "https://rlsbj.cq.gov.cn/zwxx_182/gsxx/202612/t20261210_16721897.html",
+   "date": "2026-12-10",
+   "source": "重庆市人社局·人事考试",
+   "source_id": "cq",
+   "province": "重庆",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年重庆市中等职业学校教师正高级职称评审通过人员公示",
+   "url": "https://rlsbj.cq.gov.cn/zwxx_182/gsxx/202612/t20261210_16721890.html",
+   "date": "2026-12-10",
+   "source": "重庆市人社局·人事考试",
+   "source_id": "cq",
+   "province": "重庆",
+   "category": "教师招聘",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年重庆市中小学教师正高级职称评审通过人员公示",
+   "url": "https://rlsbj.cq.gov.cn/zwxx_182/gsxx/202612/t20261210_16721884.html",
+   "date": "2026-12-10",
+   "source": "重庆市人社局·人事考试",
+   "source_id": "cq",
+   "province": "重庆",
+   "category": "教师招聘",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "武夷学院2026年总量控制高层次人才招聘方案拟聘用人员公示（十）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202612/t20261210_7261354.htm",
+   "date": "2026-12-10",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年福建省市场监督管理局直属事业单位公开招聘高层次人才拟聘人员公示",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202612/t20261210_7261342.htm",
+   "date": "2026-12-10",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "南开大学2026年秋季校园招聘活动邀请函",
+   "url": "https://career.nankai.edu.cn/news/content/id/1949.html",
+   "date": "2026-12-10",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "“千行万业人才招聘会”全国教育行业面向2027届高校毕业生系列秋季招聘活动",
+   "url": "https://career.nankai.edu.cn/news/content/id/1993.html",
+   "date": "2026-12-10",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于南开大学招聘活动场地收费标准的公示",
+   "url": "https://career.nankai.edu.cn/news/content/id/1241.html",
+   "date": "2026-12-10",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "电商独角兽 - 掌上先机 / 慧策集团 -2027校园招聘",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120968.html",
+   "date": "2026-12-10",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "国家外汇管理局中央外汇业务中心2027年度应届生公开招聘公告",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120939.html",
+   "date": "2026-12-10",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "江西省交通投资集团有限责任公司 2027年度秋季校园招聘公告",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120967.html",
+   "date": "2026-12-10",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国人民保险集团股份有限公司博士后科研工作站 2027年博士后研究人员招收简章",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120965.html",
+   "date": "2026-12-10",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "弘康人寿保险股份有限公司2027届校园招聘简章",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120964.html",
+   "date": "2026-12-10",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "多益网络2027届校园招聘冬季补录批次开启！",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120957.html",
+   "date": "2026-12-10",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国航信2027届校园招聘",
+   "url": "https://career.nankai.edu.cn/recruitment/content/type/2/id/6340.html",
+   "date": "2026-12-10",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "群核科技日常实习生招聘",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120845.html",
+   "date": "2026-12-10",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "cohorts": [
+    "28届(实习)"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "党委办公室实习生（渤海财险总公司）",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120829.html",
+   "date": "2026-12-10",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "康佳集团—康家佳品智能电器 2024 届校园招聘",
+   "url": "https://bus.sysu.edu.cn/article/10238",
+   "date": "2026-12-10",
+   "source": "中山大学管院·企业校园招聘",
+   "source_id": "sysu_bus_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "平安银行2024届全行校园招聘",
+   "url": "https://bus.sysu.edu.cn/article/10220",
+   "date": "2026-12-10",
+   "source": "中山大学管院·企业校园招聘",
+   "source_id": "sysu_bus_career",
+   "province": "全国",
+   "category": "央企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "广州四三九九信息科技有限公司2024届秋季招聘",
+   "url": "https://bus.sysu.edu.cn/article/10218",
+   "date": "2026-12-10",
+   "source": "中山大学管院·企业校园招聘",
+   "source_id": "sysu_bus_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "国信证券2023年校园招聘",
+   "url": "https://bus.sysu.edu.cn/article/10206",
+   "date": "2026-12-10",
+   "source": "中山大学管院·企业校园招聘",
+   "source_id": "sysu_bus_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "RoboSense速腾聚创2024届校园招聘",
+   "url": "https://bus.sysu.edu.cn/article/10197",
+   "date": "2026-12-10",
+   "source": "中山大学管院·企业校园招聘",
+   "source_id": "sysu_bus_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "龙湖集团2024届商业仕官生校园招聘",
+   "url": "https://bus.sysu.edu.cn/article/10186",
+   "date": "2026-12-10",
+   "source": "中山大学管院·企业校园招聘",
+   "source_id": "sysu_bus_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "广州四三九九信息科技有限公司2024届秋招",
+   "url": "https://bus.sysu.edu.cn/article/10174",
+   "date": "2026-12-10",
+   "source": "中山大学管院·企业校园招聘",
+   "source_id": "sysu_bus_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "深圳信步科技2024校园招聘",
+   "url": "https://bus.sysu.edu.cn/article/10154",
+   "date": "2026-12-10",
+   "source": "中山大学管院·企业校园招聘",
+   "source_id": "sysu_bus_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "康冠科技2024届校园招聘",
+   "url": "https://bus.sysu.edu.cn/article/10132",
+   "date": "2026-12-10",
+   "source": "中山大学管院·企业校园招聘",
+   "source_id": "sysu_bus_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "清华大学创新领军工程博士项目2027年博士研究生招生简章",
+   "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/c37efd4f-8f49-4590-b1d5-3885af8d38a3",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "清华大学2027年招收香港、澳门、台湾地区研究生简章",
+   "url": "https://yzbm.tsinghua.edu.cn/publish/s04/s0402/detail/0a18e9a7-641a-41f7-a708-1ec3094ecba5",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "清华大学2027年招收港澳台地区博士研究生专业目录",
+   "url": "https://yzbm.tsinghua.edu.cn/publish/s04/s0403/detail/d94dee44-4e7b-426e-90d9-cd56f726ea78/2",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "清华大学2027年非全日制博士生项目招生专业目录（不断更新，创领工博已更新）",
+   "url": "https://yz.tsinghua.edu.cn/info/1024/3303.htm",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "清华大学马克思主义学院思政课骨干提升计划教育博士项目2027年博士研究生招生简章",
+   "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/410f1b12-e047-4f72-832f-3e39596f545a",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "清华大学临床医学院2027年卓越医师（非全日制）专业博士项目招生简章",
+   "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/a81f81ab-4e82-4848-96fb-cb6e515952d0",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+   "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "清华大学-中国人民银行金融研究所2027年联合培养博士研究生招生简章",
+   "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/fecc4b95-3c13-49c0-992e-31855476b7f2?yxsdm=060",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "清华大学2027年博士生（十一月）招生专业目录",
+   "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/80661158-9671-4b93-a5d8-8add7561e824",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "清华大学法学院法律领军人才（非全日制）专业博士项目2027年招生简章",
+   "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/67e4754d-efa5-4822-a05d-dd532a4cf4bb",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -168,10 +843,7 @@
    "province": "北京",
    "category": "博士后",
    "track": "高校科研",
-   "first_seen": "2026-12-10",
-   "extracted": {
-    "报名": "2027-07-01"
-   }
+   "first_seen": "2026-12-10"
   },
   {
    "title": "第三届“清华大学博士后创新创业大赛”通知",
@@ -207,7 +879,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "18 2026.11 上海交通大学2027年博士研究生招生专业目录",
+   "title": "上海交通大学2027年博士研究生招生专业目录",
    "url": "https://yzb.sjtu.edu.cn/post/3832",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -218,7 +890,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "16 2026.11 上海交通大学2027年博士研究生招生简章 （校本部）",
+   "title": "上海交通大学2027年博士研究生招生简章 （校本部）",
    "url": "https://yzb.sjtu.edu.cn/post/3826",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -229,7 +901,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "06 2026.09 上海交通大学2027年“医工交叉平台”博士研究生招生简章",
+   "title": "上海交通大学2027年“医工交叉平台”博士研究生招生简章",
    "url": "https://yzb.sjtu.edu.cn/post/3766",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -240,7 +912,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "23 2026.07 关于2026年秋季博士研究生录取通知书发放及学号查询的通知",
+   "title": "关于2026年秋季博士研究生录取通知书发放及学号查询的通知",
    "url": "https://yzb.sjtu.edu.cn/post/3755",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -251,7 +923,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "21 2026.10 2027年硕士研究生招生报名错误类型重要提示",
+   "title": "2027年硕士研究生招生报名错误类型重要提示",
    "url": "https://yzb.sjtu.edu.cn/post/3813",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -262,7 +934,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "08 2026.10 2027年全国硕士研究生招生考试上海交通大学考点网报公告 （考点代码3105）",
+   "title": "2027年全国硕士研究生招生考试上海交通大学考点网报公告 （考点代码3105）",
    "url": "https://yzb.sjtu.edu.cn/post/3795",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -273,7 +945,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "11 2025.10 研考｜上海市2026年全国硕士研究生招生考试报名确认安排及注意事项",
+   "title": "研考｜上海市2026年全国硕士研究生招生考试报名确认安排及注意事项",
    "url": "https://yzb.sjtu.edu.cn/post/3331",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -284,7 +956,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "09 2017.10 普通高等学校招生违规行为处理暂行办法",
+   "title": "普通高等学校招生违规行为处理暂行办法",
    "url": "https://yzb.sjtu.edu.cn/post/489",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -295,7 +967,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "27 2025.06 上海交通大学国家电投智慧能源创新学院2026级研究生优才夏令营报名通知",
+   "title": "上海交通大学国家电投智慧能源创新学院2026级研究生优才夏令营报名通知",
    "url": "https://yzb.sjtu.edu.cn/post/3224",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -306,7 +978,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "26 2025.06 交大安泰|2026年优才夏令营报名通知",
+   "title": "交大安泰|2026年优才夏令营报名通知",
    "url": "https://yzb.sjtu.edu.cn/post/3219",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -317,7 +989,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "26 2025.06 上海交通大学人工智能学院2026年优秀大学生夏令营报名通知",
+   "title": "上海交通大学人工智能学院2026年优秀大学生夏令营报名通知",
    "url": "https://yzb.sjtu.edu.cn/post/3218",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -328,7 +1000,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "26 2025.06 火热报名中！ | 上海交通大学农业与生物学院2026级“优才夏令营” 报名通知",
+   "title": "火热报名中！ | 上海交通大学农业与生物学院2026级“优才夏令营” 报名通知",
    "url": "https://yzb.sjtu.edu.cn/post/3217",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -339,7 +1011,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "26 2025.06 2025年上海交通大学体育系暑期学校招生选拔活动公告",
+   "title": "2025年上海交通大学体育系暑期学校招生选拔活动公告",
    "url": "https://yzb.sjtu.edu.cn/post/3215",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -350,7 +1022,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "26 2025.06 上海交通大学心理学、应用心理专业2026年全国优秀大学生招生夏令营报名通知",
+   "title": "上海交通大学心理学、应用心理专业2026年全国优秀大学生招生夏令营报名通知",
    "url": "https://yzb.sjtu.edu.cn/post/3214",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -361,7 +1033,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "26 2025.06 上海交通大学凯原法学院第十五届“卓越法律人夏令营”招生简章",
+   "title": "上海交通大学凯原法学院第十五届“卓越法律人夏令营”招生简章",
    "url": "https://yzb.sjtu.edu.cn/post/3213",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -372,7 +1044,7 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "26 2025.06 上海交通大学董浩云智能制造与服务管理研究院（中美物流研究院）2026级全日制研究生优才夏令营报名通知",
+   "title": "上海交通大学董浩云智能制造与服务管理研究院（中美物流研究院）2026级全日制研究生优才夏令营报名通知",
    "url": "https://yzb.sjtu.edu.cn/post/3212",
    "date": "2026-12-10",
    "source": "上海交通大学研究生招生网",
@@ -405,13 +1077,366 @@
    "first_seen": "2026-12-10"
   },
   {
+   "title": "清华大学教育学院2027年教育博士专业学位研究生招生简章",
+   "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/fc9bae87-8ba4-4da5-9777-53c08004b569",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "清华大学2027年博士研究生招生专业目录_推荐免试",
+   "url": "https://yzbm.tsinghua.edu.cn/publish/s01/s0103/detail/2ede1fca-d9a0-407a-9d68-3475494848b7/2",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "清华大学2027年各院系博士生招生简章（不断更新）",
+   "url": "https://yz.tsinghua.edu.cn/info/1010/3243.htm",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "清华大学2027年博士研究生招生专业目录",
+   "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "清华大学2027年博士研究生招生简章",
+   "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+   "date": "2026-12-10",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2020年中国科学技术大学“优秀大学生夏令营” 活动公告",
+   "url": "https://yz1.ustc.edu.cn/article_1052.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "大数据学院（筹）2018年推免生提前面试通知 9-20",
+   "url": "https://yz1.ustc.edu.cn/article_837.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2022年各院系博士招生综合考核安排",
+   "url": "https://yz1.ustc.edu.cn/article_1185.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国科大2022年博士学位研究生招生网上报名公告",
+   "url": "https://yz1.ustc.edu.cn/article_1151.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2022年“国家关键领域未来技术领军人才工程博士项目”招生公告",
+   "url": "https://yz1.ustc.edu.cn/article_1182.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2022年招收海外一流高校优秀本科毕业生直接攻读博士研究生公告",
+   "url": "https://yz1.ustc.edu.cn/article_1183.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2022年工程博士申请-考核制普通招考公告",
+   "url": "https://yz1.ustc.edu.cn/article_1181.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国科大各学院2022年博士研究生普通招考（申请-考核制）公告",
+   "url": "https://yz1.ustc.edu.cn/article_1153.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国科大2022年博士招生简章",
+   "url": "http://yzb2.ustc.edu.cn//zs/2022",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2021年工程博士专业学位研究生招生公告",
+   "url": "https://yz1.ustc.edu.cn/article_1123.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2021年“国家关键领域未来技术领军人才工程博士项目”招生公告",
+   "url": "https://yz1.ustc.edu.cn/article_1125.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2021年各院系博士招生综合考核安排",
+   "url": "https://yz1.ustc.edu.cn/article_1124.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2021年博士研究生“申请-考核制”普通招考工作办法",
+   "url": "https://yz1.ustc.edu.cn/article_1122.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国科大各学院2021年博士研究生普通招考（申请-考核制）公告",
+   "url": "https://yz1.ustc.edu.cn/article_1088.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国科大2021年博士学位研究生招生网上报名公告",
+   "url": "https://yz1.ustc.edu.cn/article_1085.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国科大2021博士招生简章",
+   "url": "http://yzb2.ustc.edu.cn//zs/2021",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2020年各院系博士招生综合考核安排",
+   "url": "https://yz1.ustc.edu.cn/article_1058.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2020年博士研究生“申请-考核制”公开招考工作办法",
+   "url": "https://yz1.ustc.edu.cn/article_1054.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国科学院稀土研究院博士招生公告",
+   "url": "https://yz1.ustc.edu.cn/article_1056.htm",
+   "date": "2026-12-10",
+   "source": "中国科学技术大学研究生招生（博士）",
+   "source_id": "ustc_yz",
+   "province": "安徽",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于做好2027年南京大学优秀博士硕士学位论文/实践成果评选推荐工作的通知",
+   "url": "https://grawww.nju.edu.cn/ee/f3/c905a847603/page.htm",
+   "date": "2026-12-10",
+   "source": "南京大学研究生院招生通知",
+   "source_id": "nju_yz",
+   "province": "江苏",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于2027年研究生海外访学项目拟推荐人员名单的公示",
+   "url": "https://grawww.nju.edu.cn/ee/ba/c905a847546/page.htm",
+   "date": "2026-12-10",
+   "source": "南京大学研究生院招生通知",
+   "source_id": "nju_yz",
+   "province": "江苏",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2027-28学年南京大学—香港理工大学联合培养博士研究生项目报名须知",
+   "url": "https://grawww.nju.edu.cn/ea/52/c905a846418/page.htm",
+   "date": "2026-12-10",
+   "source": "南京大学研究生院招生通知",
+   "source_id": "nju_yz",
+   "province": "江苏",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于2027春季学期研究生赴台交流项目遴选答辩的通知",
+   "url": "https://grawww.nju.edu.cn/e1/a2/c905a844194/page.htm",
+   "date": "2026-12-10",
+   "source": "南京大学研究生院招生通知",
+   "source_id": "nju_yz",
+   "province": "江苏",
+   "category": "省考",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "硕士/博士成绩查询系统",
+   "url": "https://gszs.hust.edu.cn/wsbm/ss_bscjcxxt.htm",
+   "date": "2026-12-10",
+   "source": "华中科技大学研招网（博士招生）",
+   "source_id": "hust_yz",
+   "province": "湖北",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "首都医科大学附属北京安定医院面向2027年应届毕业生（含社会人员）公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261209_4978465.html",
+   "date": "2026-12-09",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京清华长庚医院面向2027年应届毕业生（含社会人员）第一批公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261209_4978422.html",
+   "date": "2026-12-09",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "首都医科大学附属北京朝阳医院面向2027年应届毕业生（含社会人员）公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261209_4978389.html",
+   "date": "2026-12-09",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
    "title": "2026年重庆市工程技术专业高级职称市工商联评审委员会评审通过人员公示",
    "url": "https://rlsbj.cq.gov.cn/zwxx_182/gsxx/202612/t20261209_16556945.html",
    "date": "2026-12-09",
    "source": "重庆市人社局·人事考试",
    "source_id": "cq",
    "province": "重庆",
-   "category": "其他",
+   "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -421,7 +1446,8 @@
    "source": "重庆市人社局·人事考试",
    "source_id": "cq",
    "province": "重庆",
-   "category": "其他",
+   "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -431,7 +1457,8 @@
    "source": "重庆市人社局·人事考试",
    "source_id": "cq",
    "province": "重庆",
-   "category": "其他",
+   "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -441,7 +1468,41 @@
    "source": "重庆市人社局·人事考试",
    "source_id": "cq",
    "province": "重庆",
-   "category": "其他",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "陕西省2026年省级机关公开遴选和公开选调公务员笔试成绩查询",
+   "url": "https://www.sxrsks.cn/website/news_show.aspx?id=8948",
+   "date": "2026-12-09",
+   "source": "陕西人事考试网（通知公告）",
+   "source_id": "sn",
+   "province": "陕西",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2027年军队文职人员公开招考笔试陕西考区温馨提示",
+   "url": "https://www.sxrsks.cn/website/news_show.aspx?id=8946",
+   "date": "2026-12-09",
+   "source": "陕西人事考试网（通知公告）",
+   "source_id": "sn",
+   "province": "陕西",
+   "category": "军队文职",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "青海省2026年度引进高校优秀应届毕业生公示（陆续更新）",
+   "url": "http://www.qhpta.com/ncms/article_ba64914d3ea00071c9a7f152b04a2f06.shtml",
+   "date": "2026-12-09",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -453,10 +1514,7 @@
    "province": "上海",
    "category": "博士招生",
    "track": "高校科研",
-   "first_seen": "2026-12-10",
-   "extracted": {
-    "报名": "2026-12-10 至 2027-01-20"
-   }
+   "first_seen": "2026-12-10"
   },
   {
    "title": "关于做好2027年硕博连读博士研究生选拔工作的通知",
@@ -503,6 +1561,28 @@
    "first_seen": "2026-12-10"
   },
   {
+   "title": "首都医科大学附属北京友谊医院面向2027年应届毕业生（含社会人员）公开招聘公告 （第一批）",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261208_4976302.html",
+   "date": "2026-12-08",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国有研所属有研鼎盛投资发展有限公司公开招聘",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36311013/content.html",
+   "date": "2026-12-08",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
    "title": "1188中国科学院大学考点考生考场查询公告",
    "url": "https://admission.ucas.ac.cn/ShowArticle/Article/4c7e0e9f-2311-47a0-8f12-b0ec992078ac/0548bdad-40c2-4199-8a05-daf1bd4ae351",
    "date": "2026-12-08",
@@ -514,6 +1594,61 @@
    "first_seen": "2026-12-10"
   },
   {
+   "title": "首都医科大学附属北京友谊医院2026年公开招聘工作人员公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973891.html",
+   "date": "2026-12-07",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "首都医科大学附属北京中医医院2026年公开招聘公告（第四批）",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973860.html",
+   "date": "2026-12-07",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京市结核病胸部肿瘤研究所面向2027年应届毕业生（含社会人员）公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html",
+   "date": "2026-12-07",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "首都医科大学附属北京胸科医院面向2027年应届毕业生（含社会人员）公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+   "date": "2026-12-07",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于公布“巴渝工匠”杯2026年全市技工院校教职工岗位比武获奖情况的通报",
+   "url": "https://rlsbj.cq.gov.cn/zwxx_182/tzgg/202612/t20261207_16540319.html",
+   "date": "2026-12-07",
+   "source": "重庆市人社局·人事考试",
+   "source_id": "cq",
+   "province": "重庆",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
    "title": "2027年军队文职人员公开招考笔试宁夏考区温馨提示",
    "url": "https://www.nxpta.com/wxts/202612/t20261207_5112348.html",
    "date": "2026-12-07",
@@ -521,6 +1656,29 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "军队文职",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国一汽2027全球博士招聘正式启动",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36294960/content.html",
+   "date": "2026-12-07",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年青海省医疗卫生机构面向社会公开招聘医疗卫生人员拟聘用人员公示（陆...",
+   "url": "http://www.qhpta.com/ncms/article_a9abdd42182e9489b3cb2e7df8b35ee1.shtml",
+   "date": "2026-12-07",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "医疗卫生",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -531,6 +1689,18 @@
    "source_id": "gd",
    "province": "广东",
    "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "首都医科大学附属北京世纪坛医院面向2027年应届毕业生公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261204_4966614.html",
+   "date": "2026-12-04",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -541,6 +1711,51 @@
    "source_id": "gx",
    "province": "广西",
    "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "四川省监狱管理局政治部关于拟录用张蔚晨同志为公务员（人民警察）的公示",
+   "url": "https://www.scpta.com.cn/front/News/info/a8716efc789f4ebfa25adc13c916beba?t=56",
+   "date": "2026-12-04",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "首都医科大学附属北京儿童医院面向2027年应届毕业生（含社会人员）公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261203_4964848.html",
+   "date": "2026-12-03",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "首都医科大学附属北京安贞医院学科带头人招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261203_4964821.html",
+   "date": "2026-12-03",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京市平谷区卫生健康委员会所属事业单位2026年第二次公开招聘高级职称专业技术人才公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261203_4964198.html",
+   "date": "2026-12-03",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -551,6 +1766,40 @@
    "source_id": "gd",
    "province": "广东",
    "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "陕西省2026年省级机关公开遴选公开选调公务员笔试温馨提示",
+   "url": "https://www.sxrsks.cn/website/news_show.aspx?id=8941",
+   "date": "2026-12-03",
+   "source": "陕西人事考试网（通知公告）",
+   "source_id": "sn",
+   "province": "陕西",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国诚通控股集团有限公司招聘",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36273764/content.html",
+   "date": "2026-12-03",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "青海省2027年度引进高校优秀应届毕业生公告",
+   "url": "http://www.qhpta.com/ncms/article_b8e6c388c141d885be255e01a825a0ef.shtml",
+   "date": "2026-12-03",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -560,7 +1809,8 @@
    "source": "重庆市人社局·人事考试",
    "source_id": "cq",
    "province": "重庆",
-   "category": "其他",
+   "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -570,7 +1820,41 @@
    "source": "重庆市人社局·人事考试",
    "source_id": "cq",
    "province": "重庆",
-   "category": "其他",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "湖北汽车工业学院2026年第二批人才引进公告",
+   "url": "http://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202612/t20261202_6138887.shtml",
+   "date": "2026-12-02",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "湖北文理学院2026年第二批人才引进公告",
+   "url": "http://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202612/t20261202_6138883.shtml",
+   "date": "2026-12-02",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "各招生单位2027年博士研究生招生简章汇总",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/557",
+   "date": "2026-12-02",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -581,6 +1865,7 @@
    "source_id": "cq",
    "province": "重庆",
    "category": "军队文职",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -591,6 +1876,7 @@
    "source_id": "cq",
    "province": "重庆",
    "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -601,6 +1887,40 @@
    "source_id": "cq",
    "province": "重庆",
    "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年福州大学高层次教学科研人员招聘方案拟聘人选公示（十二）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202612/t20261201_7256870.htm",
+   "date": "2026-12-01",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年福州大学高层次专业技术人员招聘方案拟聘人选公示（七）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202612/t20261201_7256868.htm",
+   "date": "2026-12-01",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "陕西省2026年省级机关公开遴选和公开选调公务员笔试准考证打印",
+   "url": "https://www.sxrsks.cn/website/news_show.aspx?id=8940",
+   "date": "2026-12-01",
+   "source": "陕西人事考试网（通知公告）",
+   "source_id": "sn",
+   "province": "陕西",
+   "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -611,6 +1931,7 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "选调生",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -622,11 +1943,7 @@
    "province": "北京",
    "category": "博士招生",
    "track": "高校科研",
-   "first_seen": "2026-12-10",
-   "extracted": {
-    "报名": "2026-12-01",
-    "面试": "2027-03-27"
-   }
+   "first_seen": "2026-12-10"
   },
   {
    "title": "重庆市事业单位2026年第四季度公开招聘考试报名统计2026-11-30",
@@ -636,6 +1953,7 @@
    "source_id": "cq",
    "province": "重庆",
    "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -646,6 +1964,62 @@
    "source_id": "cq",
    "province": "重庆",
    "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年三明学院公开招聘高层次人才拟聘人员公示（十）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202611/t20261130_7256523.htm",
+   "date": "2026-11-30",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年三明学院公开招聘工作人员拟聘人员公示",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202611/t20261130_7256522.htm",
+   "date": "2026-11-30",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年莆田学院公开招聘博士高层次人才方案拟聘人员公示（九）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202611/t20261130_7256521.htm",
+   "date": "2026-11-30",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国融通集团2026年社会招聘",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36256596/content.html",
+   "date": "2026-11-30",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "四川省公安厅关于四川省公安机关2027年度公开考试录用特警专业人才专业技能测试的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/28777665f56c4137baeca9551322dfc2?t=56",
+   "date": "2026-11-28",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -656,6 +2030,7 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "选调生",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -666,6 +2041,7 @@
    "source_id": "gd",
    "province": "广东",
    "category": "国考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -676,6 +2052,7 @@
    "source_id": "gd",
    "province": "广东",
    "category": "国考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -690,6 +2067,72 @@
    "first_seen": "2026-12-10"
   },
   {
+   "title": "2026年省直事业单位（各部门）公开招聘拟聘用人员公示 （陆续更新）",
+   "url": "http://www.qhpta.com/ncms/article_9634e861573c65137f1f7693069566eb.shtml",
+   "date": "2026-11-25",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2027年鹏城国家实验室-中山大学联合培养博士研究生专项计划招生简章",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/555",
+   "date": "2026-11-25",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学2027年少数民族高层次骨干人才博士研究生招生专业",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/554",
+   "date": "2026-11-25",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中央机关及其直属机构2027年度考试录用公务员笔试海南州考区温馨提示",
+   "url": "http://www.qhpta.com/ncms/article_27ce2efb9cb4751d2eb38aaec757a744.shtml",
+   "date": "2026-11-24",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "国考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中央机关及其直属机构2027年度考试录用公务员笔试西宁市考区（二）温馨提示",
+   "url": "http://www.qhpta.com/ncms/article_e4aaf7f0f315b38e394e40d1950536db.shtml",
+   "date": "2026-11-24",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "国考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国建材集团有限公司总部招聘公告",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36238371/content.html",
+   "date": "2026-11-24",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
    "title": "2027年度考试录用公务员笔试特别提醒",
    "url": "http://jshrss.jiangsu.gov.cn/art/2026/11/23/art_57266_11863579.html",
    "date": "2026-11-23",
@@ -697,6 +2140,29 @@
    "source_id": "js",
    "province": "江苏",
    "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中央机关及其直属机构2027年度考试录用公务员（湖北考区）笔试温馨提示",
+   "url": "https://rst.hubei.gov.cn/hbrsksw/zwgk/zygg/202611/t20261123_6133056.shtml",
+   "date": "2026-11-23",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "国考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中央机关及其直属机构2027年度考试录用公务员青海考区笔试温馨提示",
+   "url": "http://www.qhpta.com/ncms/article_339777767afd924dfdffb5b13cf8cf0e.shtml",
+   "date": "2026-11-23",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "国考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -707,6 +2173,150 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "国考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "河北塞罕坝人工林生态系统国家野外科学观测研究站站长招聘公告",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/2e8a1ed052f24c9081c64255e65c8976.htm",
+   "date": "2026-11-23",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2027年大湾区大学-中山大学联合培养博士研究生专项计划招生简章",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/553",
+   "date": "2026-11-23",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2027年广州国家实验室-中山大学联合培养博士研究生专项计划招生简章",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+   "date": "2026-11-23",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学2027年招收海外高校优秀本科毕业生直接攻读博士学位招生简章",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/551",
+   "date": "2026-11-20",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "国家电网有限公司2027年第一批招聘高校毕业生公告",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36212308/content.html",
+   "date": "2026-11-19",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学2027年高校思想政治工作骨干在职攻读博士学位专项计划研究生招生简章",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/550",
+   "date": "2026-11-19",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年各市州事业单位公开招聘工作人员拟聘用人员公示（陆续更新）",
+   "url": "http://www.qhpta.com/ncms/article_a6ce7461fec486b0d2bf2a1bf3f73d08.shtml",
+   "date": "2026-11-18",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "青海理工学院2026年公开招聘博士公告 （第二批）",
+   "url": "http://www.qhpta.com/ncms/article_d95f97c3577d0789504718430308be74.shtml",
+   "date": "2026-11-18",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年山东省事业单位就业援青岗位专项公开招聘工作人员拟聘用人员公示",
+   "url": "http://www.qhpta.com/ncms/article_d3b1755e7d7999ec8ea5be13dff94815.shtml",
+   "date": "2026-11-18",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学2027年博士研究生招生网上报名通知",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/548",
+   "date": "2026-11-18",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "哈尔滨工业大学2026年第二批博士后副研究员及春雁英才计划招募公告",
+   "url": "http://today.hit.edu.cn/article/2026/11/17/133996",
+   "date": "2026-11-17",
+   "source": "哈尔滨工业大学人事处（博后/英才招聘）",
+   "source_id": "hit_hr",
+   "province": "黑龙江",
+   "category": "博士后",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学2027年博士研究生招生简章及招生学科专业目录",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/547",
+   "date": "2026-11-16",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学肿瘤防治中心公开招聘事业单位工作人员拟聘人员公示",
+   "url": "https://rcb.sysu.edu.cn/article/761",
+   "date": "2026-11-16",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "事业单位",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -717,6 +2327,241 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "选调生",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "四川省2027年度从优秀村（社区）干部、优秀工人农民、服务基层项目人员、事业编制人员、退役军人中考试录用公务员（参照管理工作人员）职位调整公告",
+   "url": "https://www.scpta.com.cn/front/News/info/79bf6b06650746b79f51119332774e0f?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2027年度四川省检察院系统公开考试录用公务员职位调整公告",
+   "url": "https://www.scpta.com.cn/front/News/info/1b368cdcaea64793b7c285218bf47d4d?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2027年度四川省监狱系统公开考试录用公务员（人民警察）职位调整公告",
+   "url": "https://www.scpta.com.cn/front/News/info/eac9ef15cbe247e88e89f733e0218ee8?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共成都市委组织部关于成都市2027年度公开考试录用公务员（人民警察）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/801dbd3e04e0487ab749818ae8f939ec?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共广安市委组织部广安市公安局关于广安市2027年度公开考试录用公务员（人民警察）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/af2c02ad1c98435c90f99e7423816580?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共自贡市委组织部关于自贡市2027年度公开考试录用公务员（参照管理工作人员）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/a3e61d00faef44da9abd9a56667576d5?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共雅安市委组织部关于雅安市2027年度公开考试录用公务员（参照管理工作人员）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/26ea38ac249f40819f4cd6b30241425c?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共遂宁市委组织部关于遂宁市2027年度公开考试录用公务员（人民警察）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/94c9895a1d5d47eb88497da9d6a68ab9?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共内江市委组织部内江市公安局关于内江市2027年度公开考试录用公务员（人民警察）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/a95c85f650144ea69cfbc348e680d3b5?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共资阳市委组织部关于资阳市2027年度公开考试录用公务员（人民警察）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/1f48851b767a4c04a50c5b15934df764?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共泸州市委组织部泸州市公安局关于泸州市2027年度公开考试录用公务员（人民警察）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/8d6aa0d4e1a247cb835a617b4a6f30f2?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共甘孜州委组织部关于甘孜州2027年度公开考试录用公务员（参照管理工作人员）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/4d701a4631764f8996f57db86734cfd3?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共凉山州委组织部关于凉山州2027年度公开考试录用公务员（人民警察）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/d59725bf6dd646a49241f1d1e773660a?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共乐山市委组织部关于乐山市2027年度公开考试录用公务员（参照管理工作人员）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/09ba3e5c3f4c460881db0362fed71011?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共甘孜州委组织部甘孜州公安局关于甘孜州2027年度公开考试录用公务员（人民警察）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/8172967a970a4b278c9400b7d06ffa15?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共德阳市委组织部关于德阳市2027年度公开考试录用公务员（参照管理工作人员、人民警察）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/6044248966b343a6afb55615455e8dca?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共南充市委组织部南充市公安局关于南充市2027年度公开考试录用公务员（人民警察）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/7190fd11be3644b7b1423a0ee7db42eb?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中共广元市委组织部关于广元市2027年度公开考试录用公务员（人民警察）职位调整的公告",
+   "url": "https://www.scpta.com.cn/front/News/info/1bbac98555954371a8dbe444ff97f8e0?t=56",
+   "date": "2026-11-12",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国航空器材集团有限公司2027届校园招聘公告",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36176853/content.html",
+   "date": "2026-11-12",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "武汉铁路职业技术学院2026年人才引进工作公告",
+   "url": "http://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202611/t20261111_6083128.shtml",
+   "date": "2026-11-11",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国物流所属华贸物流总会计师公开招聘",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36165273/content.html",
+   "date": "2026-11-10",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
    "first_seen": "2026-12-10"
   },
   {
@@ -727,6 +2572,7 @@
    "source_id": "cq",
    "province": "重庆",
    "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -737,12 +2583,8 @@
    "source_id": "cq",
    "province": "重庆",
    "category": "事业单位",
-   "first_seen": "2026-12-10",
-   "extracted": {
-    "报名": "2026-11-27 至 2026-12-04",
-    "缴费": "2026-12-06",
-    "笔试": "2026-12-19"
-   }
+   "track": "体制内",
+   "first_seen": "2026-12-10"
   },
   {
    "title": "重庆市属事业单位2026年第四季度公开遴选工作人员公告",
@@ -752,12 +2594,8 @@
    "source_id": "cq",
    "province": "重庆",
    "category": "省考",
-   "first_seen": "2026-12-10",
-   "extracted": {
-    "报名": "2026-11-27 至 2026-12-04",
-    "缴费": "2026-12-06",
-    "笔试": "2026-12-19"
-   }
+   "track": "体制内",
+   "first_seen": "2026-12-10"
   },
   {
    "title": "重庆市属事业单位2026年第四季度公开招聘工作人员公告",
@@ -767,12 +2605,8 @@
    "source_id": "cq",
    "province": "重庆",
    "category": "事业单位",
-   "first_seen": "2026-12-10",
-   "extracted": {
-    "报名": "2026-11-27 至 2026-12-04",
-    "缴费": "2026-12-06",
-    "笔试": "2026-12-19"
-   }
+   "track": "体制内",
+   "first_seen": "2026-12-10"
   },
   {
    "title": "关于公布2026重庆国际人才交流大会事业单位公开招聘报名确认人数及招聘名额调整情况的公告",
@@ -782,6 +2616,7 @@
    "source_id": "cq",
    "province": "重庆",
    "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -792,6 +2627,21 @@
    "source_id": "cq",
    "province": "重庆",
    "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国南方航空2027届“明珠优才管培生计划”招聘启动",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36148630/content.html",
+   "date": "2026-11-09",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "cohorts": [
+    "27届"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -802,6 +2652,18 @@
    "source_id": "cq",
    "province": "重庆",
    "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "沈阳飞机设计研究所2026年社会招聘启动",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36125967/content.html",
+   "date": "2026-11-06",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
    "first_seen": "2026-12-10"
   },
   {
@@ -812,6 +2674,7 @@
    "source_id": "gd",
    "province": "广东",
    "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -822,6 +2685,222 @@
    "source_id": "gx",
    "province": "广西",
    "category": "军队文职",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年宁德师范学院公开招聘高层次人才方案（二）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202611/t20261105_7245418.htm",
+   "date": "2026-11-05",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年福建省地质局系统事业单位公开招聘高层次人才方案",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202611/t20261105_7245409.htm",
+   "date": "2026-11-05",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国煤炭地质总局2027年度应届高校毕业生招聘公告",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36130336/content.html",
+   "date": "2026-11-05",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "青海民族大学2026年公开招聘博士公告 （第二批）",
+   "url": "http://www.qhpta.com/ncms/article_01efc2b4b932225e4daf60e4cc928ee7.shtml",
+   "date": "2026-11-05",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学2027年“前沿工程博士专业学位”项目西安宣讲会",
+   "url": "https://admission.pku.edu.cn/docs/20261105135738371517.pdf",
+   "date": "2026-11-05",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国电气装备集团有限公司总部2026年社会招聘公告",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36126081/content.html",
+   "date": "2026-11-04",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "国家数据集团2026年社会招聘和2027届秋季校园招聘正式启动",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36126149/content.html",
+   "date": "2026-11-03",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "四川省公安机关2027年度公开考试录用特警专业人才报名人数统计表（截止11月2日17点，此次为最后一次公布）",
+   "url": "https://www.scpta.com.cn/front/News/info/294e343f326b4377b200728fd85def86?t=56",
+   "date": "2026-11-02",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "四川省2027年度从优秀村（社区）干部、优秀工人农民、服务基层项目人员、事业编制人员、退役军人中考试录用公务员（参照管理工作人员）报名人数统计表（截止11月2日17点，此次为最后一次公布）",
+   "url": "https://www.scpta.com.cn/front/News/info/bc0e0ea1d8c7467dbeae06da43ce2d1e?t=56",
+   "date": "2026-11-02",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "四川省2027年度公开考试录用公务员（参照管理工作人员）报名人数统计表（截止11月2日17点，此次为最后一次公布）",
+   "url": "https://www.scpta.com.cn/front/News/info/793e255995934a7086f2d7433bc39d47?t=56",
+   "date": "2026-11-02",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国农业发展集团有限公司2027届校园招聘公告",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36108870/content.html",
+   "date": "2026-11-02",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学孙逸仙纪念医院公开招聘事业单位临床骨干拟聘人员公示",
+   "url": "https://rcb.sysu.edu.cn/article/760",
+   "date": "2026-11-02",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "医疗卫生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "四川省公安机关2027年度公开考试录用特警专业人才报名人数统计表（截止11月1日17点）",
+   "url": "https://www.scpta.com.cn/front/News/info/bc63d6defe5d4a94bbe04b149119bc81?t=56",
+   "date": "2026-11-01",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "四川省2027年度公开考试录用公务员（参照管理工作人员）报名人数统计表（截止11月1日17点）",
+   "url": "https://www.scpta.com.cn/front/News/info/c06861530d0a412f8b3699088c75be8a?t=56",
+   "date": "2026-11-01",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "四川省2027年度从优秀村（社区）干部、优秀工人农民、服务基层项目人员、事业编制人员、退役军人中考试录用公务员（参照管理工作人员）报名人数统计表（截止11月1日17点）",
+   "url": "https://www.scpta.com.cn/front/News/info/3c55e8e18b334d1d9bf5ae5756745fa7?t=56",
+   "date": "2026-11-01",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "四川省2027年度公开考试录用公务员（参照管理工作人员）报名人数统计表（截止10月31日17点）",
+   "url": "https://www.scpta.com.cn/front/News/info/03b31e58bcf94966af85a42c99c880a2?t=56",
+   "date": "2026-10-31",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "四川省公安机关2027年度公开考试录用特警专业人才报名人数统计表（截止10月31日17点）",
+   "url": "https://www.scpta.com.cn/front/News/info/2b4a97ed801444de8d2b69f7bb63363e?t=56",
+   "date": "2026-10-31",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "四川省2027年度从优秀村（社区）干部、优秀工人农民、服务基层项目人员、事业编制人员、退役军人中考试录用公务员（参照管理工作人员）报名人数统计表（截止10月31日17点）",
+   "url": "https://www.scpta.com.cn/front/News/info/ffa4102dd2334967ad7c873b547e3c64?t=56",
+   "date": "2026-10-31",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于中央机关及其直属机构2027年度考试录用公务员青海考区报名确认的须知",
+   "url": "http://www.qhpta.com/ncms/article_703c6c6331a4dc386d2557659eaa9154.shtml",
+   "date": "2026-10-31",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "国考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -832,6 +2911,7 @@
    "source_id": "gd",
    "province": "广东",
    "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -842,6 +2922,7 @@
    "source_id": "gd",
    "province": "广东",
    "category": "国考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -852,6 +2933,7 @@
    "source_id": "gd",
    "province": "广东",
    "category": "国考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -862,6 +2944,29 @@
    "source_id": "gx",
    "province": "广西",
    "category": "国考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "四川省公安机关2027年度公开考试录用特警专业人才报名人数统计表（截止10月30日17点）",
+   "url": "https://www.scpta.com.cn/front/News/info/75c86a82120d4ed490f7ef188942cbf0?t=56",
+   "date": "2026-10-30",
+   "source": "四川人事考试网（招考通知）",
+   "source_id": "sc",
+   "province": "四川",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "青海省2027年度选调应届优秀大学毕业生公告",
+   "url": "http://www.qhpta.com/ncms/article_63ad73173d98ce0d4bbd87003549d94d.shtml",
+   "date": "2026-10-30",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -872,6 +2977,29 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "国考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于开展西藏自治区山南市2026年面向湖北专项招募“三支一扶”人员面谈工作的公告",
+   "url": "https://rst.hubei.gov.cn/hbrsksw/zwgk/zygg/202610/t20261029_6043048.shtml",
+   "date": "2026-10-29",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "三支一扶",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "湖北科技学院2026年第二批人才引进公告",
+   "url": "http://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202609/t20260918_6016601.shtml",
+   "date": "2026-10-29",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "高校教职",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -881,7 +3009,363 @@
    "source": "重庆市人社局·人事考试",
    "source_id": "cq",
    "province": "重庆",
-   "category": "其他",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学生命科学学院教学科研岗位招聘启事（更新）",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/01e829ca3410431686043a46d66e9091.htm",
+   "date": "2026-10-27",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学计算机学院2027年“申请-考核制” 博士研究生招生说明",
+   "url": "https://cs.pku.edu.cn/info/1051/6700.htm",
+   "date": "2026-10-26",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学材料科学与工程学院2027年“申请-考核制” 博士研究生招生说明（学术型）",
+   "url": "https://www.mse.pku.edu.cn/info/1013/7464.htm",
+   "date": "2026-10-26",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学对外汉语教育学院2027年博士研究生招生说明",
+   "url": "https://hanyu.pku.edu.cn/xwgg/tzgg/894af487a69e491493b3317a616d0190.htm",
+   "date": "2026-10-26",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学艺术学院2027年“申请-考核制”博士研究生招生说明",
+   "url": "https://www.art.pku.edu.cn/rcpyjxxm/bssjy/yjs_tzgg/71c40d01c8a34825bc5e906236fb058d.htm",
+   "date": "2026-10-26",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学经济学院2027年“申请-考核制”博士研究生招生说明",
+   "url": "https://econ.pku.edu.cn/jxxm/zsxxfb_20211202144549787517/d02ef1cd86e94a6b9e07e3f4f76adf82.htm",
+   "date": "2026-10-26",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "各学院（系）2027年博士研究生招生简章汇总",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/1026/c28499a3219074/page.htm",
+   "date": "2026-10-26",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "西藏自治区山南市2026年面向湖北专项招募“三支一扶”人员报名人数（10.25）",
+   "url": "https://rst.hubei.gov.cn/hbrsksw/zwgk/zygg/202610/P020261025578450263231.xls",
+   "date": "2026-10-25",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "三支一扶",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "西藏自治区山南市2026年面向湖北专项招募“三支一扶”人员报名人数（10.24）",
+   "url": "https://rst.hubei.gov.cn/hbrsksw/zwgk/zygg/202610/P020261024616168768582.xls",
+   "date": "2026-10-24",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "三支一扶",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学前沿交叉学科研究院2027年医学+X项目“申请-考核制”博士研究生招生说明",
+   "url": "https://www.aais.pku.edu.cn/info/1350/20771.htm",
+   "date": "2026-10-24",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学前沿交叉学科研究院2027年“申请-考核制”博士研究生招生说明",
+   "url": "https://www.aais.pku.edu.cn/info/1350/20761.htm",
+   "date": "2026-10-24",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "西藏自治区山南市2026年面向湖北专项招募“三支一扶”人员报名人数（10.23）",
+   "url": "https://rst.hubei.gov.cn/hbrsksw/zwgk/zygg/202610/P020261023591126205206.xls",
+   "date": "2026-10-23",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "三支一扶",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年秋季福建师范大学附属中学校园公开招聘教师方案",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202610/t20261023_7239842.htm",
+   "date": "2026-10-23",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "教师招聘",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年青海省司法厅考录监狱戒毒人民警察拟录用人员公示（第四批）",
+   "url": "http://www.qhpta.com/ncms/article_d770eb769dc4cd840a31bd8a47317b01.shtml",
+   "date": "2026-10-23",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学物理学院2027年“申请-考核制”博士研究生招生说明",
+   "url": "https://www.phy.pku.edu.cn/info/1018/17792.htm",
+   "date": "2026-10-23",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学哲学系2027年度尼山儒学研究博士专项计划招生说明",
+   "url": "https://phil.pku.edu.cn/xwgg/tzgg/4806f23fe8564443b754c4ac69b44b57.htm",
+   "date": "2026-10-23",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学哲学系2027年“申请-考核制”博士研究生招生说明",
+   "url": "https://phil.pku.edu.cn/xwgg/tzgg/ba274ff4d8ed44729cfe512617d51a31.htm",
+   "date": "2026-10-23",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学集成电路学院 2027年“申请-考核制”博士研究生招生说明",
+   "url": "https://ic.pku.edu.cn/rcpy/yjszs/50185fd93260487da21e9768dd654094.htm",
+   "date": "2026-10-23",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学教育学院2027年“申请-考核制”博士研究生招生说明",
+   "url": "https://www.gse.pku.edu.cn/zsxx/bsyjszs/9979486e66154dd4a6d6bdc1fd574d44.htm",
+   "date": "2026-10-23",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学智能学院2027年“申请-考核制”博士研究生招生说明",
+   "url": "https://sai.pku.edu.cn/info/1034/11055.htm",
+   "date": "2026-10-23",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学考古文博学院2027年“申请-考核制”博士研究生招生说明",
+   "url": "https://archaeology.pku.edu.cn/info/1159/44255.htm",
+   "date": "2026-10-23",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学环境科学与工程学院2027年“申请-考核制”博士研究生招生说明",
+   "url": "https://cese.pku.edu.cn/tzgg/1e7cd0e9a7fd40f8a2fad2707a40c156.htm",
+   "date": "2026-10-23",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学化学与分子工程学院2027年“申请-考核制”博士研究生招生说明",
+   "url": "https://www.chem.pku.edu.cn/tzgg11/f4a2227edf664f2d969cb2c73d2aff52.htm",
+   "date": "2026-10-23",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "北京大学2027年“前沿工程博士专业学位”项目 招生说明",
+   "url": "https://admission.pku.edu.cn/docs/20261023140427497396.pdf",
+   "date": "2026-10-23",
+   "source": "北京大学研究生招生网（博士招生）",
+   "source_id": "pku_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "西藏自治区山南市2026年面向湖北专项招募“三支一扶”人员报名人数（10.22）",
+   "url": "https://rst.hubei.gov.cn/hbrsksw/zwgk/zygg/202610/P020261022607551034575.xls",
+   "date": "2026-10-22",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "三支一扶",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年玉树州公安机关面向公安院校公安专业考录人民警察拟录用人员公示（第二批）",
+   "url": "http://www.qhpta.com/ncms/article_ec016386da2b236ada7dcbbfaf5a4e28.shtml",
+   "date": "2026-10-22",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国物流所属广西公司社会招聘公告",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36078063/content.html",
+   "date": "2026-10-22",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "西藏自治区山南市2026年面向湖北专项招募“三支一扶”人员公告",
+   "url": "http://rst.hubei.gov.cn/bmdt/dtyw/tzgg/202610/t20261021_6037362.shtml",
+   "date": "2026-10-21",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "三支一扶",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于2026年福建省药品监督管理局直属事业单位公开招聘高层次人才方案延长报名时间的公告",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202610/t20261021_7238629.htm",
+   "date": "2026-10-21",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国南方电网有限责任公司2027年校园招聘公告",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36075409/content.html",
+   "date": "2026-10-21",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "航空工业下属中国飞机强度研究所2027届校园招聘正式启动",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36076038/content.html",
+   "date": "2026-10-21",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中电信数智科技有限公司2027校园招聘正式启动",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36074834/content.html",
+   "date": "2026-10-21",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
    "first_seen": "2026-12-10"
   },
   {
@@ -896,6 +3380,133 @@
    "first_seen": "2026-12-10"
   },
   {
+   "title": "武汉纺织大学2026年人才引进补充公告",
+   "url": "http://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202610/t20261020_6036022.shtml",
+   "date": "2026-10-20",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于调整2026年福建体育职业技术学院面向社会公开招聘工作人员部分岗位招聘计划的公告",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202610/t20261019_7237800.htm",
+   "date": "2026-10-19",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "航空工业集团下属企业招聘2027届校园招聘启动",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36064990/content.html",
+   "date": "2026-10-19",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "海南港航控股有限公司2027届校园招聘",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36064971/content.html",
+   "date": "2026-10-19",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "南开大学首期“励能班”选调生校友返校培训举行",
+   "url": "https://news.nankai.edu.cn/ywsd/system/2026/10/19/030074898.shtml",
+   "date": "2026-10-19",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2027年浙江大学普通招考和硕博连读博士研究生招生专业目录",
+   "url": "http://yjsy.zju.edu.cn/bszs/public/custom/enrolmentSystem?zsnf=2027&type=pb",
+   "date": "2026-10-19",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2027年春季硕博连读考生网上报名通知",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/1019/c28499a3216615/page.htm",
+   "date": "2026-10-19",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "浙江大学2027年普通招考博士生招生第一次报名通知",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/1019/c28499a3216594/page.htm",
+   "date": "2026-10-19",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2027年福建省福州第一中学校园公开招聘教师方案",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202610/t20261016_7226730.htm",
+   "date": "2026-10-16",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "教师招聘",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年福建技术师范学院公开招聘高层次人才方案（二）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202610/t20261016_7237044.htm",
+   "date": "2026-10-16",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国航空工业集团审计派出机构2026年社招、校招正式启动",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36061289/content.html",
+   "date": "2026-10-16",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
    "title": "中国科学院大学2027年博士研究生招生章程",
    "url": "https://admission.ucas.ac.cn/ShowArticle/Article/047420c8-14ba-442f-b09c-ee3b2f2c29f3/3f25c8c9-9f7f-44a0-91a4-9ac933bc8534",
    "date": "2026-10-16",
@@ -904,10 +3515,156 @@
    "province": "北京",
    "category": "博士招生",
    "track": "高校科研",
-   "first_seen": "2026-12-10",
-   "extracted": {
-    "报名": "2026-10-19 至 2026-10-30"
-   }
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国建研院2027校园招聘启动",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36058707/content.html",
+   "date": "2026-10-15",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学附属口腔医院公开招聘事业单位工作人员拟录用人选公示",
+   "url": "https://rcb.sysu.edu.cn/article/759",
+   "date": "2026-10-15",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "医疗卫生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于2027年度国务院国资委考试录用公务员报名阶段有关事项的说明",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36058750/content.html",
+   "date": "2026-10-14",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "天翼数字生活公司2027届校园招聘正式启动",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36053602/content.html",
+   "date": "2026-10-14",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中央机关及其直属机构2027年度考试录用公务员公告",
+   "url": "http://www.qhpta.com/ncms/article_053cb0e443f6e5288e1e73c49f523d57.shtml",
+   "date": "2026-10-13",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "国考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "航空工业集团下属企业招聘",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36049782/content.html",
+   "date": "2026-10-13",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "浙江大学2027年博士研究生招生简章",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/1009/c28499a3212071/page.htm",
+   "date": "2026-10-12",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年福建医科大学附属协和医院公开招聘博士学位人员方案",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202610/t20261010_7222850.htm",
+   "date": "2026-10-10",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2025年青海省面向社会公开招聘中小学(幼儿园、特殊教育)教师公开招聘拟聘...",
+   "url": "http://www.qhpta.com/ncms/article_73e8dafa57c0d0ebe41cd6c2424c9053.shtml",
+   "date": "2026-10-10",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "教师招聘",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年青海省面向社会公开招聘中小学(幼儿园、特殊教育)教师公开招聘拟聘...",
+   "url": "http://www.qhpta.com/ncms/article_6b04689963b9845595863b234595d707.shtml",
+   "date": "2026-10-10",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "教师招聘",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国海油2027届校园招聘启动",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36034794/content.html",
+   "date": "2026-10-09",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "湖北第二师范学院2026年第二批人才引进公告",
+   "url": "http://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202609/t20260930_6026235.shtml",
+   "date": "2026-10-08",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中国绿发2027年校园招聘正式启动",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36002519/content.html",
+   "date": "2026-10-08",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
   },
   {
    "title": "复旦大学2027年全国硕士研究生招生考试网上报名公告",
@@ -932,6 +3689,50 @@
    "first_seen": "2026-12-10"
   },
   {
+   "title": "2026年福建省药品监督管理局直属事业单位公开招聘高层次人才方案",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202609/t20260930_7220872.htm",
+   "date": "2026-09-30",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年福建中医药大学附属第二人民医院招聘高层次人才方案（二）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202609/t20260928_7219040.htm",
+   "date": "2026-09-28",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "武汉职业技术大学2026年人才引进公告",
+   "url": "http://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202609/t20260918_6016533.shtml",
+   "date": "2026-09-28",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年福建体育职业技术学院面向社会公开招聘工作人员方案",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202609/t20260917_7214858.htm",
+   "date": "2026-09-17",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
    "title": "关于广东省2026年高校毕业生“三支一扶”计划拟补录人员名单的公示",
    "url": "https://hrss.gd.gov.cn/zwgk/gsgg/content/post_4954374.html",
    "date": "2026-09-11",
@@ -939,6 +3740,51 @@
    "source_id": "gd",
    "province": "广东",
    "category": "三支一扶",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/0909/c28499a3200412/page.htm",
+   "date": "2026-09-09",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "海东市2026年度考试录用公务员拟录用人员公示（第四批）",
+   "url": "http://www.qhpta.com/ncms/article_a49d524379432604d1bfd3d6c507c4c2.shtml",
+   "date": "2026-09-07",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学物理学院教学科研岗位招聘启事（更新）",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/62712280f1404cc8b1f866e4f6c32e8d.htm",
+   "date": "2026-09-04",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学软件工程国家工程研究中心招聘启事（更新）",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/bfac60bced904c6b988b72019b8ec7ab.htm",
+   "date": "2026-09-04",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -949,6 +3795,29 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "玉树州2026年考试录用公务员拟录用人员公示 （第二批）",
+   "url": "http://www.qhpta.com/ncms/article_cb3b9ec60060b3389b23e6d07d1da53b.shtml",
+   "date": "2026-08-31",
+   "source": "青海人事考试信息网（公务员/事业单位）",
+   "source_id": "qh",
+   "province": "青海",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "新闻出版智能媒体技术重点实验室主任招聘公告",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/3b87434fe50e4c44b5a833c40bd30db3.htm",
+   "date": "2026-08-28",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -959,6 +3828,29 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于启动2026年度“未来英才”计划申报的通知",
+   "url": "http://today.hit.edu.cn/article/2026/08/13/131733",
+   "date": "2026-08-13",
+   "source": "哈尔滨工业大学人事处（博后/英才招聘）",
+   "source_id": "hit_hr",
+   "province": "黑龙江",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2027年多学科交叉博士研究生培养专项计划招生简章",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/0811/c28499a3194555/page.htm",
+   "date": "2026-08-11",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -969,6 +3861,51 @@
    "source_id": "gd",
    "province": "广东",
    "category": "三支一扶",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "国务院国资委委属单位2026年面向社会公开招聘公告",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c35714069/content.html",
+   "date": "2026-07-31",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学2027年接收优秀应届本科毕业生推荐免试攻读研究生报名的通知",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/538",
+   "date": "2026-07-30",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年湖北省就业援疆面向新疆阿克苏地区、兵团一师高校毕业生专项公开招聘事业单位工作人员公告",
+   "url": "https://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202607/t20260727_5984486.shtml",
+   "date": "2026-07-28",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "事业单位人事管理政策信息摘编 2026年第4期（总第45期）",
+   "url": "http://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zcfgjjyjl/202607/t20260728_5985014.shtml",
+   "date": "2026-07-28",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -979,6 +3916,29 @@
    "source_id": "gd",
    "province": "广东",
    "category": "三支一扶",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "湖北省事业单位2026年统一公开招聘高校专职辅导员公告",
+   "url": "http://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202607/t20260723_5981936.shtml",
+   "date": "2026-07-23",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年省人社厅直属事业单位公开招聘拟聘用人员公示",
+   "url": "http://rst.hubei.gov.cn/zfxxgk/fdzdgknr/zkly/gwyzp/202607/t20260722_5981605.shtml",
+   "date": "2026-07-22",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -989,6 +3949,7 @@
    "source_id": "gx",
    "province": "广西",
    "category": "三支一扶",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -999,6 +3960,7 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "选调生",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -1009,6 +3971,29 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学孙逸仙纪念医院公开招聘事业单位工作人员公告（第三批）",
+   "url": "https://rcb.sysu.edu.cn/article/758",
+   "date": "2026-07-16",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "医疗卫生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "浙江大学关于公布“2026年高校思想政治工作骨干在职攻读博士学位”专项计划第二批综合考核名单的通知",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/0710/c28499a3188002/page.htm",
+   "date": "2026-07-10",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -1019,6 +4004,62 @@
    "source_id": "gd",
    "province": "广东",
    "category": "三支一扶",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学物理学院量子材料科学中心教学科研岗位招聘启事（更新）",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/c3e3f5fbaa074061805e40baaab1615c.htm",
+   "date": "2026-07-08",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "浙江大学2026年高校思想政治工作骨干在职攻读博士学位专项计划第二次招生报名通知",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/0701/c28499a3184268/page.htm",
+   "date": "2026-07-01",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学2026年“高校思想政治工作骨干在职攻读博士学位专项计划”招生公告（春季学期）",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/534",
+   "date": "2026-07-01",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "湖北省法院系统2026年度雇员制审判辅助人员招聘笔试温馨提示",
+   "url": "https://rst.hubei.gov.cn/hbrsksw/zlplks/qtzcxks/fzryks/zytz_/202606/t20260624_5964305.shtml",
+   "date": "2026-06-25",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "公安政法",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于2026年拟录取博士研究生自行下载调档函、现实表现复审表及定向协议的通知",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/532",
+   "date": "2026-06-25",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -1029,6 +4070,51 @@
    "source_id": "gd",
    "province": "广东",
    "category": "三支一扶",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学孙逸仙纪念医院公开招聘事业单位工作人员公告（第二批）",
+   "url": "https://rcb.sysu.edu.cn/article/754",
+   "date": "2026-06-23",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "医疗卫生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于2026年度福建省人力资源和社会保障厅拟录用人员的公示",
+   "url": "http://rst.fujian.gov.cn/zw/rsxx/zkpjlpy/202606/t20260617_7164279.htm",
+   "date": "2026-06-17",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于2025年度福建省人力资源和社会保障厅拟录用人员的公示",
+   "url": "http://rst.fujian.gov.cn/zw/rsxx/zkpjlpy/202606/t20260617_7164278.htm",
+   "date": "2026-06-17",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "关于2026年度福建省人力资源和社会保障厅拟遴选人员的公示",
+   "url": "http://rst.fujian.gov.cn/zw/rsxx/zkpjlpy/202606/t20260617_7164277.htm",
+   "date": "2026-06-17",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -1039,6 +4125,18 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学外国语学院教学科研岗位招聘启事（更新）",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/587dc1515818442b817d25f6cd9f405d.htm",
+   "date": "2026-06-15",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -1049,6 +4147,7 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -1058,7 +4157,8 @@
    "source": "江苏省人社厅·人事考试专栏",
    "source_id": "js",
    "province": "江苏",
-   "category": "其他",
+   "category": "私企/民企",
+   "track": "私企外企",
    "first_seen": "2026-12-10"
   },
   {
@@ -1069,6 +4169,7 @@
    "source_id": "gx",
    "province": "广西",
    "category": "三支一扶",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -1079,6 +4180,7 @@
    "source_id": "js",
    "province": "江苏",
    "category": "三支一扶",
+   "track": "体制内",
    "first_seen": "2026-12-10",
    "extracted": {
     "报名": "2026-06-15 至 2026-06-24",
@@ -1095,6 +4197,18 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "湖北警官学院2026年人才引进公告",
+   "url": "https://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202606/t20260604_5951830.shtml",
+   "date": "2026-06-05",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "高校教职",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -1105,6 +4219,29 @@
    "source_id": "gd",
    "province": "广东",
    "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学中法核工程与技术学院数学教师招聘公告",
+   "url": "https://rcb.sysu.edu.cn/article/746",
+   "date": "2026-06-05",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "教师招聘",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年湖北省普通选调生拟录用人选公示公告",
+   "url": "https://rst.hubei.gov.cn/hbrsksw/zwgk/zygg/202606/t20260604_5952315.shtml",
+   "date": "2026-06-04",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "选调生",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -1115,6 +4252,7 @@
    "source_id": "gd",
    "province": "广东",
    "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -1125,6 +4263,73 @@
    "source_id": "gd",
    "province": "广东",
    "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "哈尔滨工业大学2026年第一批博士后副研究员及春雁英才计划招募公告",
+   "url": "http://today.hit.edu.cn/article/2026/05/26/130161",
+   "date": "2026-05-26",
+   "source": "哈尔滨工业大学人事处（博后/英才招聘）",
+   "source_id": "hit_hr",
+   "province": "黑龙江",
+   "category": "博士后",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学关于公开招聘中山医学院“百人计划”专业技术人才的启事",
+   "url": "https://rcb.sysu.edu.cn/article/743",
+   "date": "2026-05-25",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "医疗卫生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "浙江大学关于公布“2026年高校思想政治工作骨干在职攻读博士学位”专项计划综合考核名单的通知",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/0522/c28499a3165651/page.htm",
+   "date": "2026-05-22",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学关于公开招聘天琴中心专业技术人员的启事",
+   "url": "https://rcb.sysu.edu.cn/article/738",
+   "date": "2026-05-15",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "事业单位",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学关于公开招聘智能工程学院专业技术人员的启事",
+   "url": "https://rcb.sysu.edu.cn/article/737",
+   "date": "2026-05-15",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "事业单位",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "国务院国资委委属事业单位2026年度公开招聘公告",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c35428690/content.html",
+   "date": "2026-05-14",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
    "first_seen": "2026-12-10"
   },
   {
@@ -1135,6 +4340,7 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -1145,6 +4351,40 @@
    "source_id": "nx",
    "province": "宁夏",
    "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "哈尔滨启航劳务派遣有限公司派遣到哈尔滨工业大学人事处招聘公告",
+   "url": "http://today.hit.edu.cn/article/2026/05/06/129609",
+   "date": "2026-05-06",
+   "source": "哈尔滨工业大学人事处（博后/英才招聘）",
+   "source_id": "hit_hr",
+   "province": "黑龙江",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "湍流与复杂系统全国重点实验室主任招聘公告",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/f518d52a89934a8dbbe02368f9411d77.htm",
+   "date": "2026-04-30",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "浙江大学2026年高校思想政治工作骨干在职攻读博士学位专项计划招生简章",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/0430/c28499a3158088/page.htm",
+   "date": "2026-04-30",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -1155,6 +4395,18 @@
    "source_id": "cq",
    "province": "重庆",
    "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学关于公开招聘网络与信息中心专业技术人员的启事",
+   "url": "https://rcb.sysu.edu.cn/article/728",
+   "date": "2026-04-24",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "事业单位",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -1165,6 +4417,84 @@
    "source_id": "gx",
    "province": "广西",
    "category": "军队文职",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学2026年春季公开招考博士研究生网上报名公告",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/523",
+   "date": "2026-04-23",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "浙江大学2026年普通招考博士生招生第二次报名通知",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/0409/c28499a3149643/page.htm",
+   "date": "2026-04-10",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "浙江大学2026年非全日制定向工程博士专业学位研究生招生简章",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/0409/c28499a3149593/page.htm",
+   "date": "2026-04-09",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年秋季硕博连读考生网上报名通知",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/0407/c28499a3148293/page.htm",
+   "date": "2026-04-07",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学艺术学院2026年第一批公开招聘助教公告",
+   "url": "https://rcb.sysu.edu.cn/article/723",
+   "date": "2026-03-25",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "事业单位",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "福建省2026年度考试录用公务员专业指导目录",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zc/202603/t20260321_7114300.htm",
+   "date": "2026-03-21",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学体育部2026年第一批公开招聘事业单位工作人员公告",
+   "url": "https://rcb.sysu.edu.cn/article/714",
+   "date": "2026-03-13",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "事业单位",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -1175,6 +4505,150 @@
    "source_id": "gd",
    "province": "广东",
    "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学教学科研岗位招聘启事",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/063c0a63a6614e02aee46513afbd9735.htm",
+   "date": "2026-02-14",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学全球健康发展研究院教学科研岗位招聘启事",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/3e0b0d7b84fb49ab98cc1b837b9a34fd.htm",
+   "date": "2026-02-14",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学新结构经济学研究院招聘启事",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/e37463f31411403fbaee12c05734f58e.htm",
+   "date": "2026-02-14",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学生物医学前沿创新中心教学科研岗位招聘启事",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/7de8b3f5cde64efabbdf717dc325ab2b.htm",
+   "date": "2026-02-14",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学大数据分析与应用技术国家工程实验室教学科研岗位招聘启事",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/ff2cdbef2c9b428ba948e985fddc04c3.htm",
+   "date": "2026-02-14",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学中国教育财政科学研究所教学科研岗位招聘启事",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/99b6d495b062438b8431697fc62747e2.htm",
+   "date": "2026-02-14",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学习近平新时代中国特色社会主义思想研究院教学科研岗位招聘启事",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/81548b01a7f74acf8f072ff582d4786a.htm",
+   "date": "2026-02-14",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学碳中和研究院教学科研岗位招聘启事",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/fbc44842dcfc4282a2a8a06f2f1291b6.htm",
+   "date": "2026-02-14",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学人工智能研究院教学科研岗位招聘启事",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/3a31ac07d8a34863a35a47a738379c31.htm",
+   "date": "2026-02-14",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学现代农学院教学科研岗位招聘启事",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/5c2c3d6caa554e53976723b5e206279a.htm",
+   "date": "2026-02-14",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学科维理天文与天体物理研究所教学科研岗位招聘启事",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/bb48bd421e99453cbfafaad297633b11.htm",
+   "date": "2026-02-14",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "2026年北京大学前沿交叉学科研究院教学科研岗位招聘启事",
+   "url": "https://hr.pku.edu.cn/rczp/jxky/ef4d1b441e334238b0cbaaee567d6afc.htm",
+   "date": "2026-02-14",
+   "source": "北京大学人事部·教学科研岗招聘",
+   "source_id": "pku_hr",
+   "province": "北京",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中法核工程与技术学院教学型教师招聘启事 Recruitment of French/English teacher",
+   "url": "https://rcb.sysu.edu.cn/article/711",
+   "date": "2026-02-13",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "教师招聘",
+   "track": "高校科研",
    "first_seen": "2026-12-10"
   },
   {
@@ -1185,6 +4659,7 @@
    "source_id": "gd",
    "province": "广东",
    "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -1195,6 +4670,7 @@
    "source_id": "gd",
    "province": "广东",
    "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   },
   {
@@ -1205,10 +4681,66 @@
    "source_id": "sd",
    "province": "山东",
    "category": "事业单位",
+   "track": "体制内",
    "first_seen": "2026-12-10",
    "extracted": {
     "缴费": "2026-01-26 至 2026-02-01"
    }
+  },
+  {
+   "title": "中山大学关于公开招聘海洋科学学院“百人计划”专业技术人才的启事",
+   "url": "https://rcb.sysu.edu.cn/article/708",
+   "date": "2026-01-04",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "事业单位",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "事业单位公开招聘专业设置参考目录",
+   "url": "http://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/xgxz/202512/t20251219_5838031.shtml",
+   "date": "2025-12-23",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学2026年附属医院博士“申请-考核”制招生统一笔试成绩查询公告",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/519",
+   "date": "2025-12-19",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学关于公开招聘总务部公务车司机的启事",
+   "url": "https://rcb.sysu.edu.cn/article/706",
+   "date": "2025-12-10",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "事业单位",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学2026年招收海外高校优秀中国籍本科毕业生直接攻读博士学位网上报名通知",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/515",
+   "date": "2025-11-12",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-10"
   },
   {
    "title": "2026年度山东省省级机关及其直属机构考试录用公务员网上报名须知",
@@ -1218,6 +4750,7 @@
    "source_id": "sd",
    "province": "山东",
    "category": "省考",
+   "track": "体制内",
    "first_seen": "2026-12-10"
   }
  ]

@@ -30,13 +30,13 @@ const USER_AGENT =
   "Mozilla/5.0 (compatible; GongkaoCalendarBot/1.0; +https://github.com/ShanSongC/zhikao-calendar)";
 const HOST_DELAY_MS = 2500;
 const KEEP_DAYS = 400;
-const MAX_ITEMS = 5000;
-const CONCURRENCY = 4;
+const MAX_ITEMS = 8000;
+const CONCURRENCY = 6;
 
 const INCLUDE =
   /招考|招录|招聘|选调|遴选|公务员|事业单位|事业编|教师|特岗|三支一扶|文职|辅警|笔试|面试|成绩|资格审查|体检|考察|拟录用|拟聘用|准考证|报名|公示|公告|简章|博士后|博士|研究助理|科研助理|助理教授|副教授|研究员|教职|诚聘|英才|校招|春招|秋招|实习生|暑期实习/;
 const EXCLUDE =
-  /^(更多|首页|登录|注册|下一页|上一页|尾页|English|联系我们|网站地图)$|政策解读|领导|党建|会议|调研|讲话|学习贯彻|政府信息公开指南|办事指南|专栏$|规定$|迁址|人事考试网$|人事考试院$|人事考试中心$|人社厅$|人社局$|公务员局$|职业资格|执业资格|专业技术资格|执业药师|注册消防|消防工程师|建造师|造价工程师|监理工程师|安全工程师|勘察设计|注册工程师|注册会计师|注册测绘|软件专业技术|计算机技术与软件|新闻记者职业|职称外语|经济专业技术|社会工作者职业|审计专业技术|统计专业技术|翻译专业资格|出版专业技术|导游资格|（纸质）证书|证书发放|发放.*证书/;
+  /^(更多|首页|登录|注册|下一页|上一页|尾页|English|联系我们|网站地图|最新公告Notice|公共科目笔试成绩查询)$|政策解读|领导|党建|会议|调研|讲话|学习贯彻|政府信息公开指南|办事指南|报名系统$|报名平台$|录用入口$|专栏$|规定$|迁址|盲审|抽检|人事考试网$|人事考试院$|人事考试中心$|人社厅$|人社局$|公务员局$|职业资格|执业资格|专业技术资格|执业药师|注册消防|消防工程师|建造师|造价工程师|监理工程师|安全工程师|勘察设计|注册工程师|注册会计师|注册测绘|软件专业技术|计算机技术与软件|新闻记者职业|职称外语|经济专业技术|社会工作者职业|审计专业技术|统计专业技术|翻译专业资格|出版专业技术|导游资格|（纸质）证书|证书发放|发放.*证书/;
 const NOTICE_HINT =
   /20\d{2}|公告|简章|通知|公示|须知|提醒|成绩|面试|笔试|报名|招录|招聘|诚聘|选调|遴选|体检|考察|拟录用|拟聘用|准考证|博士后|研究助理|科研助理|助理教授|教职|校招|实习/;
 const DETAIL_WORTHY = /招考|招录|招聘|诚聘|选调|遴选|公告|简章|通知|博士|研究助理|助理教授/;
@@ -217,11 +217,16 @@ async function allowedByRobots(url, opts) {
 }
 
 function classify(title, src) {
+  if (src?.track === "私企外企" || src?.track === "央国企") {
+    if (/外企|Microsoft|Google|Apple|Amazon|NVIDIA|Tesla|Siemens|Bosch|Goldman|PwC|Deloitte|微软|谷歌|苹果|亚马逊|英伟达|宝洁|欧莱雅/i.test(title)) return "外企";
+    if (/电网|移动|电信|联通|烟草|石油|石化|中铁|中建|央企|国企|国有|银行|航天|航空|兵器|中船|华润|中粮|中核|保利/.test(title)) return "央企";
+    return src.category || "私企/民企";
+  }
   for (const [cat, re] of CATEGORY_RULES) {
     if (re.test(title)) return cat;
   }
   if (src?.group === "高校科研") return src.category || "高校教职";
-  return "其他";
+  return src?.category || "其他";
 }
 
 function detectCohorts(text) {
@@ -235,12 +240,15 @@ function detectCohorts(text) {
 function cleanTitle(raw) {
   let s = String(raw || "").replace(/\s+/g, " ").trim();
   let embeddedDate = null;
-  const dm = /发表时间[：:]\s*(20\d{2})\s*[-/.年]\s*(\d{1,2})\s*[-/.月]\s*(\d{1,2})/.exec(s);
+  const dm = /发表时间[：:]\s*(20\d{2})\s*[-/.年]\s*(\d{1,2})\s*[-/.月]\s*(\d{1,2})/.exec(s)
+    || /^(20\d{2})[-/.](\d{1,2})[-/.](\d{1,2})\s+/.exec(s)
+    || /\s+(20\d{2})[-/.](\d{1,2})[-/.](\d{1,2})$/.exec(s);
   if (dm) embeddedDate = fmtYmd(dm[1], dm[2], dm[3]);
   s = s
     .replace(/^标题[：:]\s*/, "")
     .replace(/^\d{1,2}\s+20\d{2}[./-]\d{1,2}\s+/, "")
     .replace(/^20\d{2}[./-]\d{1,2}[./-]\d{1,2}\s+/, "")
+    .replace(/\s+20\d{2}[./-]\d{1,2}[./-]\d{1,2}$/, "")
     .replace(/\s*发表时间[：:].*$/, "")
     .replace(/\s*发布时间[：:].*$/, "")
     .trim();
@@ -311,7 +319,7 @@ function parseRss(xml, baseUrl, src) {
       source_id: src.id,
       province: src.province || "全国",
       category: cat,
-      track: src.group === "高校科研" ? "高校科研" : (CAT_TO_TRACK[cat] || "体制内"),
+      track: src.track || (src.group === "高校科研" ? "高校科研" : (CAT_TO_TRACK[cat] || "体制内")),
     };
     if (cohorts.length) item.cohorts = cohorts;
     out.push(item);
@@ -367,7 +375,7 @@ function parseList(html, baseUrl, src) {
       source_id: src.id,
       province: src.province || "全国",
       category: cat,
-      track: src.group === "高校科研" ? "高校科研" : (CAT_TO_TRACK[cat] || "体制内"),
+      track: src.track || (src.group === "高校科研" ? "高校科研" : (CAT_TO_TRACK[cat] || "体制内")),
     };
     if (cohorts.length) item.cohorts = cohorts;
     out.push(item);

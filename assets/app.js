@@ -146,6 +146,7 @@
     items: [],
     news: [],
     sources: [],
+    crawlReport: null,
     updatedAt: "",
     mod: "calendar",     // calendar | civil | company | academic | tracker | news | sources
     layout: "table",     // table | cards
@@ -719,12 +720,71 @@
       </tr>`).join("")}</tbody></table>`;
   }
 
+  // ---------- 渲染：顶部更新时间与采集报告弹窗 ----------
+  function renderUpdateBar() {
+    $("#topUpdatedAt").textContent = state.updatedAt ? state.updatedAt.replace("T", " ").slice(0, 16) + " (北京时间)" : "—";
+    const rep = state.crawlReport;
+    if (rep && Array.isArray(rep.sources)) {
+      const ok = rep.sources.filter((s) => s.ok && s.found > 0).length;
+      const total = rep.sources.length;
+      $("#crawlSummary").textContent = `${ok}/${total} 源有产出 · 共 ${state.news.length} 条实时公告`;
+    } else {
+      $("#crawlSummary").textContent = `共 ${state.news.length} 条实时公告`;
+    }
+  }
+
+  function openCrawlReport() {
+    const rep = state.crawlReport;
+    const rows = rep?.sources?.length
+      ? rep.sources.slice().sort((a, b) => (b.found || 0) - (a.found || 0) || Number(b.ok) - Number(a.ok))
+          .map((s) => {
+            const st = s.ok
+              ? (s.found > 0 ? `<span class="tag verified">✔ 正常（${s.found}条）</span>` : `<span class="tag unverified">已连通（0条，可能为动态页）</span>`)
+              : `<span class="tag" style="background:var(--primary-soft);color:var(--primary)">✗ 失败：${esc((s.error || "").slice(0, 48))}</span>`;
+            return `<tr><td>${esc(s.name)}</td><td>${st}</td><td>+${s.new || 0}</td></tr>`;
+          }).join("")
+      : `<tr><td colspan="3" class="muted">暂无采集报告记录</td></tr>`;
+
+    $("#crawlReportContent").innerHTML = `
+      <h2>📊 每日自动采集状态</h2>
+      <p class="hint" style="margin:4px 0 8px">
+        定时刷新时间：<b>每天北京时间 08:30、12:30、17:30、21:30</b>（GitHub Actions 云端自动运行，遇高峰期可能延迟 5～20 分钟，刷新完约 1 分钟自动上线）。<br>
+        最近一次爬虫运行：<b>${esc((rep?.run_at || state.updatedAt || "—").replace("T", " ").slice(0, 16))}</b> · 累计收录实时公告 <b>${state.news.length}</b> 条。
+      </p>
+      <div class="excel-wrap" style="max-height:46vh">
+        <table class="excel-table">
+          <thead><tr><th>官方来源</th><th>最近一次采集结果</th><th>本轮新增</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+      </div>
+      <p class="hint" style="margin-top:10px">💡 部分政府或企业官网因反爬/动态接口无法自动抓取，可直接到「🌐 官方入口」点击直达，也欢迎通过 GitHub Issue 补充新源。</p>`;
+    const dlg = $("#crawlReportDialog");
+    if (!dlg.open) dlg.showModal();
+  }
+
   // ---------- 渲染：三大独立模块（考公考编 / 企业招聘 / 高校科研） ----------
   function renderModuleView() {
     const mod = state.mod;
     const modAll = state.items.filter((e) => e.mod === mod && matchQuery(e._hay, state.q));
     $("#modStats").innerHTML = statsHtml(modAll, false);
     $("#catLabel").textContent = MODULES[mod]?.catLabel || "类别";
+
+    // 本模块最新自动抓取公告提醒条
+    const modNews = state.news.filter((n) => n.mod === mod);
+    const strip = $("#modNewsStrip");
+    if (modNews.length) {
+      strip.hidden = false;
+      strip.innerHTML = `<div class="mod-news-head">
+        <span>📡 <b>自动爬虫最新抓到的${MODULES[mod].label}公告</b>（共 ${modNews.length} 条，每日 4 次自动刷新）</span>
+        <button class="link-btn" data-open-news-mod="${mod}">查看全部 ${modNews.length} 条 →</button>
+      </div>
+      <div class="mod-news-list">${modNews.slice(0, 3).map((n) =>
+        `<div class="mod-news-row"><span>${esc(n.date || "")}</span><a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a><span>· ${esc(n.source || "")}</span></div>`
+      ).join("")}</div>`;
+    } else {
+      strip.hidden = true;
+      strip.innerHTML = "";
+    }
 
     // 届别行（企业招聘、高校科研常显；考公考编隐藏）
     const showCohort = mod !== "civil";
@@ -1384,6 +1444,13 @@
 
     // 全局事件委托：详情、加入投递、修改进度、移除、日历导出、跨模块跳转
     document.addEventListener("click", (ev) => {
+      const openNewsMod = ev.target.closest("[data-open-news-mod]");
+      if (openNewsMod) {
+        state.newsMod = openNewsMod.dataset.openNewsMod;
+        state.newsPage = 1;
+        switchMod("news");
+        return;
+      }
       const jump = ev.target.closest("[data-jump]");
       if (jump) { switchMod(jump.dataset.jump); return; }
 
@@ -1441,6 +1508,8 @@
       }
     });
 
+    $("#openCrawlReport").addEventListener("click", openCrawlReport);
+    $("#crawlReportDialog").addEventListener("click", (ev) => { if (ev.target.id === "crawlReportDialog") ev.target.close(); });
     $("#detailDialog").addEventListener("close", () => setHash());
     $("#detailDialog").addEventListener("click", (ev) => { if (ev.target.id === "detailDialog") ev.target.close(); });
 
@@ -1479,16 +1548,17 @@
     renderFilterSelects();
     bind();
 
-    const [civil, company, academic, news, src] = await Promise.all([
+    const [civil, company, academic, news, src, report] = await Promise.all([
       loadJson("data/civil.json", null),
       loadJson("data/company.json", null),
       loadJson("data/academic.json", null),
       loadJson(CFG.newsUrl, { items: [] }),
       loadJson(CFG.sourcesUrl, { sources: [] }),
+      loadJson("data/crawl_report.json", null),
     ]);
 
     let rawItems = [];
-    const timestamps = [news.updated_at];
+    const timestamps = [news.updated_at, report?.run_at];
     if (civil || company || academic) {
       [
         { d: civil, m: "civil" },
@@ -1508,8 +1578,11 @@
     state.items = rawItems.map(normalizeItem);
     state.news = (news.items || []).map(normalizeNews).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
     state.sources = src.sources || [];
+    state.crawlReport = report;
     const upd = timestamps.filter(Boolean).sort().pop();
+    state.updatedAt = upd || "";
     $("#updatedAt").textContent = upd ? upd.replace("T", " ").slice(0, 16) : "—";
+    renderUpdateBar();
     render();
     if (location.protocol === "file:") toast("请用本地服务器打开（npm run serve）");
     if (p.get("sync")) checkIncomingSync(p.get("sync"));
