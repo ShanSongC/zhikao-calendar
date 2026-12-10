@@ -1,0 +1,26 @@
+name: 信息纠错 / 链接失效反馈
+description: 报告某个考试日期有误、已出成绩待更新、或官方入口链接失效
+title: "[纠错] "
+labels: ["data:fix"]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: 涉及的考试名称或官方入口
+      placeholder: 例如：上海市2027年度考试录用公务员
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 问题描述与正确信息
+      placeholder: 例如：笔试成绩已于 2027-01-15 公布，请补充成绩查询时间和链接。
+    validations:
+      required: true
+  - type: input
+    id: proof_url
+    attributes:
+      label: 官方来源链接（核实依据）
+      placeholder: https://...
+    validations:
+      required: true

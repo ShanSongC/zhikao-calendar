@@ -1,0 +1,55 @@
+{
+ "run_at": "2026-12-10T14:07:23+08:00",
+ "new_total": 30,
+ "detail_parsed": 8,
+ "sources": [
+  {
+   "id": "ucas_admission",
+   "name": "中国科学院大学招生信息网",
+   "ok": true,
+   "found": 4,
+   "new": 4,
+   "error": null
+  },
+  {
+   "id": "fudan_yz",
+   "name": "复旦大学研究生招生网",
+   "ok": true,
+   "found": 8,
+   "new": 8,
+   "error": null
+  },
+  {
+   "id": "ustc_jobs",
+   "name": "中国科学技术大学人才招聘网",
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "error": null
+  },
+  {
+   "id": "sjtu_yz",
+   "name": "上海交通大学研究生招生网",
+   "ok": true,
+   "found": 18,
+   "new": 18,
+   "error": null
+  },
+  {
+   "id": "nature_careers",
+   "name": "Nature Careers（全球科研/博后/教职）",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "Error: robots.txt 不允许抓取"
+  },
+  {
+   "id": "ustc_yz",
+   "name": "中国科学技术大学研究生招生在线",
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "error": null
+  }
+ ]
+}

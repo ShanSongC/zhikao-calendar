@@ -1,0 +1,1295 @@
+/* 职考日历 v2 - 日历总表 + 三大独立类Excel模块 + 本地投递进度追踪（零后端、无 Cookie） */
+(() => {
+  "use strict";
+
+  const CFG = window.SITE_CONFIG || {};
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+
+  // ---------- 常量 ----------
+  const MODULES = {
+    civil:    { label: "考公考编", icon: "🏛️", catLabel: "类别" },
+    company:  { label: "企业招聘", icon: "🏢", catLabel: "性质" },
+    academic: { label: "高校科研", icon: "🎓", catLabel: "类型" },
+  };
+
+  const TRACK_TO_MOD = {
+    "体制内": "civil",
+    "央国企": "company",
+    "私企外企": "company",
+    "高校科研": "academic",
+  };
+
+  const CAT_TO_MOD = {
+    "国考": "civil", "省考": "civil", "选调生": "civil", "事业单位": "civil",
+    "教师招聘": "civil", "医疗卫生": "civil", "军队文职": "civil", "三支一扶": "civil", "公安政法": "civil",
+    "央企": "company", "国企": "company", "银行": "company", "私企/民企": "company", "外企": "company",
+    "研究助理/RA": "academic", "博士招生": "academic", "博士后": "academic", "高校教职": "academic",
+  };
+
+  const CAT_ORDER = [
+    "国考", "省考", "选调生", "事业单位", "教师招聘", "医疗卫生", "军队文职", "三支一扶", "公安政法",
+    "央企", "国企", "银行", "私企/民企", "外企",
+    "研究助理/RA", "博士招生", "博士后", "高校教职",
+    "其他",
+  ];
+
+  const COHORT_ORDER = ["25届", "26届", "27届", "28届(实习)", "社招/不限"];
+
+  const STATUS = {
+    open:    { label: "报名/网申中",   cls: "st-open",    order: 0 },
+    rolling: { label: "常年/招满即止", cls: "st-rolling", order: 1 },
+    soon:    { label: "即将报名",      cls: "st-soon",    order: 2 },
+    exam:    { label: "待考试/面试",   cls: "st-exam",    order: 3 },
+    score:   { label: "待出成绩",      cls: "st-score",   order: 4 },
+    tbd:     { label: "时间待公布",    cls: "st-done",    order: 5 },
+    done:    { label: "已结束",        cls: "st-done",    order: 6 },
+  };
+
+  const TRACK_STAGES = [
+    { id: "todo",      label: "📝 待投递",      cls: "st-todo" },
+    { id: "applied",   label: "📤 已投递/报名", cls: "st-applied" },
+    { id: "test",      label: "✍️ 笔试/测评",   cls: "st-test" },
+    { id: "interview", label: "💬 面试/考核",   cls: "st-interview" },
+    { id: "offer",     label: "🎉 Offer/录用",  cls: "st-offer" },
+    { id: "closed",    label: "📦 结束/放弃",   cls: "st-closed" },
+  ];
+
+  const SYNONYMS = {
+    "国考": ["国考", "国家公务员", "中央机关"],
+    "省考": ["省考", "公务员", "联考"],
+    "事业编": ["事业编", "事业单位"],
+    "事业单位": ["事业单位", "事业编"],
+    "教招": ["教招", "教师"],
+    "教师编": ["教师编", "教师"],
+    "文职": ["文职", "军队文职"],
+    "选调": ["选调", "选调生"],
+    "央企": ["央企", "中央企业", "国企"],
+    "国企": ["国企", "央企", "国有企业"],
+    "银行": ["银行", "金融"],
+    "三支一扶": ["三支一扶", "基层服务"],
+    "医疗": ["医疗", "卫生", "医院"],
+    "公安": ["公安", "警察", "政法"],
+    "私企": ["私企", "私企/民企", "民企", "互联网"],
+    "民企": ["民企", "私企", "私企/民企"],
+    "外企": ["外企", "外资", "跨国"],
+    "大厂": ["大厂", "字节", "腾讯", "阿里", "华为", "美团", "拼多多", "京东", "百度", "网易", "小米", "小红书", "米哈游"],
+    "四大": ["四大", "普华永道", "德勤", "安永", "毕马威", "pwc", "deloitte", "ey", "kpmg"],
+    "25届": ["25届", "2025届"],
+    "26届": ["26届", "2026届"],
+    "27届": ["27届", "2027届"],
+    "28届": ["28届", "2028届", "28届(实习)"],
+    "实习": ["实习", "28届(实习)", "暑期实习", "日常实习", "intern"],
+    "高校": ["高校", "高校科研", "高校教职", "大学", "学院", "研究院"],
+    "ra": ["ra", "研究助理", "科研助理", "研究助理/ra"],
+    "研究助理": ["研究助理", "科研助理", "ra", "研究助理/ra"],
+    "科研助理": ["科研助理", "研究助理", "ra", "研究助理/ra"],
+    "博士": ["博士", "phd", "博士招生", "申请-考核", "直博"],
+    "phd": ["phd", "博士", "博士招生"],
+    "博后": ["博后", "博士后", "postdoc"],
+    "博士后": ["博士后", "博后", "postdoc"],
+    "postdoc": ["postdoc", "博士后", "博后"],
+    "ap": ["ap", "助理教授", "高校教职", "tenure-track", "预聘", "准聘"],
+    "助理教授": ["助理教授", "ap", "高校教职", "预聘", "准聘", "副教授", "讲师"],
+    "教职": ["教职", "高校教职", "助理教授", "讲师", "研究员", "教授"],
+    "ai": ["ai", "人工智能", "大模型", "机器学习", "计算机"],
+  };
+
+  const WEEK = ["日", "一", "二", "三", "四", "五", "六"];
+  const TRACKER_KEY = "gk_applications_v1";
+  const LEGACY_FAV_KEY = "gk_favs";
+  const THEME_KEY = "gk_theme";
+
+  // ---------- 本地投递清单读写（兼容迁移旧收藏） ----------
+  function loadTracker() {
+    let map = {};
+    try { map = JSON.parse(localStorage.getItem(TRACKER_KEY) || "{}"); } catch { map = {}; }
+    try {
+      const oldFavs = JSON.parse(localStorage.getItem(LEGACY_FAV_KEY) || "[]");
+      if (Array.isArray(oldFavs) && oldFavs.length) {
+        let changed = false;
+        oldFavs.forEach((id) => {
+          if (!map[id]) { map[id] = { stage: "todo", note: "", addedAt: todayKey }; changed = true; }
+        });
+        if (changed) localStorage.setItem(TRACKER_KEY, JSON.stringify(map));
+      }
+    } catch { /* ignore */ }
+    return map;
+  }
+
+  // ---------- 全局状态 ----------
+  const today = (() => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); })();
+  const pad = (n) => String(n).padStart(2, "0");
+  const toKey = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  const todayKey = toKey(today);
+
+  const state = {
+    items: [],
+    news: [],
+    sources: [],
+    updatedAt: "",
+    mod: "calendar",     // calendar | civil | company | academic | tracker | news | sources
+    layout: "table",     // table | cards
+    q: "",
+    calMod: "",          // "" | civil | company | academic
+    newsMod: "",         // "" | civil | company | academic
+    trackerStage: "",    // "" | todo | applied | test | interview | offer | closed
+    cohort: "",
+    cat: "",
+    status: "",
+    prov: "",
+    overseasOnly: false,
+    prevOnly: false,
+    freshOnly: false,
+    sort: "updated",     // updated | smart | regEnd | exam
+    srcGroup: "",
+    tracker: loadTracker(),
+    calMonth: null,
+    calSelected: null,
+    newsPage: 1,
+  };
+
+  // ---------- 工具函数 ----------
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
+  const parseDate = (s) => {
+    if (!s || typeof s !== "string") return null;
+    const m = /^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(s);
+    return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null;
+  };
+  const dayDiff = (a, b) => Math.round((a - b) / 86400000);
+  const fmtDate = (s, withWeek = true) => {
+    const d = parseDate(s);
+    if (!d) return s || "";
+    const y = d.getFullYear() !== today.getFullYear() ? `${d.getFullYear()}年` : "";
+    const time = /\d{2}:\d{2}/.exec(s);
+    return `${y}${d.getMonth() + 1}月${d.getDate()}日${withWeek ? `(周${WEEK[d.getDay()]})` : ""}${time ? " " + time[0] : ""}`;
+  };
+  const fmtRange = (p) => {
+    if (!p.start && p.end) return `截止至 ${esc(fmtDate(p.end))}${p.tbd ? ` <span class="muted">(${esc(p.tbd)})</span>` : ""}`;
+    if (!p.start && p.tbd) return `<span class="muted">${esc(p.tbd)}</span>`;
+    if (!p.start) return "待公布";
+    if (!p.end || (p.end.slice(0, 10) === p.start.slice(0, 10) && !/\d{2}:\d{2}/.test(p.end))) return esc(fmtDate(p.start));
+    return `${esc(fmtDate(p.start))} 至 ${esc(fmtDate(p.end))}`;
+  };
+  const toast = (msg) => {
+    const t = $("#toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toast._t);
+    toast._t = setTimeout(() => t.classList.remove("show"), 1800);
+  };
+  const saveTracker = () => {
+    localStorage.setItem(TRACKER_KEY, JSON.stringify(state.tracker));
+    $("#cnt-tracker").textContent = Object.keys(state.tracker).length;
+  };
+
+  const phaseType = (p) => {
+    if (p.type) return p.type;
+    const n = p.name || "";
+    if (/报名|网报|缴费|确认|网上申请|投递|网申|申请|简历/.test(n)) return "register";
+    if (/成绩|结果|合格线|分数|offer|录用|拟录取/.test(n)) return "score";
+    if (/笔试|面试|考试|测评|体测|体能|技能测试|考核|复试|终面/.test(n)) return "exam";
+    if (/准考证/.test(n)) return "admit";
+    if (/公告|发布/.test(n)) return "announce";
+    return "other";
+  };
+  const calClass = (type) => ({ register: "t-register", pay: "t-register", exam: "t-exam", interview: "t-exam", score: "t-score" }[type] || "t-other");
+
+  // ---------- 数据标准化 ----------
+  function normalizeItem(e) {
+    const mod = e.module || TRACK_TO_MOD[e.track] || CAT_TO_MOD[e.category] || "civil";
+    const cohorts = Array.isArray(e.cohorts) ? e.cohorts : [];
+    const locations = Array.isArray(e.locations) ? e.locations : (e.city ? [e.city] : []);
+    const schedule = (e.schedule || []).map((p) => {
+      const type = phaseType(p);
+      const s = parseDate(p.start);
+      const en = parseDate(p.end) || s;
+      return { ...p, type, _s: s, _e: en };
+    });
+    const regs = schedule.filter((p) => p.type === "register" && (p._s || p._e));
+    const allRegs = schedule.filter((p) => p.type === "register");
+    const exams = schedule.filter((p) => (p.type === "exam" || p.type === "interview") && (p._s || p._e));
+    const scores = schedule.filter((p) => p.type === "score" && (p._s || p._e));
+    const dated = schedule.filter((p) => p._s || p._e);
+    const hasPendingScore = schedule.some((p) => p.type === "score" && !p._s && !p._e && p.tbd);
+    const isRolling = Boolean(e.rolling || e.academic?.rolling || e.company?.rolling);
+
+    let status = "done";
+    if (regs.some((p) => (!p._s || p._s <= today) && p._e >= today)) status = "open";
+    else if (isRolling && !dated.some((p) => p._s && p._s > today)) status = "rolling";
+    else if (!dated.length) status = isRolling ? "rolling" : "tbd";
+    else if (regs.some((p) => p._s && p._s > today)) status = "soon";
+    else if (exams.some((p) => p._e >= today)) status = "exam";
+    else if (scores.some((p) => p._e >= today) || (!scores.length && exams.length && dayDiff(today, exams[exams.length - 1]._e) < (hasPendingScore ? 90 : 45))) status = "score";
+    else if (dated.some((p) => p._e >= today)) status = "exam";
+
+    let next = null;
+    for (const p of dated.slice().sort((a, b) => (a._s || a._e) - (b._s || b._e))) {
+      if ((!p._s || p._s <= today) && p._e >= today) { next = { p, ongoing: true, days: dayDiff(p._e, today) }; break; }
+      if (p._s && p._s > today) { next = { p, ongoing: false, days: dayDiff(p._s, today) }; break; }
+    }
+
+    // 提取表格专用的“网申/报名开始”、“网申/报名截止”、“笔试/考核”、“成绩公布”文本
+    const activeReg = regs.find((p) => (!p._s || p._s <= today) && p._e >= today)
+      || regs.find((p) => p._s && p._s > today)
+      || regs[regs.length - 1]
+      || allRegs[0];
+    const regStartText = activeReg?.start ? activeReg.start.slice(0, 10)
+      : (isRolling ? "常年滚动" : (activeReg?.tbd ? shortTbd(activeReg.tbd) : "—"));
+    const regEndDate = activeReg?._e || null;
+    const regEndText = activeReg?.end ? activeReg.end.slice(0, 10)
+      : (activeReg?.start && !activeReg.tbd ? activeReg.start.slice(0, 10)
+        : (isRolling ? "招满即止" : (activeReg?.tbd ? shortTbd(activeReg.tbd) : "—")));
+
+    const firstExam = exams[0] || schedule.find((p) => p.type === "exam");
+    const examText = firstExam?.start ? firstExam.start.slice(0, 10) : (firstExam?.tbd ? shortTbd(firstExam.tbd) : "—");
+    const firstScore = scores[0] || schedule.find((p) => p.type === "score");
+    const scoreText = firstScore?.start ? firstScore.start.slice(0, 10) : (firstScore?.tbd ? shortTbd(firstScore.tbd) : "—");
+
+    const updatedStr = e.updated || e.published || "2026-01-01";
+    const updatedDate = parseDate(updatedStr) || new Date(0);
+    const updatedAge = dayDiff(today, updatedDate);
+
+    const regEnd = regs.length ? regs[regs.length - 1]._e : null;
+    const examDate = exams.length ? exams[0]._s : null;
+    const lastDate = dated.reduce((m, p) => (p._e > m ? p._e : m), new Date(0));
+    const _published = parseDate(e.published) || updatedDate;
+
+    const hay = [
+      e.title, e.track, MODULES[mod]?.label, e.category, e.province, e.city, locations.join(" "),
+      e.organization, e.recruit_type, cohorts.join(" "),
+      e.company?.industry, e.company?.nature, e.company?.size,
+      e.degree, e.positions, e.eligibility,
+      e.academic?.degree, (e.academic?.disciplines || []).join(" "), e.academic?.package,
+      (e.tags || []).join(" "), e.note, e.year,
+    ].filter(Boolean).join(" ").toLowerCase();
+
+    return {
+      ...e, mod, cohorts, locations, schedule, status, isRolling, next,
+      regStartText, regEndText, regEndDate, examText, scoreText,
+      updatedStr, updatedDate, updatedAge,
+      regEnd, examDate, lastDate, _published, _hay: hay,
+    };
+  }
+
+  function shortTbd(t) {
+    return String(t || "").replace(/^参考(往年|报道|20\d{2}[^，,]*)[，,]?\s*/, "").slice(0, 26);
+  }
+
+  function normalizeNews(n) {
+    const mod = TRACK_TO_MOD[n.track] || CAT_TO_MOD[n.category] || "civil";
+    const cohorts = Array.isArray(n.cohorts) ? n.cohorts : [];
+    const hay = [n.title, n.track, MODULES[mod]?.label, n.source, n.province, n.category, cohorts.join(" ")].filter(Boolean).join(" ").toLowerCase();
+    return { ...n, mod, cohorts, _hay: hay };
+  }
+
+  // ---------- 搜索 & 筛选 ----------
+  function matchQuery(hay, q) {
+    if (!q) return true;
+    const tokens = q.toLowerCase().split(/[\s,，]+/).filter(Boolean);
+    return tokens.every((t) => (SYNONYMS[t] || [t]).some((alt) => hay.includes(alt.toLowerCase())));
+  }
+  function matchProv(item) {
+    if (!state.prov) return true;
+    if (state.prov === "全国") return item.province === "全国";
+    if (state.prov === "海外/港澳台") {
+      const s = [item.province, ...(item.locations || [])].join(" ");
+      return /香港|澳门|台湾|海外|国际|新加坡/.test(s);
+    }
+    return item.province === state.prov ||
+      (item.province || "").includes(state.prov) ||
+      (item.locations || []).some((loc) => loc.includes(state.prov));
+  }
+
+  function filteredModuleItems({ mod = state.mod, ignoreCohort = false, ignoreCat = false, ignoreStatus = false } = {}) {
+    return state.items.filter((e) =>
+      (!mod || e.mod === mod) &&
+      matchQuery(e._hay, state.q) &&
+      (ignoreCohort || !state.cohort || e.cohorts.includes(state.cohort)) &&
+      (ignoreCat || !state.cat || e.category === state.cat) &&
+      (ignoreStatus || !state.status || e.status === state.status) &&
+      matchProv(e) &&
+      (!state.overseasOnly || e.overseas_ok === true) &&
+      (!state.prevOnly || e.previous_grad_ok === true) &&
+      (!state.freshOnly || e.updatedAge <= 3)
+    );
+  }
+
+  function sortItems(list, mode = state.sort) {
+    const far = 8.64e15;
+    const by = {
+      // 每日更新优先：按更新日期倒序，同日再把报名中/常年招聘排前面
+      updated: (a, b) =>
+        b.updatedStr.localeCompare(a.updatedStr) ||
+        STATUS[a.status].order - STATUS[b.status].order ||
+        ((a.next?.p._s || a.next?.p._e || far) - (b.next?.p._s || b.next?.p._e || far)),
+      smart: (a, b) =>
+        STATUS[a.status].order - STATUS[b.status].order ||
+        b.updatedStr.localeCompare(a.updatedStr) ||
+        (a.status === "done" ? b.lastDate - a.lastDate : ((a.next?.p._s || a.next?.p._e || far) - (b.next?.p._s || b.next?.p._e || far))),
+      regEnd: (a, b) => {
+        const av = a.regEnd && a.regEnd >= today ? a.regEnd : far;
+        const bv = b.regEnd && b.regEnd >= today ? b.regEnd : far;
+        return av - bv || b.updatedStr.localeCompare(a.updatedStr);
+      },
+      exam: (a, b) => {
+        const av = a.examDate && a.examDate >= today ? a.examDate : far;
+        const bv = b.examDate && b.examDate >= today ? b.examDate : far;
+        return av - bv || b.updatedStr.localeCompare(a.updatedStr);
+      },
+    };
+    return list.slice().sort(by[mode] || by.updated);
+  }
+
+  // ---------- 公共单元格组件 ----------
+  function updatedCellHtml(e) {
+    let badge = "";
+    if (e.updatedAge <= 0) badge = `<span class="new-pill">今日</span>`;
+    else if (e.updatedAge <= 3) badge = `<span class="new-pill recent">近3日</span>`;
+    return `${esc(e.updatedStr)}${badge}`;
+  }
+
+  function deadlineCellHtml(e) {
+    if (e.regEndDate && e.regEndDate >= today && e.status === "open") {
+      const d = dayDiff(e.regEndDate, today);
+      const left = d === 0 ? "今天截止!" : `剩${d}天`;
+      return `<span class="deadline-hot">${esc(e.regEndText)}</span><div class="muted" style="font-size:11px">${left}</div>`;
+    }
+    if (e.isRolling && e.regEndText === "招满即止") {
+      return `<span class="deadline-roll">招满即止</span>`;
+    }
+    return esc(e.regEndText);
+  }
+
+  function trackControlHtml(e) {
+    const rec = state.tracker[e.id];
+    if (!rec) {
+      return `<button class="tbl-btn add" data-act="track-add" data-id="${esc(e.id)}">＋ 加入投递</button>`;
+    }
+    const cur = TRACK_STAGES.find((s) => s.id === rec.stage) || TRACK_STAGES[0];
+    return `<select class="status-sel ${cur.cls}" data-act="track-stage" data-id="${esc(e.id)}" aria-label="修改投递进度">` +
+      TRACK_STAGES.map((s) => `<option value="${s.id}" ${s.id === rec.stage ? "selected" : ""}>${s.label}</option>`).join("") +
+      `</select>`;
+  }
+
+  function annBtnHtml(e) {
+    const url = safeUrl(e.links?.announcement);
+    if (!url) return `<span class="muted">—</span>`;
+    return `<a class="tbl-btn ann" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${e.links?.announcement_home ? "🏛️ 官网" : "📄 公告"}</a>`;
+  }
+
+  function applyBtnHtml(e, label = "🚀 投递") {
+    const url = safeUrl(e.links?.registration) || safeUrl(e.links?.announcement);
+    if (!url) return `<span class="muted">—</span>`;
+    return `<a class="tbl-btn apply" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+  }
+
+  // ---------- 渲染：企业招聘 14 列类 Excel 表格（严格按用户指定顺序） ----------
+  function renderCompanyTable(list) {
+    if (!list.length) return emptyHtml();
+    const head = `<thead><tr>
+      <th class="sortable" data-sort="updated">1.更新日期 ↕</th>
+      <th>2.网申开始日期</th>
+      <th>3.企业名称</th>
+      <th>4.官方公告</th>
+      <th>5.企业性质</th>
+      <th>6.行业</th>
+      <th>7.学历要求</th>
+      <th>8.招聘岗位</th>
+      <th>9.岗位地点</th>
+      <th>10.加入投递列表</th>
+      <th>11.投递入口</th>
+      <th class="sortable" data-sort="regEnd">12.网申截止日期 ↕</th>
+      <th>13.企业规模</th>
+      <th>14.投递范围说明（海外/往届）</th>
+    </tr></thead>`;
+
+    const rows = list.map((e) => {
+      const loc = e.locations.length ? e.locations.slice(0, 4).join("、") + (e.locations.length > 4 ? `等${e.locations.length}城` : "") : (e.province || "—");
+      const cohortPills = e.cohorts.map((c) => `<span class="tag ${/实习/.test(c) ? "intern" : "cohort"}">${esc(c)}</span>`).join("");
+      return `<tr class="${e.updatedAge <= 0 ? "is-today" : ""}">
+        <td class="col-date">${updatedCellHtml(e)}</td>
+        <td class="col-date">${esc(e.regStartText)}</td>
+        <td class="col-name">
+          <span class="cell-title" data-act="detail" data-id="${esc(e.id)}">${esc(e.organization || e.short || e.title)}</span>
+          <div class="cell-sub">${cohortPills}${e.recruit_type ? `<span class="tag">${esc(e.recruit_type)}</span>` : ""}</div>
+        </td>
+        <td class="col-btn">${annBtnHtml(e)}</td>
+        <td class="col-short"><span class="tag cat">${esc(e.company?.nature || e.category)}</span></td>
+        <td class="col-mid">${esc(e.company?.industry || "—")}</td>
+        <td class="col-mid">${esc(e.degree || "本科及以上")}</td>
+        <td class="col-pos">${esc(e.positions || e.title)}</td>
+        <td class="col-mid">${esc(loc)}</td>
+        <td class="col-btn">${trackControlHtml(e)}</td>
+        <td class="col-btn">${applyBtnHtml(e, "🚀 投递")}</td>
+        <td class="col-date">${deadlineCellHtml(e)}</td>
+        <td class="col-short">${esc(e.company?.size || "—")}</td>
+        <td class="col-elig">${esc(e.eligibility || e.note || "以官方公告为准")}</td>
+      </tr>`;
+    }).join("");
+    return `<table class="excel-table">${head}<tbody>${rows}</tbody></table>`;
+  }
+
+  // ---------- 渲染：高校科研 类 Excel 表格 ----------
+  function renderAcademicTable(list) {
+    if (!list.length) return emptyHtml();
+    const head = `<thead><tr>
+      <th class="sortable" data-sort="updated">1.更新日期 ↕</th>
+      <th>2.申请开始</th>
+      <th>3.院校 / 院所</th>
+      <th>4.官方公告</th>
+      <th>5.岗位 / 类型</th>
+      <th>6.学科方向</th>
+      <th>7.学历要求</th>
+      <th>8.招聘岗位 / 项目</th>
+      <th>9.岗位地点</th>
+      <th>10.加入投递列表</th>
+      <th>11.申请入口</th>
+      <th class="sortable" data-sort="regEnd">12.申请截止 ↕</th>
+      <th>13.资助 / 待遇提示</th>
+      <th>14.申请范围说明（海外/往届）</th>
+    </tr></thead>`;
+
+    const rows = list.map((e) => {
+      const loc = e.locations.length ? e.locations.join("、") : (e.province || "—");
+      const disc = (e.academic?.disciplines || []).join(" / ") || "—";
+      const cohortPills = e.cohorts.map((c) => `<span class="tag ${/实习/.test(c) ? "intern" : "cohort"}">${esc(c)}</span>`).join("");
+      return `<tr class="${e.updatedAge <= 0 ? "is-today" : ""}">
+        <td class="col-date">${updatedCellHtml(e)}</td>
+        <td class="col-date">${esc(e.regStartText)}</td>
+        <td class="col-name">
+          <span class="cell-title" data-act="detail" data-id="${esc(e.id)}">${esc(e.organization || e.short)}</span>
+          <div class="cell-sub">${cohortPills}${e.recruit_type ? `<span class="tag">${esc(e.recruit_type)}</span>` : ""}</div>
+        </td>
+        <td class="col-btn">${annBtnHtml(e)}</td>
+        <td class="col-short"><span class="tag acad">${esc(e.category)}</span></td>
+        <td class="col-mid">${esc(disc)}</td>
+        <td class="col-mid">${esc(e.degree || e.academic?.degree || "—")}</td>
+        <td class="col-pos">${esc(e.positions || e.title)}</td>
+        <td class="col-mid">${esc(loc)}</td>
+        <td class="col-btn">${trackControlHtml(e)}</td>
+        <td class="col-btn">${applyBtnHtml(e, "📬 申请")}</td>
+        <td class="col-date">${deadlineCellHtml(e)}</td>
+        <td class="col-mid">${esc(e.academic?.package || "以官方简章为准")}</td>
+        <td class="col-elig">${esc(e.eligibility || e.note || "以官方公告为准")}</td>
+      </tr>`;
+    }).join("");
+    return `<table class="excel-table">${head}<tbody>${rows}</tbody></table>`;
+  }
+
+  // ---------- 渲染：考公考编 类 Excel 表格 ----------
+  function renderCivilTable(list) {
+    if (!list.length) return emptyHtml();
+    const head = `<thead><tr>
+      <th class="sortable" data-sort="updated">1.更新日期 ↕</th>
+      <th>2.报名开始</th>
+      <th>3.考试 / 招录名称</th>
+      <th>4.官方公告</th>
+      <th>5.类别</th>
+      <th>6.地区</th>
+      <th>7.学历要求</th>
+      <th>8.招录岗位 / 单位</th>
+      <th class="sortable" data-sort="exam">9.笔试时间 ↕</th>
+      <th>10.加入投递列表</th>
+      <th>11.报名入口</th>
+      <th class="sortable" data-sort="regEnd">12.报名截止 ↕</th>
+      <th>13.成绩公布</th>
+      <th>14.报考范围说明</th>
+    </tr></thead>`;
+
+    const rows = list.map((e) => {
+      const st = STATUS[e.status];
+      return `<tr class="${e.updatedAge <= 0 ? "is-today" : ""}">
+        <td class="col-date">${updatedCellHtml(e)}</td>
+        <td class="col-date">${esc(e.regStartText)}</td>
+        <td class="col-name">
+          <span class="cell-title" data-act="detail" data-id="${esc(e.id)}">${esc(e.title)}</span>
+          <div class="cell-sub"><span class="status ${st.cls}">${st.label}</span></div>
+        </td>
+        <td class="col-btn">${annBtnHtml(e)}</td>
+        <td class="col-short"><span class="tag cat">${esc(e.category)}</span></td>
+        <td class="col-short">📍${esc(e.province)}</td>
+        <td class="col-mid">${esc(e.degree || "—")}</td>
+        <td class="col-pos">${esc(e.positions || e.organization || "—")}</td>
+        <td class="col-date">${esc(e.examText)}</td>
+        <td class="col-btn">${trackControlHtml(e)}</td>
+        <td class="col-btn">${applyBtnHtml(e, "✍️ 报名")}</td>
+        <td class="col-date">${deadlineCellHtml(e)}</td>
+        <td class="col-date">${esc(e.scoreText)}</td>
+        <td class="col-elig">${esc(e.eligibility || e.note || "以官方招考公告为准")}</td>
+      </tr>`;
+    }).join("");
+    return `<table class="excel-table">${head}<tbody>${rows}</tbody></table>`;
+  }
+
+  function emptyHtml() {
+    return `<div class="empty">😶 当前筛选条件下暂无匹配记录。试试重置筛选、切换模块，或<a href="${esc(CFG.repoUrl)}/issues/new/choose" target="_blank" rel="noopener">提交补充</a>。</div>`;
+  }
+
+  // ---------- 渲染：卡片视图（可选切换） ----------
+  function cardHtml(e) {
+    const st = STATUS[e.status];
+    const loc = e.locations.length ? e.locations.slice(0, 3).join("·") + (e.locations.length > 3 ? ` 等${e.locations.length}城` : "") : e.province;
+    const tags = [
+      `<span class="tag cat">${esc(e.company?.nature || e.category)}</span>`,
+      ...e.cohorts.map((c) => `<span class="tag ${/实习/.test(c) ? "intern" : "cohort"}">${/实习/.test(c) ? "🌱" : "🎓"} ${esc(c)}</span>`),
+      loc ? `<span class="tag">📍${esc(loc)}</span>` : "",
+      e.company?.industry ? `<span class="tag">${esc(e.company.industry)}</span>` : "",
+      e.company?.size ? `<span class="tag">${esc(e.company.size)}</span>` : "",
+      e.updatedAge <= 0 ? `<span class="new-pill">今日更新</span>` : "",
+    ].filter(Boolean).join("");
+
+    const tl = e.schedule.slice(0, 4).map((p) => {
+      let cls = "";
+      if (p._s || p._e) cls = p._e < today ? "past" : (!p._s || p._s <= today ? "now" : "");
+      return `<li class="${cls}"><span class="tl-name">${esc(p.name)}</span><span>${fmtRange(p)}</span></li>`;
+    }).join("");
+
+    return `<article class="card">
+      <div class="card-head">
+        <h3 class="card-title" data-act="detail" data-id="${esc(e.id)}">${esc(e.title)}</h3>
+        <span class="status ${st.cls}">${st.label}</span>
+      </div>
+      <div class="tags">${tags}</div>
+      <div class="sub-meta">
+        <span>🕒 更新：${esc(e.updatedStr)}</span>
+        ${e.degree ? `<span>🎓 ${esc(e.degree)}</span>` : ""}
+      </div>
+      ${e.positions ? `<div class="sub-meta">💼 ${esc(e.positions)}</div>` : ""}
+      ${e.eligibility ? `<div class="sub-meta">📋 ${esc(e.eligibility)}</div>` : ""}
+      <ul class="timeline">${tl}</ul>
+      <div class="card-actions">
+        ${annBtnHtml(e)}
+        ${applyBtnHtml(e, e.mod === "civil" ? "✍️ 报名入口" : e.mod === "academic" ? "📬 申请入口" : "🚀 去投递")}
+        ${trackControlHtml(e)}
+        <button class="tbl-btn" data-act="ics" data-id="${esc(e.id)}">🗓️ 日历</button>
+      </div>
+    </article>`;
+  }
+
+  // ---------- 渲染：统计条 ----------
+  function statsHtml(list, includeTracker = false) {
+    const fresh = list.filter((e) => e.updatedAge <= 3).length;
+    const open = list.filter((e) => e.status === "open").length;
+    const roll = list.filter((e) => e.status === "rolling").length;
+    const exam = list.filter((e) => e.status === "exam").length;
+    const score = list.filter((e) => e.status === "score").length;
+    const boxes = [
+      { k: "fresh", cls: "s-fresh", n: fresh, l: "近3日更新" },
+      { k: "open", cls: "s-open", n: open, l: "正在报名/网申" },
+      { k: "rolling", cls: "s-rolling", n: roll, l: "常年/招满即止" },
+      { k: "exam", cls: "s-exam", n: exam, l: "待考试/面试" },
+      { k: "score", cls: "s-score", n: score, l: "待出成绩" },
+      includeTracker
+        ? { k: "tracker", cls: "s-track", n: Object.keys(state.tracker).length, l: "我的投递清单" }
+        : { k: "soon", cls: "s-soon", n: list.filter((e) => e.status === "soon").length, l: "即将开始" },
+    ];
+    return boxes.map((b) => `<div class="stat ${b.cls} ${(b.k === "fresh" && state.freshOnly) || state.status === b.k ? "active" : ""}" data-stat="${b.k}"><b>${b.n}</b><span>${b.l}</span></div>`).join("");
+  }
+
+  // ---------- 渲染：日历总表 ----------
+  function calendarEvents(list) {
+    const map = {};
+    const add = (key, ev) => (map[key] = map[key] || []).push(ev);
+    list.forEach((e) => e.schedule.forEach((p) => {
+      if (!p._s && !p._e) return;
+      const cls = calClass(p.type);
+      if (!p._s && p._e) { add(toKey(p._e), { e, label: `${p.name}截止`, cls }); return; }
+      const sKey = toKey(p._s), eKey = toKey(p._e);
+      if (sKey === eKey) add(sKey, { e, label: p.name, cls });
+      else {
+        add(sKey, { e, label: `${p.name}开始`, cls });
+        add(eKey, { e, label: `${p.name}截止`, cls });
+      }
+    }));
+    return map;
+  }
+
+  function renderCalendarView() {
+    const allMatched = state.items.filter((e) => matchQuery(e._hay, state.q));
+    $("#globalStats").innerHTML = statsHtml(allMatched, true);
+
+    const modButtons = [
+      { id: "", label: `全部模块 (${allMatched.length})` },
+      { id: "civil", label: `🏛️ 考公考编 (${allMatched.filter((e) => e.mod === "civil").length})` },
+      { id: "company", label: `🏢 企业招聘 (${allMatched.filter((e) => e.mod === "company").length})` },
+      { id: "academic", label: `🎓 高校科研 (${allMatched.filter((e) => e.mod === "academic").length})` },
+    ];
+    $("#calModuleChips").innerHTML = modButtons.map((m) =>
+      `<button class="chip ${state.calMod === m.id ? "active" : ""}" data-cal-mod="${m.id}">${m.label}</button>`
+    ).join("");
+
+    const scoped = state.calMod ? allMatched.filter((e) => e.mod === state.calMod) : allMatched;
+    if (!state.calMonth) state.calMonth = new Date(today.getFullYear(), today.getMonth(), 1);
+    const m = state.calMonth;
+    $("#calTitle").textContent = `${m.getFullYear()}年${m.getMonth() + 1}月`;
+    const evMap = calendarEvents(scoped);
+    const startOffset = (m.getDay() + 6) % 7;
+    const start = new Date(m.getFullYear(), m.getMonth(), 1 - startOffset);
+    const cells = ["一", "二", "三", "四", "五", "六", "日"].map((w) => `<div class="cal-head">${w}</div>`);
+    for (let i = 0; i < 42; i++) {
+      const d = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
+      if (i >= 35 && d.getMonth() !== m.getMonth()) break;
+      const key = toKey(d);
+      const evs = evMap[key] || [];
+      const cls = ["cal-cell", d.getMonth() !== m.getMonth() ? "other" : "", key === todayKey ? "today" : "", key === state.calSelected ? "selected" : ""].join(" ");
+      const shown = evs.slice(0, 3).map((v) => {
+        const st = v.e.short || v.e.organization || v.e.category;
+        const pref = v.e.mod === "civil" && v.e.province && !/全国|多省/.test(v.e.province) && !st.startsWith(v.e.province) ? v.e.province : "";
+        return `<div class="cal-ev ${v.cls}" title="${esc(v.e.title + " · " + v.label)}">${esc(v.label)}·${esc(pref)}${esc(st)}</div>`;
+      }).join("");
+      const more = evs.length > 3 ? `<div class="cal-more">+${evs.length - 3} 项</div>` : "";
+      cells.push(`<div class="${cls}" data-day="${key}"><span class="cal-num">${d.getDate()}</span>${shown}${more}</div>`);
+    }
+    $("#calendar").innerHTML = cells.join("");
+
+    // 点击日期详情
+    const key = state.calSelected;
+    if (!key) {
+      $("#calDayDetail").innerHTML = `<p class="hint">点击上方任意日期，查看当天的报名、网申截止、笔试或博士申请节点。</p>`;
+    } else {
+      const evs = evMap[key] || [];
+      $("#calDayDetail").innerHTML = `<h3>${esc(fmtDate(key))} · 共 ${evs.length} 项</h3>` +
+        (evs.length ? evs.map((v) => `<div class="cal-detail-item">
+          <div class="cal-detail-main" data-act="detail" data-id="${esc(v.e.id)}">
+            <i class="dot ${v.cls}"></i>
+            <span class="tag">${MODULES[v.e.mod].icon}${MODULES[v.e.mod].label}</span>
+            <b>${esc(v.label)}</b>
+            <span>${esc(v.e.title)}</span>
+          </div>
+          <div style="display:flex;gap:6px;flex-shrink:0">${annBtnHtml(v.e)}${trackControlHtml(v.e)}</div>
+        </div>`).join("") : `<p class="hint">当天没有记录节点。</p>`);
+    }
+
+    // 每日最新更新速览表（跨模块前 12 条）
+    const recent = sortItems(scoped, "updated").slice(0, 12);
+    $("#recentTableWrap").innerHTML = `<table class="excel-table">
+      <thead><tr>
+        <th>更新日期</th><th>所属模块</th><th>名称 / 企业 / 院校</th><th>届别 / 类别</th><th>开始日期</th><th>截止 / 笔试</th><th>官方公告</th><th>加入投递列表</th><th>投递/报名入口</th>
+      </tr></thead>
+      <tbody>${recent.map((e) => `<tr class="${e.updatedAge <= 0 ? "is-today" : ""}">
+        <td class="col-date">${updatedCellHtml(e)}</td>
+        <td class="col-short"><button class="tbl-btn" data-jump="${e.mod}">${MODULES[e.mod].icon} ${MODULES[e.mod].label}</button></td>
+        <td class="col-name"><span class="cell-title" data-act="detail" data-id="${esc(e.id)}">${esc(e.title)}</span></td>
+        <td class="col-mid"><div class="tags"><span class="tag cat">${esc(e.category)}</span>${e.cohorts.slice(0, 2).map((c) => `<span class="tag ${/实习/.test(c) ? "intern" : "cohort"}">${esc(c)}</span>`).join("")}</div></td>
+        <td class="col-date">${esc(e.regStartText)}</td>
+        <td class="col-date">${deadlineCellHtml(e)}</td>
+        <td class="col-btn">${annBtnHtml(e)}</td>
+        <td class="col-btn">${trackControlHtml(e)}</td>
+        <td class="col-btn">${applyBtnHtml(e, e.mod === "civil" ? "✍️ 报名" : e.mod === "academic" ? "📬 申请" : "🚀 投递")}</td>
+      </tr>`).join("")}</tbody></table>`;
+  }
+
+  // ---------- 渲染：三大独立模块（考公考编 / 企业招聘 / 高校科研） ----------
+  function renderModuleView() {
+    const mod = state.mod;
+    const modAll = state.items.filter((e) => e.mod === mod && matchQuery(e._hay, state.q));
+    $("#modStats").innerHTML = statsHtml(modAll, false);
+    $("#catLabel").textContent = MODULES[mod]?.catLabel || "类别";
+
+    // 届别行（企业招聘、高校科研常显；考公考编隐藏）
+    const showCohort = mod !== "civil";
+    $("#cohortRow").classList.toggle("hidden", !showCohort);
+    if (showCohort) {
+      const cBase = filteredModuleItems({ ignoreCohort: true, ignoreStatus: true });
+      const cCounts = {};
+      COHORT_ORDER.forEach((c) => (cCounts[c] = 0));
+      cBase.forEach((e) => e.cohorts.forEach((c) => (cCounts[c] = (cCounts[c] || 0) + 1)));
+      $("#cohortChips").innerHTML = [`<button class="chip cohort-chip ${!state.cohort ? "active" : ""}" data-cohort="">全部届别</button>`]
+        .concat(COHORT_ORDER.map((k) => `<button class="chip cohort-chip ${state.cohort === k ? "active" : ""}" data-cohort="${esc(k)}">${esc(k)}<small>${cCounts[k]}</small></button>`)).join("");
+    }
+
+    // 类别 / 性质行
+    const catBase = filteredModuleItems({ ignoreCat: true, ignoreStatus: true });
+    const cats = {};
+    state.items.filter((e) => e.mod === mod).forEach((e) => (cats[e.category] = 0));
+    catBase.forEach((e) => (cats[e.category] = (cats[e.category] || 0) + 1));
+    const catKeys = Object.keys(cats).sort((a, b) => (CAT_ORDER.indexOf(a) + 1 || 99) - (CAT_ORDER.indexOf(b) + 1 || 99));
+    $("#categoryChips").innerHTML = [`<button class="chip ${!state.cat ? "active" : ""}" data-cat="">全部</button>`]
+      .concat(catKeys.map((k) => `<button class="chip ${state.cat === k ? "active" : ""}" data-cat="${esc(k)}">${esc(k)}<small>${cats[k]}</small></button>`)).join("");
+
+    // 状态行
+    const sBase = filteredModuleItems({ ignoreStatus: true });
+    $("#statusChips").innerHTML = [`<button class="chip ${!state.status ? "active" : ""}" data-status="">全部</button>`]
+      .concat(Object.entries(STATUS).map(([k, v]) => `<button class="chip ${state.status === k ? "active" : ""}" data-status="${k}">${v.label}<small>${sBase.filter((e) => e.status === k).length}</small></button>`)).join("");
+
+    $("#chkOverseas").checked = state.overseasOnly;
+    $("#chkPrev").checked = state.prevOnly;
+    $("#chkFresh").checked = state.freshOnly;
+    $("#sortSelect").value = state.sort;
+
+    const list = sortItems(filteredModuleItems(), state.sort);
+    const infoParts = [`${MODULES[mod].icon} ${MODULES[mod].label} · 共 ${list.length} 条`];
+    if (state.cohort) infoParts.push(`届别：${state.cohort}`);
+    if (state.cat) infoParts.push(`${MODULES[mod].catLabel}：${state.cat}`);
+    if (state.q) infoParts.push(`关键词「${state.q}」`);
+    infoParts.push("默认按每日更新倒序显示，支持横向滚动查看全部列");
+    $("#resultInfo").textContent = infoParts.join(" · ");
+
+    $$(".seg-btn").forEach((b) => b.classList.toggle("active", b.dataset.layout === state.layout));
+    if (state.layout === "table") {
+      $("#tableContainer").hidden = false;
+      $("#cardContainer").hidden = true;
+      $("#tableContainer").innerHTML =
+        mod === "company" ? renderCompanyTable(list) :
+        mod === "academic" ? renderAcademicTable(list) :
+        renderCivilTable(list);
+    } else {
+      $("#tableContainer").hidden = true;
+      $("#cardContainer").hidden = false;
+      $("#cardContainer").innerHTML = list.length ? list.map(cardHtml).join("") : emptyHtml();
+    }
+  }
+
+  // ---------- 渲染：我的投递列表（本地进度追踪） ----------
+  function renderTrackerView() {
+    const trackedIds = Object.keys(state.tracker);
+    const tracked = trackedIds
+      .map((id) => {
+        const e = state.items.find((x) => x.id === id);
+        return e ? { e, rec: state.tracker[id] } : null;
+      })
+      .filter(Boolean)
+      .filter(({ e }) => matchQuery(e._hay, state.q));
+
+    const countStage = (sid) => tracked.filter((x) => x.rec.stage === sid).length;
+    $("#trackerStats").innerHTML = [
+      { id: "", cls: "s-track", l: "全部投递", n: tracked.length },
+      { id: "todo", cls: "s-soon", l: "待投递", n: countStage("todo") },
+      { id: "applied", cls: "s-open", l: "已投递/报名", n: countStage("applied") },
+      { id: "test", cls: "s-exam", l: "笔试/测评", n: countStage("test") },
+      { id: "interview", cls: "s-score", l: "面试/考核", n: countStage("interview") },
+      { id: "offer", cls: "s-rolling", l: "Offer/录用", n: countStage("offer") },
+    ].map((s) => `<div class="stat ${s.cls} ${state.trackerStage === s.id ? "active" : ""}" data-tstage="${s.id}"><b>${s.n}</b><span>${s.l}</span></div>`).join("");
+
+    $("#trackerFilterChips").innerHTML = [`<button class="chip ${!state.trackerStage ? "active" : ""}" data-tstage="">全部<small>${tracked.length}</small></button>`]
+      .concat(TRACK_STAGES.map((s) => `<button class="chip ${state.trackerStage === s.id ? "active" : ""}" data-tstage="${s.id}">${s.label}<small>${countStage(s.id)}</small></button>`)).join("");
+
+    const shown = state.trackerStage ? tracked.filter((x) => x.rec.stage === state.trackerStage) : tracked;
+    if (!shown.length) {
+      $("#trackerTableWrap").innerHTML = `<div class="empty">📌 投递清单还是空的。<br>在「考公考编」「企业招聘」「高校科研」表格第 10 列点 <b>＋ 加入投递</b>，即可在本机追踪网申、笔试、面试与 Offer 进度。</div>`;
+      return;
+    }
+
+    $("#trackerTableWrap").innerHTML = `<table class="excel-table">
+      <thead><tr>
+        <th>所属模块</th><th>名称 / 企业 / 院校</th><th>届别 / 类别</th><th>截止日期</th><th>投递进度（可随时改）</th><th>个人备注（自动存本机）</th><th>官方公告</th><th>投递入口</th><th>操作</th>
+      </tr></thead>
+      <tbody>${shown.map(({ e, rec }) => `<tr>
+        <td class="col-short"><span class="tag">${MODULES[e.mod].icon} ${MODULES[e.mod].label}</span></td>
+        <td class="col-name"><span class="cell-title" data-act="detail" data-id="${esc(e.id)}">${esc(e.title)}</span></td>
+        <td class="col-mid"><div class="tags"><span class="tag cat">${esc(e.category)}</span>${e.cohorts.map((c) => `<span class="tag ${/实习/.test(c) ? "intern" : "cohort"}">${esc(c)}</span>`).join("")}</div></td>
+        <td class="col-date">${deadlineCellHtml(e)}</td>
+        <td class="col-btn">${trackControlHtml(e)}</td>
+        <td class="col-note"><input type="text" value="${esc(rec.note || "")}" placeholder="记一下岗位/内推/笔试时间..." data-act="track-note" data-id="${esc(e.id)}" /></td>
+        <td class="col-btn">${annBtnHtml(e)}</td>
+        <td class="col-btn">${applyBtnHtml(e, "🚀 前往")}</td>
+        <td class="col-btn"><button class="tbl-btn del" data-act="track-del" data-id="${esc(e.id)}">移除</button></td>
+      </tr>`).join("")}</tbody></table>`;
+  }
+
+  // ---------- 渲染：每日公告 ----------
+  const NEWS_PAGE = 40;
+  function renderNewsView() {
+    const matched = state.news.filter((n) => matchQuery(n._hay, state.q));
+    $("#newsModChips").innerHTML = [
+      { id: "", l: `全部 (${matched.length})` },
+      { id: "civil", l: `🏛️ 考公考编 (${matched.filter((n) => n.mod === "civil").length})` },
+      { id: "company", l: `🏢 企业招聘 (${matched.filter((n) => n.mod === "company").length})` },
+      { id: "academic", l: `🎓 高校科研 (${matched.filter((n) => n.mod === "academic").length})` },
+    ].map((m) => `<button class="chip ${state.newsMod === m.id ? "active" : ""}" data-news-mod="${m.id}">${m.l}</button>`).join("");
+
+    const list = state.newsMod ? matched.filter((n) => n.mod === state.newsMod) : matched;
+    const page = list.slice(0, state.newsPage * NEWS_PAGE);
+    $("#newsList").innerHTML = page.length ? page.map((n) => {
+      const ex = n.extracted && Object.keys(n.extracted).length
+        ? `<div class="news-extract">🤖 自动识别：${Object.entries(n.extracted).map(([k, v]) => `${esc(k)} ${esc(v)}`).join("；")}</div>` : "";
+      const cTags = (n.cohorts || []).map((c) => `<span class="tag ${/实习/.test(c) ? "intern" : "cohort"}">${esc(c)}</span>`).join("");
+      return `<div class="news-item">
+        <span class="news-date">${esc(n.date || "")}</span>
+        <div class="news-body">
+          <a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a>
+          <div class="tags" style="margin-top:4px">${n.category ? `<span class="tag cat">${esc(n.category)}</span>` : ""}${cTags}${n.province ? `<span class="tag">📍${esc(n.province)}</span>` : ""}<span class="tag">来源：${esc(n.source || "")}</span></div>
+          ${ex}
+        </div></div>`;
+    }).join("") : `<div class="empty">当前条件下暂无匹配公告。</div>`;
+    $("#newsMore").hidden = list.length <= page.length;
+  }
+
+  // ---------- 渲染：官方入口 ----------
+  const SRC_GROUP_ORDER = ["国家级", "省级", "央企国企", "银行金融", "私企校招", "外企校招", "高校科研", "其他"];
+  function renderSourcesView() {
+    const matched = state.sources.filter((s) =>
+      matchQuery([s.name, s.province, s.category, s.group, s.industry].join(" ").toLowerCase(), state.q));
+    const counts = {};
+    matched.forEach((s) => { const g = s.group || "其他"; counts[g] = (counts[g] || 0) + 1; });
+    const availGroups = Object.keys(counts).sort((a, b) => (SRC_GROUP_ORDER.indexOf(a) + 1 || 99) - (SRC_GROUP_ORDER.indexOf(b) + 1 || 99));
+
+    $("#sourceGroupChips").innerHTML = [`<button class="chip ${!state.srcGroup ? "active" : ""}" data-src-group="">全部<small>${matched.length}</small></button>`]
+      .concat(availGroups.map((g) => `<button class="chip ${state.srcGroup === g ? "active" : ""}" data-src-group="${esc(g)}">${esc(g)}<small>${counts[g]}</small></button>`)).join("");
+
+    const shownGroups = state.srcGroup && counts[state.srcGroup] ? [state.srcGroup] : availGroups;
+    const byGroup = {};
+    matched.forEach((s) => { const g = s.group || "其他"; (byGroup[g] = byGroup[g] || []).push(s); });
+
+    $("#sourceList").innerHTML = shownGroups.map((g) => `<div class="source-group"><h3>${esc(g)}（${byGroup[g].length}）</h3><div class="source-grid">` +
+      byGroup[g].map((s) => `<a class="source-item" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">
+        <span>${s.province && g === "省级" ? `【${esc(s.province)}】` : ""}${esc(s.name)}${s.industry ? ` <span class="tag">${esc(s.industry)}</span>` : ""}${s.crawl?.enabled ? ` <span class="tag verified">自动采集</span>` : ""}</span>
+        <small>${esc(s.url)}</small>
+      </a>`).join("") +
+      `</div></div>`).join("") || `<div class="empty">没有匹配的官方入口。</div>`;
+  }
+
+  // ---------- 详情弹窗 ----------
+  function openDetail(id) {
+    const e = state.items.find((x) => x.id === id);
+    if (!e) return;
+    const st = STATUS[e.status];
+    const rows = [
+      ["状态", `<span class="status ${st.cls}">${st.label}</span>`],
+      ["更新日期", updatedCellHtml(e)],
+      ["所属模块", `${MODULES[e.mod].icon} ${MODULES[e.mod].label} · ${esc(e.company?.nature || e.category)}`],
+      e.cohorts.length && ["面向届别", e.cohorts.map((c) => `<span class="tag ${/实习/.test(c) ? "intern" : "cohort"}">${esc(c)}</span>`).join(" ")],
+      e.organization && ["单位 / 企业 / 院校", esc(e.organization)],
+      e.company?.industry && ["所属行业", esc(e.company.industry)],
+      e.company?.size && ["企业规模", esc(e.company.size)],
+      e.degree && ["学历要求", esc(e.degree)],
+      e.positions && ["招聘岗位", esc(e.positions)],
+      ["岗位地点", esc(e.locations.length ? e.locations.join("、") : e.province)],
+      e.academic?.disciplines?.length && ["学科方向", esc(e.academic.disciplines.join("、"))],
+      e.academic?.package && ["资助 / 待遇", esc(e.academic.package)],
+      e.eligibility && ["投递范围（海外/往届）", esc(e.eligibility)],
+      e.published && ["公告发布", esc(fmtDate(e.published))],
+      ["数据状态", e.verified ? "✔ 已对照官方原文核实" : "⚠ 待核实（请以官方公告为准）"],
+    ].filter(Boolean);
+
+    const tl = e.schedule.map((p) => {
+      let cls = "";
+      if (p._s || p._e) cls = p._e < today ? "past" : (!p._s || p._s <= today ? "now" : "");
+      return `<li class="${cls}"><span class="tl-name">${esc(p.name)}</span><span>${fmtRange(p)}</span></li>`;
+    }).join("");
+
+    $("#detailContent").innerHTML = `
+      <h2>${esc(e.title)}</h2>
+      <table class="detail-table">${rows.map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join("")}</table>
+      <h3 style="font-size:14.5px;margin:14px 0 6px">📅 完整时间节点</h3>
+      <ul class="timeline">${tl}</ul>
+      ${e.note ? `<p class="detail-note">📝 ${esc(e.note)}</p>` : ""}
+      <div class="card-actions" style="margin-top:14px">
+        ${annBtnHtml(e)}
+        ${applyBtnHtml(e, e.mod === "civil" ? "✍️ 报名入口" : e.mod === "academic" ? "📬 申请入口" : "🚀 投递入口")}
+        ${trackControlHtml(e)}
+        <button class="tbl-btn" data-act="ics" data-id="${esc(e.id)}">🗓️ 加入日历</button>
+        <button class="tbl-btn" data-act="share" data-id="${esc(e.id)}">🔗 复制链接</button>
+        <a class="tbl-btn" href="${esc(issueUrl(e))}" target="_blank" rel="noopener">✏️ 纠错</a>
+      </div>`;
+    const dlg = $("#detailDialog");
+    if (!dlg.open) dlg.showModal();
+    setHash({ exam: id });
+  }
+
+  // ---------- 导出 CSV（UTF-8 BOM，Windows Excel 直接打开不乱码）与 ICS ----------
+  const csvEsc = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  function exportCurrentCsv() {
+    const list = sortItems(filteredModuleItems(), state.sort);
+    if (!list.length) return toast("当前没有可导出的数据");
+    let headers, rows;
+    if (state.mod === "company") {
+      headers = ["更新日期", "网申开始日期", "企业名称", "面向届别", "官方公告链接", "企业性质", "行业", "学历要求", "招聘岗位", "岗位地点", "投递进度", "投递入口链接", "网申截止日期", "企业规模", "投递范围说明（海外/往届）"];
+      rows = list.map((e) => [
+        e.updatedStr, e.regStartText, e.organization || e.title, e.cohorts.join("/"),
+        e.links?.announcement || "", e.company?.nature || e.category, e.company?.industry || "",
+        e.degree || "", e.positions || "", e.locations.join("、") || e.province,
+        stageLabel(e.id), e.links?.registration || e.links?.announcement || "",
+        e.regEndText, e.company?.size || "", e.eligibility || "",
+      ]);
+    } else if (state.mod === "academic") {
+      headers = ["更新日期", "申请开始", "院校/院所", "岗位类型", "学科方向", "学历要求", "招聘岗位/项目", "地点", "投递进度", "官方公告", "申请入口", "申请截止", "资助/待遇", "申请范围说明"];
+      rows = list.map((e) => [
+        e.updatedStr, e.regStartText, e.organization || e.title, e.category,
+        (e.academic?.disciplines || []).join("/"), e.degree || "", e.positions || "",
+        e.locations.join("、") || e.province, stageLabel(e.id),
+        e.links?.announcement || "", e.links?.registration || "", e.regEndText,
+        e.academic?.package || "", e.eligibility || "",
+      ]);
+    } else {
+      headers = ["更新日期", "报名开始", "考试名称", "类别", "地区", "招录单位", "学历要求", "笔试时间", "投递进度", "官方公告", "报名入口", "报名截止", "成绩公布", "报考范围说明"];
+      rows = list.map((e) => [
+        e.updatedStr, e.regStartText, e.title, e.category, e.province, e.organization || "",
+        e.degree || "", e.examText, stageLabel(e.id),
+        e.links?.announcement || "", e.links?.registration || "", e.regEndText,
+        e.scoreText, e.eligibility || "",
+      ]);
+    }
+    const csv = "\uFEFF" + [headers, ...rows].map((r) => r.map(csvEsc).join(",")).join("\r\n");
+    download(`职考日历-${MODULES[state.mod].label}-${todayKey}.csv`, csv, "text/csv");
+    toast(`已导出 ${list.length} 条记录到 CSV（Excel 可直接打开）`);
+  }
+
+  function exportTrackerCsv() {
+    const tracked = Object.keys(state.tracker).map((id) => ({ e: state.items.find((x) => x.id === id), rec: state.tracker[id] })).filter((x) => x.e);
+    if (!tracked.length) return toast("投递清单为空");
+    const headers = ["所属模块", "名称/企业/院校", "届别", "类别", "投递进度", "个人备注", "截止日期", "官方公告", "投递入口"];
+    const rows = tracked.map(({ e, rec }) => [
+      MODULES[e.mod].label, e.title, e.cohorts.join("/"), e.category,
+      (TRACK_STAGES.find((s) => s.id === rec.stage) || TRACK_STAGES[0]).label,
+      rec.note || "", e.regEndText, e.links?.announcement || "", e.links?.registration || "",
+    ]);
+    const csv = "\uFEFF" + [headers, ...rows].map((r) => r.map(csvEsc).join(",")).join("\r\n");
+    download(`我的投递进度表-${todayKey}.csv`, csv, "text/csv");
+    toast(`已导出 ${tracked.length} 条投递进度`);
+  }
+
+  function stageLabel(id) {
+    const rec = state.tracker[id];
+    if (!rec) return "未加入";
+    return (TRACK_STAGES.find((s) => s.id === rec.stage) || TRACK_STAGES[0]).label;
+  }
+
+  function icsFor(exams) {
+    const fmt = (d) => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}`;
+    const escI = (s) => String(s || "").replace(/([,;\\])/g, "\\$1").replace(/\n/g, "\\n");
+    const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+    const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//gongkao-calendar//CN", "CALSCALE:GREGORIAN", "X-WR-CALNAME:职考日历"];
+    exams.forEach((e) => e.schedule.forEach((p, i) => {
+      if (!p._s && !p._e) return;
+      const startD = p._s || p._e;
+      const end = new Date(p._e.getFullYear(), p._e.getMonth(), p._e.getDate() + 1);
+      const url = safeUrl(e.links?.announcement) || "";
+      const cTag = e.cohorts.length ? `[${e.cohorts.join("/")}]` : "";
+      lines.push("BEGIN:VEVENT",
+        `UID:${e.id}-${i}@gongkao-calendar`, `DTSTAMP:${stamp}`,
+        `DTSTART;VALUE=DATE:${fmt(startD)}`, `DTEND;VALUE=DATE:${fmt(end)}`,
+        `SUMMARY:${escI(`【${p.name}】${cTag}${e.title}`)}`,
+        `DESCRIPTION:${escI(`${e.title}\n${p.name}：${p.start ? (p.end ? `${p.start} 至 ${p.end}` : p.start) : `截止至 ${p.end}`}\n官方链接：${url}`)}`,
+        url ? `URL:${url}` : "",
+        "BEGIN:VALARM", "TRIGGER:-P1D", "ACTION:DISPLAY", `DESCRIPTION:${escI("明天：" + p.name + " - " + e.title)}`, "END:VALARM",
+        "END:VEVENT");
+    }));
+    lines.push("END:VCALENDAR");
+    return lines.filter(Boolean).join("\r\n");
+  }
+
+  function download(name, text, type = "text/calendar") {
+    const blob = new Blob([text], { type: `${type};charset=utf-8` });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+
+  function issueUrl(e) {
+    const body = `名称：${e.title}\nID：${e.id}\n模块：${e.mod}\n\n问题描述：\n\n正确信息及官方来源链接：\n`;
+    return `${CFG.repoUrl}/issues/new?title=${encodeURIComponent("[纠错] " + e.title)}&body=${encodeURIComponent(body)}`;
+  }
+
+  // ---------- 地区下拉 & URL Hash ----------
+  function renderProvinceSelect() {
+    const PROVS = ["全国", "多省", "海外/港澳台", "北京", "天津", "河北", "山西", "内蒙古", "辽宁", "吉林", "黑龙江", "上海", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "海南", "重庆", "四川", "贵州", "云南", "西藏", "陕西", "甘肃", "青海", "宁夏", "新疆"];
+    $("#provinceSelect").innerHTML = `<option value="">全部地区</option>` + PROVS.map((p) => `<option ${state.prov === p ? "selected" : ""}>${p}</option>`).join("");
+  }
+
+  function readHash() {
+    const p = new URLSearchParams(location.hash.slice(1));
+    state.mod = p.get("mod") || "calendar";
+    state.q = p.get("q") || "";
+    state.cohort = p.get("cohort") || "";
+    state.cat = p.get("cat") || "";
+    state.status = p.get("status") || "";
+    state.prov = p.get("prov") || "";
+    if (p.get("layout")) state.layout = p.get("layout");
+    return p;
+  }
+
+  function setHash(extra = {}) {
+    const p = new URLSearchParams();
+    if (state.mod !== "calendar") p.set("mod", state.mod);
+    if (state.q) p.set("q", state.q);
+    if (state.cohort) p.set("cohort", state.cohort);
+    if (state.cat) p.set("cat", state.cat);
+    if (state.status) p.set("status", state.status);
+    if (state.prov) p.set("prov", state.prov);
+    if (state.layout !== "table") p.set("layout", state.layout);
+    Object.entries(extra).forEach(([k, v]) => v && p.set(k, v));
+    const s = p.toString();
+    history.replaceState(null, "", s ? `#${s}` : location.pathname + location.search);
+  }
+
+  // ---------- 总渲染 ----------
+  function updateNavBadges() {
+    $("#cnt-calendar").textContent = `${state.items.length} 条`;
+    $("#cnt-civil").textContent = state.items.filter((e) => e.mod === "civil").length;
+    $("#cnt-company").textContent = state.items.filter((e) => e.mod === "company").length;
+    $("#cnt-academic").textContent = state.items.filter((e) => e.mod === "academic").length;
+    $("#cnt-tracker").textContent = Object.keys(state.tracker).length;
+    $("#cnt-news").textContent = state.news.length;
+    $("#cnt-sources").textContent = state.sources.length;
+  }
+
+  function render() {
+    updateNavBadges();
+    $$(".mod-btn").forEach((b) => b.classList.toggle("active", b.dataset.mod === state.mod));
+
+    const isDataMod = ["civil", "company", "academic"].includes(state.mod);
+    $("#view-calendar").classList.toggle("active", state.mod === "calendar");
+    $("#view-module").classList.toggle("active", isDataMod);
+    $("#view-tracker").classList.toggle("active", state.mod === "tracker");
+    $("#view-news").classList.toggle("active", state.mod === "news");
+    $("#view-sources").classList.toggle("active", state.mod === "sources");
+
+    if (state.mod === "calendar") renderCalendarView();
+    if (isDataMod) renderModuleView();
+    if (state.mod === "tracker") renderTrackerView();
+    if (state.mod === "news") renderNewsView();
+    if (state.mod === "sources") renderSourcesView();
+  }
+
+  function switchMod(mod) {
+    state.mod = mod;
+    state.cat = "";
+    state.status = "";
+    state.cohort = "";
+    state.overseasOnly = false;
+    state.prevOnly = false;
+    state.freshOnly = false;
+    setHash();
+    render();
+  }
+
+  // ---------- 事件绑定 ----------
+  function bind() {
+    let timer;
+    $("#searchInput").addEventListener("input", (ev) => {
+      clearTimeout(timer);
+      timer = setTimeout(() => { state.q = ev.target.value.trim(); state.newsPage = 1; setHash(); render(); }, 150);
+    });
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) {
+        ev.preventDefault(); $("#searchInput").focus();
+      }
+    });
+
+    $("#moduleNav").addEventListener("click", (ev) => {
+      const b = ev.target.closest(".mod-btn"); if (!b) return;
+      switchMod(b.dataset.mod);
+    });
+
+    // 日历总表事件
+    $("#calPrev").addEventListener("click", () => { state.calMonth = new Date(state.calMonth.getFullYear(), state.calMonth.getMonth() - 1, 1); renderCalendarView(); });
+    $("#calNext").addEventListener("click", () => { state.calMonth = new Date(state.calMonth.getFullYear(), state.calMonth.getMonth() + 1, 1); renderCalendarView(); });
+    $("#calToday").addEventListener("click", () => { state.calMonth = null; state.calSelected = todayKey; renderCalendarView(); });
+    $("#calendar").addEventListener("click", (ev) => {
+      const c = ev.target.closest(".cal-cell"); if (!c) return;
+      state.calSelected = c.dataset.day; renderCalendarView();
+    });
+    $("#calModuleChips").addEventListener("click", (ev) => {
+      const c = ev.target.closest(".chip"); if (!c) return;
+      state.calMod = c.dataset.calMod; renderCalendarView();
+    });
+    $("#globalStats").addEventListener("click", (ev) => {
+      const s = ev.target.closest(".stat"); if (!s) return;
+      if (s.dataset.stat === "tracker") switchMod("tracker");
+    });
+
+    // 模块筛选器事件
+    $("#cohortChips").addEventListener("click", (ev) => {
+      const c = ev.target.closest(".chip"); if (!c) return;
+      state.cohort = c.dataset.cohort; setHash(); render();
+    });
+    $("#categoryChips").addEventListener("click", (ev) => {
+      const c = ev.target.closest(".chip"); if (!c) return;
+      state.cat = c.dataset.cat; setHash(); render();
+    });
+    $("#statusChips").addEventListener("click", (ev) => {
+      const c = ev.target.closest(".chip"); if (!c) return;
+      state.status = c.dataset.status; setHash(); render();
+    });
+    $("#modStats").addEventListener("click", (ev) => {
+      const s = ev.target.closest(".stat"); if (!s) return;
+      const k = s.dataset.stat;
+      if (k === "fresh") state.freshOnly = !state.freshOnly;
+      else state.status = state.status === k ? "" : k;
+      setHash(); render();
+    });
+    $("#provinceSelect").addEventListener("change", (ev) => { state.prov = ev.target.value; setHash(); render(); });
+    $("#sortSelect").addEventListener("change", (ev) => { state.sort = ev.target.value; render(); });
+    $("#chkOverseas").addEventListener("change", (ev) => { state.overseasOnly = ev.target.checked; render(); });
+    $("#chkPrev").addEventListener("change", (ev) => { state.prevOnly = ev.target.checked; render(); });
+    $("#chkFresh").addEventListener("change", (ev) => { state.freshOnly = ev.target.checked; render(); });
+    $("#resetFilters").addEventListener("click", () => {
+      Object.assign(state, { q: "", cohort: "", cat: "", status: "", prov: "", overseasOnly: false, prevOnly: false, freshOnly: false, sort: "updated" });
+      $("#searchInput").value = ""; renderProvinceSelect(); setHash(); render();
+    });
+    $$(".seg-btn").forEach((b) => b.addEventListener("click", () => { state.layout = b.dataset.layout; setHash(); render(); }));
+    $("#exportCsvBtn").addEventListener("click", exportCurrentCsv);
+
+    // 表格列头排序
+    $("#tableContainer").addEventListener("click", (ev) => {
+      const th = ev.target.closest("th[data-sort]"); if (!th) return;
+      state.sort = th.dataset.sort;
+      $("#sortSelect").value = state.sort;
+      renderModuleView();
+    });
+
+    // 我的投递筛选与导出
+    const onTrackerFilter = (ev) => {
+      const el = ev.target.closest("[data-tstage]"); if (!el) return;
+      state.trackerStage = state.trackerStage === el.dataset.tstage ? "" : el.dataset.tstage;
+      renderTrackerView();
+    };
+    $("#trackerStats").addEventListener("click", onTrackerFilter);
+    $("#trackerFilterChips").addEventListener("click", (ev) => {
+      const el = ev.target.closest("[data-tstage]"); if (!el) return;
+      state.trackerStage = el.dataset.tstage; renderTrackerView();
+    });
+    $("#exportTrackerCsv").addEventListener("click", exportTrackerCsv);
+    $("#exportTrackerIcs").addEventListener("click", () => {
+      const list = Object.keys(state.tracker).map((id) => state.items.find((x) => x.id === id)).filter(Boolean);
+      if (!list.length) return toast("投递清单为空");
+      download("我的投递日程.ics", icsFor(list));
+      toast(`已导出 ${list.length} 条投递日程`);
+    });
+
+    // 公告 & 入口分组
+    $("#newsModChips").addEventListener("click", (ev) => {
+      const c = ev.target.closest(".chip"); if (!c) return;
+      state.newsMod = c.dataset.newsMod; state.newsPage = 1; renderNewsView();
+    });
+    $("#newsMore").addEventListener("click", () => { state.newsPage++; renderNewsView(); });
+    $("#sourceGroupChips").addEventListener("click", (ev) => {
+      const c = ev.target.closest(".chip"); if (!c) return;
+      state.srcGroup = c.dataset.srcGroup; renderSourcesView();
+    });
+
+    // 全局事件委托：详情、加入投递、修改进度、移除、日历导出、跨模块跳转
+    document.addEventListener("click", (ev) => {
+      const jump = ev.target.closest("[data-jump]");
+      if (jump) { switchMod(jump.dataset.jump); return; }
+
+      const el = ev.target.closest("[data-act]");
+      if (!el) return;
+      const id = el.dataset.id;
+      const e = state.items.find((x) => x.id === id);
+      switch (el.dataset.act) {
+        case "detail": ev.preventDefault(); openDetail(id); break;
+        case "track-add":
+          state.tracker[id] = { stage: "todo", note: "", addedAt: todayKey };
+          saveTracker(); toast("已加入「我的投递」（保存在本机）"); render();
+          if ($("#detailDialog").open) openDetail(id);
+          break;
+        case "track-del":
+          delete state.tracker[id];
+          saveTracker(); toast("已从投递列表移除"); render();
+          break;
+        case "ics":
+          if (e) { download(`${e.short || e.title}.ics`, icsFor([e])); toast("已下载日历文件"); }
+          break;
+        case "share": {
+          const url = `${location.origin}${location.pathname}#exam=${encodeURIComponent(id)}`;
+          (navigator.clipboard?.writeText(url) || Promise.reject()).then(() => toast("链接已复制"), () => prompt("复制链接：", url));
+          break;
+        }
+      }
+    });
+
+    document.addEventListener("change", (ev) => {
+      const sel = ev.target.closest("select[data-act='track-stage']");
+      if (!sel) return;
+      const id = sel.dataset.id;
+      if (!state.tracker[id]) state.tracker[id] = { stage: sel.value, note: "", addedAt: todayKey };
+      else state.tracker[id].stage = sel.value;
+      saveTracker();
+      const stObj = TRACK_STAGES.find((s) => s.id === sel.value);
+      toast(`进度已更新为：${stObj ? stObj.label : sel.value}`);
+      render();
+      if ($("#detailDialog").open) openDetail(id);
+    });
+
+    document.addEventListener("input", (ev) => {
+      const inp = ev.target.closest("input[data-act='track-note']");
+      if (!inp) return;
+      const id = inp.dataset.id;
+      if (state.tracker[id]) {
+        state.tracker[id].note = inp.value;
+        saveTracker();
+      }
+    });
+
+    $("#detailDialog").addEventListener("close", () => setHash());
+    $("#detailDialog").addEventListener("click", (ev) => { if (ev.target.id === "detailDialog") ev.target.close(); });
+
+    $("#themeToggle").addEventListener("click", () => {
+      const cur = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      document.documentElement.dataset.theme = cur;
+      localStorage.setItem(THEME_KEY, cur);
+    });
+  }
+
+  function initTheme() {
+    const saved = localStorage.getItem(THEME_KEY);
+    const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+  }
+
+  // ---------- 加载按模块拆分的数据（自动回退到 exams.json） ----------
+  async function loadJson(url, fallback) {
+    try {
+      const r = await fetch(`${url}?t=${Math.floor(Date.now() / 600000)}`, { cache: "no-cache" });
+      if (!r.ok) throw new Error(r.status);
+      return await r.json();
+    } catch (err) {
+      console.warn("加载失败", url, err);
+      return fallback;
+    }
+  }
+
+  async function init() {
+    initTheme();
+    $("#repoLink").href = CFG.repoUrl;
+    $("#submitLink").href = `${CFG.repoUrl}/issues/new/choose`;
+    $("#sourceIssueLink").href = `${CFG.repoUrl}/issues/new?title=${encodeURIComponent("[入口失效/新增] ")}`;
+    const p = readHash();
+    $("#searchInput").value = state.q;
+    renderProvinceSelect();
+    bind();
+
+    const [civil, company, academic, news, src] = await Promise.all([
+      loadJson("data/civil.json", null),
+      loadJson("data/company.json", null),
+      loadJson("data/academic.json", null),
+      loadJson(CFG.newsUrl, { items: [] }),
+      loadJson(CFG.sourcesUrl, { sources: [] }),
+    ]);
+
+    let rawItems = [];
+    const timestamps = [news.updated_at];
+    if (civil || company || academic) {
+      [
+        { d: civil, m: "civil" },
+        { d: company, m: "company" },
+        { d: academic, m: "academic" },
+      ].forEach(({ d, m }) => {
+        if (!d) return;
+        if (d.updated_at) timestamps.push(d.updated_at);
+        (d.items || []).forEach((it) => rawItems.push({ ...it, module: m }));
+      });
+    } else {
+      const fallback = await loadJson(CFG.examsUrl, { exams: [] });
+      if (fallback.updated_at) timestamps.push(fallback.updated_at);
+      rawItems = fallback.exams || [];
+    }
+
+    state.items = rawItems.map(normalizeItem);
+    state.news = (news.items || []).map(normalizeNews).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+    state.sources = src.sources || [];
+    const upd = timestamps.filter(Boolean).sort().pop();
+    $("#updatedAt").textContent = upd ? upd.replace("T", " ").slice(0, 16) : "—";
+    render();
+    if (location.protocol === "file:") toast("请用本地服务器打开（npm run serve）");
+    if (p.get("exam")) openDetail(p.get("exam"));
+  }
+
+  init();
+})();

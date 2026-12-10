@@ -1,0 +1,2894 @@
+{
+ "updated_at": "2026-12-10T14:05:00+08:00",
+ "_generated_from": [
+  "data/civil.json",
+  "data/company.json",
+  "data/academic.json"
+ ],
+ "exams": [
+  {
+   "track": "私企外企",
+   "id": "2027-bytedance-campus",
+   "title": "字节跳动 2027届校园招聘（全年滚动/含春招补录）",
+   "short": "字节跳动",
+   "category": "私企/民企",
+   "cohorts": [
+    "27届"
+   ],
+   "recruit_type": "校招/补录",
+   "province": "全国",
+   "locations": [
+    "北京",
+    "上海",
+    "深圳",
+    "杭州",
+    "广州",
+    "成都",
+    "新加坡"
+   ],
+   "organization": "字节跳动",
+   "company": {
+    "nature": "民企 / 互联网",
+    "industry": "互联网 / AI",
+    "size": "10万人以上"
+   },
+   "degree": "本科及以上（算法岗多限硕博）",
+   "positions": "研发、算法、客户端、产品、运营、设计、销售与职能",
+   "eligibility": "27届（2026.09-2027.08毕业）；✅海外留学生可投；❌往届生需走社招（全年共4次投递机会）",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "year": 2027,
+   "tags": [
+    "大厂",
+    "算法",
+    "研发",
+    "产品"
+   ],
+   "schedule": [
+    {
+     "name": "2027届校招网申",
+     "start": "2026-08-03",
+     "end": "2027-05-31"
+    },
+    {
+     "name": "2027年名额刷新/春招补录",
+     "type": "register",
+     "start": "2027-01-01",
+     "end": "2027-05-31"
+    }
+   ],
+   "links": {
+    "announcement": "https://jobs.bytedance.com/campus",
+    "announcement_home": true,
+    "registration": "https://jobs.bytedance.com/campus"
+   },
+   "verified": false,
+   "note": "官网明确校招周期 2026-08-03 至 2027-05-31，招满即下架。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-cuhk-phd",
+   "title": "香港中文大学 (CUHK) 2027-28学年博士研究生招生（Clearing Round）",
+   "short": "港中文博士",
+   "category": "博士招生",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "社招/不限"
+   ],
+   "recruit_type": "Clearing Round",
+   "province": "香港",
+   "locations": [
+    "香港"
+   ],
+   "organization": "香港中文大学 (CUHK)",
+   "degree": "本科 / 硕士及以上",
+   "positions": "全学科 PhD / MPhil",
+   "eligibility": "全球本硕毕业生；✅海内外均可；✅往届可申请",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "本科/硕士及以上",
+    "disciplines": [
+     "全学科"
+    ],
+    "package": "PGS 奖学金视各院系剩余名额"
+   },
+   "year": 2027,
+   "tags": [
+    "港校",
+    "博士",
+    "PhD"
+   ],
+   "schedule": [
+    {
+     "name": "Main Round / HKPFS（已截）",
+     "type": "register",
+     "start": "2026-09-01",
+     "end": "2026-12-01"
+    },
+    {
+     "name": "Clearing Round（视余位）",
+     "type": "register",
+     "start": "2026-12-02",
+     "end": "2027-03-31"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.gs.cuhk.edu.hk/",
+    "announcement_home": true,
+    "registration": "https://www.gs.cuhk.edu.hk/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "体制内",
+   "id": "2027-duosheng-liankao",
+   "title": "2027年多省公务员联考（春季省考预告）",
+   "short": "省考联考",
+   "category": "省考",
+   "province": "多省",
+   "organization": "各参与省份公务员局",
+   "degree": "大专及以上",
+   "positions": "多省四级联考公务员岗位",
+   "eligibility": "应届与往届均可（各省户籍/应届政策不同）",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "year": 2027,
+   "tags": [
+    "联考",
+    "公务员"
+   ],
+   "schedule": [
+    {
+     "name": "各省报名",
+     "type": "register",
+     "tbd": "参考往年，预计2027年1-2月（各省不同）"
+    },
+    {
+     "name": "联考笔试",
+     "type": "exam",
+     "tbd": "参考往年，预计2027年3月中旬"
+    }
+   ],
+   "links": {
+    "announcement": "http://www.cpta.com.cn/",
+    "announcement_home": true
+   },
+   "verified": false,
+   "note": "尚未发布公告，时间为参考往年规律的预估，请关注各省人事考试网。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-fudan-phd",
+   "title": "复旦大学 2027年博士研究生招生（“申请-考核制”及硕博连读）",
+   "short": "复旦博士",
+   "category": "博士招生",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "社招/不限"
+   ],
+   "recruit_type": "申请-考核制",
+   "province": "上海",
+   "locations": [
+    "上海"
+   ],
+   "organization": "复旦大学",
+   "degree": "硕士及以上（部分可本科直博）",
+   "positions": "全日制博士研究生（各院系及上海医学院）",
+   "eligibility": "应届与往届硕士均可报考；✅海外硕士需留服认证；✅往届生可报",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "硕士及以上（或优秀本科直博）",
+    "disciplines": [
+     "人文社科",
+     "理工科",
+     "上海医学院"
+    ]
+   },
+   "year": 2027,
+   "tags": [
+    "高校",
+    "博士",
+    "PhD",
+    "C9"
+   ],
+   "schedule": [
+    {
+     "name": "常规招生项目网报",
+     "start": "2026-12-10",
+     "end": "2027-01-20"
+    },
+    {
+     "name": "上海医学院网报",
+     "start": "2026-12-25",
+     "end": "2027-01-31"
+    }
+   ],
+   "links": {
+    "announcement": "https://gsao.fudan.edu.cn/",
+    "announcement_home": true,
+    "registration": "https://gsao.fudan.edu.cn/"
+   },
+   "verified": false,
+   "note": "常规项目于 2026-12-10 10:00 开放网报，具体院系材料要求见复旦研招网。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "私企外企",
+   "id": "2027-google-summer-intern",
+   "title": "谷歌中国 (Google) 2027 Summer Internship（SWE / Business / MBA）",
+   "short": "Google实习",
+   "category": "外企",
+   "cohorts": [
+    "27届",
+    "28届(实习)"
+   ],
+   "recruit_type": "暑期实习",
+   "province": "北京",
+   "locations": [
+    "北京",
+    "上海"
+   ],
+   "organization": "谷歌 (Google)",
+   "company": {
+    "nature": "外企 / 科技",
+    "industry": "互联网 / AI / 软件",
+    "size": "10万人以上（全球）"
+   },
+   "degree": "在读本科 / 硕士 / MBA / 博士",
+   "positions": "Software Engineering Intern、STEP、Business / MBA Intern",
+   "eligibility": "27/28届在校生（倒数第二学年为主，全职10-12周）；✅海外留学生可投；❌已毕业往届生不适用实习岗",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "year": 2027,
+   "tags": [
+    "外企",
+    "SWE",
+    "暑期实习",
+    "英文简历"
+   ],
+   "schedule": [
+    {
+     "name": "2027暑期实习网申",
+     "type": "register",
+     "end": "2026-12-31",
+     "tbd": "滚动审阅，额满可能提前关闭"
+    }
+   ],
+   "links": {
+    "announcement": "https://careers.google.com/students/",
+    "announcement_home": true,
+    "registration": "https://careers.google.com/students/"
+   },
+   "verified": false,
+   "note": "需提交英文简历与英文成绩单，滚动审阅先到先得。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "体制内",
+   "id": "2027-guangdong-shengkao",
+   "title": "广东省2027年考试录用公务员",
+   "short": "广东省考",
+   "category": "省考",
+   "province": "广东",
+   "organization": "广东省公务员局",
+   "degree": "大专及以上（本科为主）",
+   "positions": "省市县乡四级机关公务员",
+   "eligibility": "应届与往届均可；海外学历需留服认证",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "year": 2027,
+   "tags": [
+    "公务员"
+   ],
+   "published": "2026-10-30",
+   "schedule": [
+    {
+     "name": "公告发布",
+     "start": "2026-10-30"
+    },
+    {
+     "name": "网上报名",
+     "start": "2026-11-02",
+     "end": "2026-11-06"
+    },
+    {
+     "name": "缴费确认",
+     "start": "2026-11-14",
+     "end": "2026-11-16"
+    },
+    {
+     "name": "笔试",
+     "start": "2026-12-06"
+    },
+    {
+     "name": "笔试成绩公布",
+     "type": "score",
+     "tbd": "以官方通知为准"
+    }
+   ],
+   "links": {
+    "announcement": "https://rsks.gd.gov.cn/",
+    "announcement_home": true,
+    "registration": "https://ggfw.hrss.gd.gov.cn/gwyks/index.do"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "体制内",
+   "id": "2027-guokao",
+   "title": "中央机关及其直属机构2027年度考试录用公务员（国考）",
+   "short": "国考",
+   "category": "国考",
+   "province": "全国",
+   "organization": "国家公务员局",
+   "degree": "大专及以上（本科为主）",
+   "positions": "中央机关及直属机构公务员",
+   "eligibility": "应届与社会在职均可（部分岗位限27届应届或2年基层工作经历）；海外学历需留服认证",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "year": 2027,
+   "tags": [
+    "公务员",
+    "中央机关",
+    "国家公务员"
+   ],
+   "published": "2026-10-12",
+   "schedule": [
+    {
+     "name": "公告发布",
+     "start": "2026-10-12"
+    },
+    {
+     "name": "网上报名",
+     "start": "2026-10-14",
+     "end": "2026-10-24"
+    },
+    {
+     "name": "专业科目笔试",
+     "start": "2026-11-28"
+    },
+    {
+     "name": "公共科目笔试",
+     "start": "2026-11-29"
+    },
+    {
+     "name": "笔试成绩公布",
+     "type": "score",
+     "tbd": "参考往年，预计2027年1月中旬"
+    },
+    {
+     "name": "面试",
+     "type": "exam",
+     "tbd": "参考往年，预计2027年2-3月"
+    }
+   ],
+   "links": {
+    "announcement": "http://www.scs.gov.cn/",
+    "announcement_home": true,
+    "registration": "http://bm.scs.gov.cn/kl2027",
+    "score": "http://bm.scs.gov.cn/kl2027"
+   },
+   "verified": false,
+   "note": "日期来自公开报道整理，成绩与面试时间为参考往年的预估。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "体制内",
+   "id": "2027-henan-shengkao",
+   "title": "河南省2027年度统一考试录用公务员",
+   "short": "河南省考",
+   "category": "省考",
+   "province": "河南",
+   "organization": "河南省公务员局",
+   "degree": "大专及以上",
+   "positions": "省市县乡机关公务员",
+   "eligibility": "应届与往届均可；海外学历需留服认证",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "year": 2027,
+   "tags": [
+    "公务员"
+   ],
+   "schedule": [
+    {
+     "name": "网上报名",
+     "start": "2026-11-03",
+     "end": "2026-11-09"
+    },
+    {
+     "name": "公安专业科目笔试",
+     "start": "2026-12-05"
+    },
+    {
+     "name": "公共科目笔试",
+     "start": "2026-12-06"
+    },
+    {
+     "name": "笔试成绩公布",
+     "type": "score",
+     "tbd": "以官方通知为准"
+    }
+   ],
+   "links": {
+    "announcement": "http://www.hnrsks.com/",
+    "announcement_home": true,
+    "registration": "http://www.hnrsks.com/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-hku-phd",
+   "title": "香港大学 (HKU) 2027-28学年博士研究生招生（Clearing Rounds）",
+   "short": "港大博士",
+   "category": "博士招生",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "社招/不限"
+   ],
+   "recruit_type": "Clearing Round",
+   "province": "香港",
+   "locations": [
+    "香港"
+   ],
+   "organization": "香港大学 (HKU)",
+   "degree": "本科 / 硕士及以上",
+   "positions": "全学科 PhD / MPhil",
+   "eligibility": "全球本硕毕业生（需雅思/托福）；✅海内外均可；✅往届可申请",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "本科/硕士及以上",
+    "disciplines": [
+     "全学科"
+    ],
+    "package": "全额奖学金 PGS 视名额与经费评估"
+   },
+   "year": 2027,
+   "tags": [
+    "港校",
+    "博士",
+    "PhD",
+    "HKPFS"
+   ],
+   "schedule": [
+    {
+     "name": "Main Round / HKPFS（已截）",
+     "type": "register",
+     "start": "2026-09-01",
+     "end": "2026-12-01"
+    },
+    {
+     "name": "1st Clearing Round",
+     "type": "register",
+     "start": "2026-12-02",
+     "end": "2027-04-30"
+    },
+    {
+     "name": "2nd Clearing Round",
+     "type": "register",
+     "start": "2027-05-01",
+     "end": "2027-08-31"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.gradsch.hku.hk/",
+    "announcement_home": true,
+    "registration": "https://www.gradsch.hku.hk/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-hku-ra",
+   "title": "香港大学 (HKU) Research Assistant (RA) / Post-doctoral Fellow 常年招聘",
+   "short": "港大RA",
+   "category": "研究助理/RA",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "社招/不限"
+   ],
+   "recruit_type": "RA / PDF",
+   "province": "香港",
+   "locations": [
+    "香港"
+   ],
+   "organization": "香港大学 (HKU)",
+   "degree": "本科 / 硕士（PDF需博士学位）",
+   "positions": "Research Assistant I/II、Senior RA、Post-doctoral Fellow",
+   "eligibility": "海内外本硕博均可；✅海外可投；✅往届可投（各岗位附独立截止日）",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "本科 / 硕士（PDF需博士学位）",
+    "disciplines": [
+     "全校各院系与课题组"
+    ],
+    "package": "按港大标准聘用，支持申请工作签证"
+   },
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "RA",
+    "研究助理",
+    "港校",
+    "Postdoc"
+   ],
+   "schedule": [
+    {
+     "name": "各院系滚动发布",
+     "type": "register",
+     "tbd": "全年滚动开放，每岗位附独立 Ref No."
+    }
+   ],
+   "links": {
+    "announcement": "https://jobs.hku.hk/",
+    "announcement_home": true,
+    "registration": "https://jobs.hku.hk/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-hkust-faculty",
+   "title": "香港科技大学 (HKUST / HKUST-GZ) 2027-28学年 Tenure-Track 助理教授招聘",
+   "short": "港科大教职",
+   "category": "高校教职",
+   "cohorts": [
+    "社招/不限"
+   ],
+   "recruit_type": "Tenure-Track AP",
+   "province": "香港",
+   "locations": [
+    "香港",
+    "广州"
+   ],
+   "organization": "香港科技大学",
+   "degree": "博士学位 / 博士后经历",
+   "positions": "Assistant / Associate / Full Professor（清水湾 & 广州校区）",
+   "eligibility": "全球博士及博士后学者；✅海外学者欢迎；✅不限届别",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "博士学位 / 博士后经历",
+    "disciplines": [
+     "清水湾校区各学院",
+     "广州校区四大枢纽"
+    ],
+    "package": "国际化薪酬与科研启动包"
+   },
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "助理教授",
+    "AP",
+    "港校",
+    "Tenure-Track"
+   ],
+   "schedule": [
+    {
+     "name": "在线申请",
+     "type": "register",
+     "tbd": "部分理工院系2026年12月中旬首轮优先审阅，其余招满即止"
+    }
+   ],
+   "links": {
+    "announcement": "https://hkustcareers.hkust.edu.hk/",
+    "announcement_home": true,
+    "registration": "https://hkustcareers.hkust.edu.hk/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "私企外企",
+   "id": "2027-huawei-campus",
+   "title": "华为 2027届校园招聘 / 26届可投 / 天才少年计划",
+   "short": "华为",
+   "category": "私企/民企",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "28届(实习)"
+   ],
+   "recruit_type": "校招/实习/顶尖人才",
+   "province": "全国",
+   "locations": [
+    "深圳",
+    "上海",
+    "北京",
+    "东莞",
+    "南京",
+    "西安",
+    "成都",
+    "杭州"
+   ],
+   "organization": "华为",
+   "company": {
+    "nature": "民企 / 科技制造",
+    "industry": "通信 / 芯片 / 终端 / AI",
+    "size": "20万人以上"
+   },
+   "degree": "本科 / 硕士 / 博士",
+   "positions": "软件开发、硬件/芯片工程、AI算法、测试、供应链、财经、销售",
+   "eligibility": "国内本硕27届；国内博士及海外本硕博放宽至26-27届；✅海外可投；✅25/26届可走优秀往届/社招通道",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "大厂",
+    "芯片",
+    "通信",
+    "天才少年"
+   ],
+   "schedule": [
+    {
+     "name": "27届应届生滚动网申",
+     "type": "register",
+     "tbd": "2026年8月中旬启动，持续滚动接收与发Offer"
+    },
+    {
+     "name": "27春招补录 & 28届实习",
+     "type": "register",
+     "tbd": "参考往年，预计2027年2月-4月"
+    }
+   ],
+   "links": {
+    "announcement": "https://career.huawei.com/",
+    "announcement_home": true,
+    "registration": "https://career.huawei.com/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "体制内",
+   "id": "2027-jiangsu-shengkao",
+   "title": "江苏省2027年度考试录用公务员",
+   "short": "江苏省考",
+   "category": "省考",
+   "province": "江苏",
+   "organization": "江苏省公务员局",
+   "degree": "大专及以上（本科为主）",
+   "positions": "省市县乡四级机关公务员",
+   "eligibility": "应届与往届均可（部分限应届或江苏户籍）；海外学历需留服认证",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "year": 2027,
+   "tags": [
+    "公务员"
+   ],
+   "published": "2026-10-30",
+   "schedule": [
+    {
+     "name": "公告发布",
+     "start": "2026-10-30"
+    },
+    {
+     "name": "网上报名",
+     "start": "2026-11-03",
+     "end": "2026-11-09"
+    },
+    {
+     "name": "公安专业科目笔试",
+     "start": "2026-12-05"
+    },
+    {
+     "name": "公共科目笔试",
+     "start": "2026-12-06"
+    },
+    {
+     "name": "笔试成绩公布",
+     "type": "score",
+     "tbd": "以官方通知为准"
+    }
+   ],
+   "links": {
+    "announcement": "http://jshrss.jiangsu.gov.cn/col/col57253/index.html",
+    "announcement_home": true,
+    "registration": "http://jshrss.jiangsu.gov.cn/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "体制内",
+   "id": "2027-junduiwenzhi",
+   "title": "2027年军队文职人员公开招考",
+   "short": "军队文职",
+   "category": "军队文职",
+   "province": "全国",
+   "organization": "军队人才网",
+   "degree": "本科及以上（部分限硕博）",
+   "positions": "管理岗、专业技术岗",
+   "eligibility": "高校毕业生及社会人才均可报考；海外学历需留服认证",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "year": 2027,
+   "tags": [
+    "文职"
+   ],
+   "published": "2026-11-04",
+   "schedule": [
+    {
+     "name": "公告发布",
+     "start": "2026-11-04"
+    },
+    {
+     "name": "网上报名",
+     "start": "2026-11-05",
+     "end": "2026-11-10"
+    },
+    {
+     "name": "统一笔试",
+     "start": "2026-12-13"
+    },
+    {
+     "name": "笔试成绩公布",
+     "type": "score",
+     "tbd": "以官方通知为准"
+    }
+   ],
+   "links": {
+    "announcement": "http://www.81rc.mil.cn/",
+    "announcement_home": true,
+    "registration": "http://www.81rc.mil.cn/"
+   },
+   "verified": false,
+   "note": "公开报道对笔试日期的描述存在不一致，请务必以军队人才网公告及准考证为准。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "体制内",
+   "id": "2027-ntce-h1",
+   "title": "2027年上半年中小学教师资格考试（笔试）",
+   "short": "教资笔试",
+   "category": "教师招聘",
+   "province": "全国",
+   "organization": "教育部教育考试院",
+   "degree": "专科/本科及以上（在校大三/大四可报）",
+   "positions": "幼儿园/小学/中学教师资格认定前置考试",
+   "eligibility": "在读高年级及社会往届生均可报考",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "year": 2027,
+   "tags": [
+    "教师",
+    "教资",
+    "教招"
+   ],
+   "schedule": [
+    {
+     "name": "笔试网上报名",
+     "type": "register",
+     "tbd": "参考往年，预计2027年1月中旬"
+    },
+    {
+     "name": "统一笔试",
+     "type": "exam",
+     "tbd": "参考往年，预计2027年3月上/中旬"
+    },
+    {
+     "name": "面试报名",
+     "type": "register",
+     "tbd": "参考往年，预计2027年4月中下旬"
+    },
+    {
+     "name": "统一面试",
+     "type": "exam",
+     "tbd": "参考往年，预计2027年5月中旬"
+    }
+   ],
+   "links": {
+    "announcement": "https://ntce.neea.edu.cn/",
+    "announcement_home": true,
+    "registration": "https://ntce.neea.edu.cn/"
+   },
+   "verified": false,
+   "note": "尚未发布正式公告，各省具体报名时间以本省教育考试院通知为准。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "私企外企",
+   "id": "2027-nvidia-intern",
+   "title": "英伟达中国 (NVIDIA) 2027春季实习生及校招滚动招聘",
+   "short": "NVIDIA",
+   "category": "外企",
+   "cohorts": [
+    "27届",
+    "28届(实习)"
+   ],
+   "recruit_type": "实习/校招",
+   "province": "上海",
+   "locations": [
+    "上海",
+    "北京",
+    "深圳"
+   ],
+   "organization": "英伟达 (NVIDIA)",
+   "company": {
+    "nature": "外企 / 科技",
+    "industry": "半导体 / GPU / AI",
+    "size": "3万人以上（全球）"
+   },
+   "degree": "硕士 / 博士为主（部分岗位本科可投）",
+   "positions": "GPU架构、芯片验证、CUDA/系统软件、深度学习算法、自动驾驶",
+   "eligibility": "27/28届在校生及应届生；✅海外留学生可投；⚠️往届生请投官网全职社招岗",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "外企",
+    "芯片",
+    "GPU",
+    "AI"
+   ],
+   "schedule": [
+    {
+     "name": "春季实习与校招网申",
+     "type": "register",
+     "tbd": "2026年10月起开放，滚动筛选、招满即止"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.nvidia.com/en-us/about-nvidia/careers/",
+    "announcement_home": true,
+    "registration": "https://www.nvidia.com/en-us/about-nvidia/careers/"
+   },
+   "verified": false,
+   "note": "中国大陆校招/实习亦常通过官方校招微站同步发布。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-pku-phd",
+   "title": "北京大学 2027年博士研究生招生（校本部“申请-考核制”）",
+   "short": "北大博士",
+   "category": "博士招生",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "社招/不限"
+   ],
+   "recruit_type": "申请-考核制",
+   "province": "北京",
+   "locations": [
+    "北京"
+   ],
+   "organization": "北京大学",
+   "degree": "硕士及以上（部分可本科直博）",
+   "positions": "校本部全日制博士研究生",
+   "eligibility": "应届与往届硕士均可；✅海外硕士需留服认证；✅往届生可报（部分院系提前截止）",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "硕士及以上（部分可本科直博）",
+    "disciplines": [
+     "校本部全学科"
+    ]
+   },
+   "year": 2027,
+   "tags": [
+    "高校",
+    "博士",
+    "PhD",
+    "C9"
+   ],
+   "schedule": [
+    {
+     "name": "网上报名",
+     "start": "2026-10-26",
+     "end": "2026-12-25"
+    }
+   ],
+   "links": {
+    "announcement": "https://admission.pku.edu.cn/",
+    "announcement_home": true,
+    "registration": "https://admission.pku.edu.cn/"
+   },
+   "verified": false,
+   "note": "2026-10-26 09:00 至 2026-12-25 17:00，逾期不补报；医学部另行安排。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "私企外企",
+   "id": "2027-pwc-campus",
+   "title": "普华永道中国 (PwC) 2027届全职滚动网申 & 2028届暑期实习",
+   "short": "普华永道",
+   "category": "外企",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "28届(实习)"
+   ],
+   "recruit_type": "校招/暑期实习",
+   "province": "全国",
+   "locations": [
+    "上海",
+    "北京",
+    "深圳",
+    "广州",
+    "香港"
+   ],
+   "organization": "普华永道 (PwC)",
+   "company": {
+    "nature": "外企 / 四大",
+    "industry": "审计 / 税务 / 咨询",
+    "size": "1万-10万人（中国区）"
+   },
+   "degree": "本科及以上（专业不限为主）",
+   "positions": "审计、税务、管理咨询、交易并购、数字化科技咨询",
+   "eligibility": "27届全职与28届暑期实习；✅海外留学生可投；✅25/26届可关注官网往届补录或 Experienced Hire",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "外企",
+    "四大",
+    "审计",
+    "咨询"
+   ],
+   "schedule": [
+    {
+     "name": "27届全职滚动网申",
+     "type": "register",
+     "start": "2026-08-03",
+     "tbd": "滚动录取、招满即止"
+    },
+    {
+     "name": "28届暑期实习网申",
+     "type": "register",
+     "tbd": "参考往年，预计2027年4月-6月"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.pwccn.com/en/careers/students.html",
+    "announcement_home": true,
+    "registration": "https://www.pwccn.com/en/careers/students.html"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "央国企",
+   "id": "2027-sgcc-1",
+   "title": "国家电网有限公司2027届高校毕业生招聘（第一批）",
+   "short": "国家电网",
+   "category": "央企",
+   "cohorts": [
+    "27届"
+   ],
+   "recruit_type": "秋招第一批",
+   "province": "全国",
+   "locations": [
+    "全国各省电力公司"
+   ],
+   "organization": "国家电网有限公司",
+   "company": {
+    "nature": "央企",
+    "industry": "电力能源",
+    "size": "100万人以上（世界500强）"
+   },
+   "degree": "本科及以上（部分省公司电网岗限电工类/硕博）",
+   "positions": "电工类、计算机、通信、财会、金融、管理等",
+   "eligibility": "仅限27届国内全日制应届生及符合留服认证时间的海外应届硕士/博士；✅海外可投；❌往届生一般不可报",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "year": 2027,
+   "tags": [
+    "国企",
+    "电网",
+    "校招"
+   ],
+   "schedule": [
+    {
+     "name": "网上申请",
+     "start": "2026-11-17",
+     "end": "2026-11-25"
+    },
+    {
+     "name": "统一笔试",
+     "start": "2026-12-06"
+    },
+    {
+     "name": "笔试成绩/面试通知",
+     "type": "score",
+     "tbd": "以招聘平台通知为准"
+    }
+   ],
+   "links": {
+    "announcement": "https://zhaopin.sgcc.com.cn/",
+    "announcement_home": true,
+    "registration": "https://zhaopin.sgcc.com.cn/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "央国企",
+   "id": "2027-sgcc-2",
+   "title": "国家电网有限公司2027届高校毕业生招聘（第二批预告）",
+   "short": "国家电网二批",
+   "category": "央企",
+   "cohorts": [
+    "27届"
+   ],
+   "recruit_type": "春招第二批",
+   "province": "全国",
+   "locations": [
+    "全国各省电力公司"
+   ],
+   "organization": "国家电网有限公司",
+   "company": {
+    "nature": "央企",
+    "industry": "电力能源",
+    "size": "100万人以上（世界500强）"
+   },
+   "degree": "大专 / 本科及以上（视各省公司要求）",
+   "positions": "电工类、计算机、通信、电子信息、财会、其他工学",
+   "eligibility": "限27届应届毕业生（含符合条件的海外留学生）；✅海外可投；❌往届生一般不可报",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "year": 2027,
+   "tags": [
+    "国企",
+    "电网",
+    "校招"
+   ],
+   "schedule": [
+    {
+     "name": "二批网申",
+     "type": "register",
+     "tbd": "参考往年，预计2027年2月下旬-3月初"
+    },
+    {
+     "name": "二批统一笔试",
+     "type": "exam",
+     "tbd": "参考往年，预计2027年3月中旬"
+    }
+   ],
+   "links": {
+    "announcement": "https://zhaopin.sgcc.com.cn/",
+    "announcement_home": true,
+    "registration": "https://zhaopin.sgcc.com.cn/"
+   },
+   "verified": false,
+   "note": "尚未发布正式公告，参考2026届第二批（2026-02-25至03-04网申，03-15笔试）。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "体制内",
+   "id": "2027-shiye-liankao-h1",
+   "title": "2027年上半年事业单位公开招聘联考（A-E类预告）",
+   "short": "事业单位联考",
+   "category": "事业单位",
+   "province": "多省",
+   "organization": "各省人社厅 / 人事考试院",
+   "degree": "大专/本科及以上",
+   "positions": "综合管理A/社科B/自然C/教师D/医疗E类",
+   "eligibility": "应届与往届均可；海外学历需留服认证",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "year": 2027,
+   "tags": [
+    "事业编",
+    "联考",
+    "职测",
+    "综应"
+   ],
+   "schedule": [
+    {
+     "name": "各省报名",
+     "type": "register",
+     "tbd": "参考往年，预计2027年1-2月（各省不同）"
+    },
+    {
+     "name": "联考笔试",
+     "type": "exam",
+     "tbd": "参考往年，预计2027年3月下旬"
+    }
+   ],
+   "links": {
+    "announcement": "http://www.cpta.com.cn/",
+    "announcement_home": true
+   },
+   "verified": false,
+   "note": "尚未发布公告，时间为参考往年规律的预估。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "体制内",
+   "id": "2027-sichuan-shengkao",
+   "title": "四川省2027年度公开考试录用公务员（参照管理工作人员）",
+   "short": "四川省考",
+   "category": "省考",
+   "province": "四川",
+   "organization": "四川省公务员局",
+   "degree": "大专及以上",
+   "positions": "省市县乡机关公务员及参公岗",
+   "eligibility": "应届与往届均可；海外学历需留服认证",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "year": 2027,
+   "tags": [
+    "公务员"
+   ],
+   "schedule": [
+    {
+     "name": "网上报名",
+     "start": "2026-10-29",
+     "end": "2026-11-04"
+    },
+    {
+     "name": "公安专业科目笔试",
+     "start": "2026-12-05"
+    },
+    {
+     "name": "公共科目笔试",
+     "start": "2026-12-06"
+    },
+    {
+     "name": "笔试成绩公布",
+     "type": "score",
+     "tbd": "参考报道，预计2027年1月中旬"
+    }
+   ],
+   "links": {
+    "announcement": "http://www.scpta.com.cn/",
+    "announcement_home": true,
+    "registration": "http://www.scpta.com.cn/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-sjtu-phd",
+   "title": "上海交通大学 2027年博士研究生招生（“申请-考核”/硕博连读）",
+   "short": "上交博士",
+   "category": "博士招生",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "社招/不限"
+   ],
+   "recruit_type": "申请-考核制",
+   "province": "上海",
+   "locations": [
+    "上海"
+   ],
+   "organization": "上海交通大学",
+   "degree": "硕士及以上",
+   "positions": "材料/法学/设计/理工医各学院博士生",
+   "eligibility": "应届与往届硕士均可；✅海外可报；✅往届可报（各院系独立截止）",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "硕士及以上",
+    "disciplines": [
+     "材料",
+     "法学",
+     "设计",
+     "理工医各学院"
+    ]
+   },
+   "year": 2027,
+   "tags": [
+    "高校",
+    "博士",
+    "PhD",
+    "C9"
+   ],
+   "schedule": [
+    {
+     "name": "部分院系第一批报名",
+     "type": "register",
+     "end": "2026-12-20",
+     "tbd": "如材料学院12-15、法/设计学院12-20"
+    },
+    {
+     "name": "其余院系与后续批次",
+     "type": "register",
+     "tbd": "延续至2027年1月或春季，以各院系简章为准"
+    }
+   ],
+   "links": {
+    "announcement": "https://yzb.sjtu.edu.cn/",
+    "announcement_home": true,
+    "registration": "https://yzb.sjtu.edu.cn/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "私企外企",
+   "id": "2027-tencent-campus",
+   "title": "腾讯 2027届校园招聘（滚动补录）及2028届暑期实习预告",
+   "short": "腾讯",
+   "category": "私企/民企",
+   "cohorts": [
+    "26届",
+    "27届",
+    "28届(实习)"
+   ],
+   "recruit_type": "校招/实习",
+   "province": "全国",
+   "locations": [
+    "深圳",
+    "北京",
+    "上海",
+    "广州",
+    "成都",
+    "杭州"
+   ],
+   "organization": "腾讯",
+   "company": {
+    "nature": "民企 / 互联网",
+    "industry": "互联网 / 游戏 / AI",
+    "size": "10万人以上"
+   },
+   "degree": "本科及以上",
+   "positions": "技术研发、AI算法、游戏策划/美术、产品、市场与职能",
+   "eligibility": "2026.01-2027.12毕业（含26届与27届）；✅海外留学生可投；✅26届往届可投（25届走社招）",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "大厂",
+    "研发",
+    "游戏",
+    "AI"
+   ],
+   "schedule": [
+    {
+     "name": "正式校招网申",
+     "type": "register",
+     "start": "2026-08-11",
+     "tbd": "无统一硬截止，招满即止"
+    },
+    {
+     "name": "27届春招补录 & 28届暑期实习",
+     "type": "register",
+     "tbd": "参考往年，预计2027年2月底-4月"
+    }
+   ],
+   "links": {
+    "announcement": "https://join.qq.com/",
+    "announcement_home": true,
+    "registration": "https://join.qq.com/"
+   },
+   "verified": false,
+   "note": "春季具体批次日期待官网公布。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-tsinghua-faculty",
+   "title": "清华大学 2026-2027年度教研系列（助理教授/准聘副教授）全球招聘",
+   "short": "清华教职",
+   "category": "高校教职",
+   "cohorts": [
+    "社招/不限"
+   ],
+   "recruit_type": "Tenure-Track 教职",
+   "province": "北京",
+   "locations": [
+    "北京",
+    "深圳"
+   ],
+   "organization": "清华大学",
+   "degree": "博士学位 / 博士后经历",
+   "positions": "助理教授 (AP)、准聘副教授、长聘教授",
+   "eligibility": "面向全球优秀博士及博士后学者；✅海外优先欢迎；✅不限届别",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "博士学位 / 博士后经历",
+    "disciplines": [
+     "校本部各院系",
+     "深圳国际研究生院"
+    ],
+    "package": "可同步依托申报海外优青等国家级人才项目"
+   },
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "助理教授",
+    "AP",
+    "准聘副教授",
+    "教职"
+   ],
+   "schedule": [
+    {
+     "name": "全球招聘申请",
+     "type": "register",
+     "tbd": "常年滚动接收简历、分批评审"
+    }
+   ],
+   "links": {
+    "announcement": "https://jobs.tsinghua.edu.cn/",
+    "announcement_home": true,
+    "registration": "https://jobs.tsinghua.edu.cn/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-tsinghua-phd",
+   "title": "清华大学 2027年博士研究生招生（冬季批考核及创新领军工程博士十期）",
+   "short": "清华博士",
+   "category": "博士招生",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "社招/不限"
+   ],
+   "recruit_type": "申请-考核 / 工程博士",
+   "province": "北京",
+   "locations": [
+    "北京",
+    "深圳"
+   ],
+   "organization": "清华大学",
+   "degree": "硕士及以上",
+   "positions": "冬季批博士及创新领军工程博士",
+   "eligibility": "应届与往届硕士均可（工程博士面向在职技术骨干）；✅海外可报；✅往届可报",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "硕士及以上",
+    "disciplines": [
+     "全校各院系",
+     "工程博士专项"
+    ]
+   },
+   "year": 2027,
+   "tags": [
+    "高校",
+    "博士",
+    "PhD",
+    "C9"
+   ],
+   "schedule": [
+    {
+     "name": "冬季批网报（已截止）",
+     "type": "register",
+     "start": "2026-11-01",
+     "end": "2026-11-30"
+    },
+    {
+     "name": "创新领军工程博士十期网报",
+     "type": "register",
+     "start": "2026-12-01",
+     "end": "2026-12-31"
+    },
+    {
+     "name": "冬季批综合考核",
+     "type": "exam",
+     "tbd": "预计2027年3月-4月"
+    }
+   ],
+   "links": {
+    "announcement": "https://yz.tsinghua.edu.cn/",
+    "announcement_home": true,
+    "registration": "https://yz.tsinghua.edu.cn/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-tsinghua-ra",
+   "title": "清华大学各院系及全国重点实验室 科研助理（RA）常年招聘",
+   "short": "清华RA",
+   "category": "研究助理/RA",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "28届(实习)",
+    "社招/不限"
+   ],
+   "recruit_type": "科研助理/RA",
+   "province": "北京",
+   "locations": [
+    "北京",
+    "深圳"
+   ],
+   "organization": "清华大学",
+   "degree": "本科 / 硕士及以上",
+   "positions": "非事业编科研助理、实验室工程师、科研项目助理",
+   "eligibility": "应往届本硕及高年级在读均可；✅海外可投；✅往届可投",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "本科 / 硕士及以上",
+    "disciplines": [
+     "计算机/AI",
+     "电子信息",
+     "生物医学",
+     "人文社科",
+     "重点实验室"
+    ],
+    "package": "课题组面议，享校内科研资源"
+   },
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "RA",
+    "研究助理",
+    "科研助理",
+    "清华"
+   ],
+   "schedule": [
+    {
+     "name": "院系与课题组滚动招聘",
+     "type": "register",
+     "tbd": "常年按课题需求滚动发布，招满即止"
+    }
+   ],
+   "links": {
+    "announcement": "https://jobs.tsinghua.edu.cn/",
+    "announcement_home": true,
+    "registration": "https://jobs.tsinghua.edu.cn/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-ucas-phd",
+   "title": "中国科学院大学 2027年秋季入学博士研究生招生（普通招考/硕博连读）",
+   "short": "国科大博士",
+   "category": "博士招生",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "社招/不限"
+   ],
+   "recruit_type": "申请-考核 / 普博",
+   "province": "北京",
+   "locations": [
+    "北京",
+    "上海",
+    "合肥",
+    "深圳",
+    "全国各研究所"
+   ],
+   "organization": "中国科学院大学",
+   "degree": "硕士及以上",
+   "positions": "中科院各研究所及院系博士研究生",
+   "eligibility": "应届与往届硕士均可；✅海外硕士需留服认证；✅往届生可报",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "硕士及以上",
+    "disciplines": [
+     "理学",
+     "工学",
+     "生命科学",
+     "人工智能",
+     "交叉学科"
+    ]
+   },
+   "year": 2027,
+   "tags": [
+    "中科院",
+    "博士",
+    "PhD"
+   ],
+   "schedule": [
+    {
+     "name": "2027秋季入学博士网报",
+     "start": "2026-12-07",
+     "end": "2027-01-08"
+    }
+   ],
+   "links": {
+    "announcement": "https://admission.ucas.ac.cn/",
+    "announcement_home": true,
+    "registration": "https://admission.ucas.ac.cn/"
+   },
+   "verified": false,
+   "note": "部分中科院研究所可能早于统一时间截止，请同步查看目标培养单位官网。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-westlake-faculty",
+   "title": "西湖大学 2026-2027全球学术人才（助理教授/PI）及博士后常年招聘",
+   "short": "西湖教职",
+   "category": "高校教职",
+   "cohorts": [
+    "社招/不限"
+   ],
+   "recruit_type": "Tenure-Track / 博后",
+   "province": "浙江",
+   "locations": [
+    "杭州"
+   ],
+   "organization": "西湖大学",
+   "degree": "博士学位 / 博士后经历",
+   "positions": "助理教授（独立PI）、副教授、特聘研究员、博士后",
+   "eligibility": "全球学术人才不限国籍与届别；✅海外学者欢迎；✅往届可投",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "博士学位 / 博士后经历",
+    "disciplines": [
+     "理学院",
+     "工学院",
+     "生命科学学院",
+     "医学院"
+    ],
+    "package": "国际接轨科研启动经费与薪酬"
+   },
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "助理教授",
+    "AP",
+    "PI",
+    "博士后"
+   ],
+   "schedule": [
+    {
+     "name": "长聘教轨助理教授/博后申请",
+     "type": "register",
+     "tbd": "常年滚动招聘（Open Until Filled）"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.westlake.edu.cn/Careers/OpenPositions/",
+    "announcement_home": true,
+    "registration": "https://www.westlake.edu.cn/Careers/OpenPositions/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-westlake-phd",
+   "title": "西湖大学 2027年博士研究生招生（“申请-考核制”多轮次）",
+   "short": "西湖博士",
+   "category": "博士招生",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "社招/不限"
+   ],
+   "recruit_type": "申请-考核制",
+   "province": "浙江",
+   "locations": [
+    "杭州"
+   ],
+   "organization": "西湖大学",
+   "degree": "本科 / 硕士及以上",
+   "positions": "理学院、工学院、生命科学学院、交叉科学中心博士生",
+   "eligibility": "海内外优秀本科/硕士及往届生均可申请；✅海外可报；✅往届可报",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "本科/硕士及以上",
+    "disciplines": [
+     "理学院",
+     "工学院",
+     "生命科学学院",
+     "交叉科学中心"
+    ],
+    "package": "全额奖助学金覆盖，见各院招生简章"
+   },
+   "year": 2027,
+   "tags": [
+    "高校",
+    "博士",
+    "PhD"
+   ],
+   "schedule": [
+    {
+     "name": "理学院化学/交叉中心第二轮",
+     "type": "register",
+     "start": "2026-10-10",
+     "end": "2026-12-25"
+    },
+    {
+     "name": "工学院普博第三轮申请",
+     "type": "register",
+     "start": "2026-12-07",
+     "end": "2026-12-28"
+    },
+    {
+     "name": "工学院普博第四轮申请",
+     "type": "register",
+     "start": "2027-01-25",
+     "end": "2027-03-22"
+    }
+   ],
+   "links": {
+    "announcement": "https://gradadmission.westlake.edu.cn/",
+    "announcement_home": true,
+    "registration": "https://gradadmission.westlake.edu.cn/"
+   },
+   "verified": false,
+   "note": "工学院第三轮面试拟于2027年1月下旬，第四轮面试拟于4月中旬。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-westlake-ra",
+   "title": "西湖大学 / 西湖实验室 科研助理（RA）常年招聘",
+   "short": "西湖RA",
+   "category": "研究助理/RA",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "28届(实习)",
+    "社招/不限"
+   ],
+   "recruit_type": "研究助理/RA",
+   "province": "浙江",
+   "locations": [
+    "杭州"
+   ],
+   "organization": "西湖大学 / 西湖实验室",
+   "degree": "本科 / 硕士及以上",
+   "positions": "实验室科研助理（RA）、科研技术员、算法/生信助理",
+   "eligibility": "本硕应往届及高年级实习均可；✅海外可投；✅往届可投（适合读博过渡）",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "本科 / 硕士及以上",
+    "disciplines": [
+     "人工智能",
+     "生命科学",
+     "物理化学",
+     "工科各PI课题组"
+    ],
+    "package": "合同制科研薪酬与五险一金"
+   },
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "RA",
+    "研究助理",
+    "科研助理",
+    "读博过渡"
+   ],
+   "schedule": [
+    {
+     "name": "各实验室滚动招聘",
+     "type": "register",
+     "tbd": "常年滚动招聘，招满即止"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.westlake.edu.cn/Careers/OpenPositions/",
+    "announcement_home": true,
+    "registration": "https://www.westlake.edu.cn/Careers/OpenPositions/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "体制内",
+   "id": "2027-zhejiang-shengkao",
+   "title": "浙江省2027年度考试录用公务员",
+   "short": "浙江省考",
+   "category": "省考",
+   "province": "浙江",
+   "organization": "浙江省公务员局",
+   "degree": "大专及以上（本科为主）",
+   "positions": "省市县乡四级机关公务员",
+   "eligibility": "应届与往届均可（部分限应届/户籍）；海外学历需留服认证",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "year": 2027,
+   "tags": [
+    "公务员"
+   ],
+   "published": "2026-11-05",
+   "schedule": [
+    {
+     "name": "公告发布",
+     "start": "2026-11-05"
+    },
+    {
+     "name": "网上报名",
+     "start": "2026-11-06",
+     "end": "2026-11-11"
+    },
+    {
+     "name": "资格初审",
+     "type": "other",
+     "start": "2026-11-06",
+     "end": "2026-11-13"
+    },
+    {
+     "name": "笔试",
+     "start": "2026-12-05",
+     "end": "2026-12-06"
+    },
+    {
+     "name": "笔试成绩公布",
+     "type": "score",
+     "tbd": "以官方通知为准"
+    }
+   ],
+   "links": {
+    "announcement": "https://gwy.zjks.gov.cn/",
+    "announcement_home": true,
+    "registration": "https://gwy.zjks.gov.cn/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "私企外企",
+   "id": "2028-microsoft-intern",
+   "title": "微软中国 / 微软亚洲研究院 (MSRA) 2028届暑期与科研实习（预告）",
+   "short": "微软/MSRA",
+   "category": "外企",
+   "cohorts": [
+    "28届(实习)"
+   ],
+   "recruit_type": "暑期/科研实习",
+   "province": "北京",
+   "locations": [
+    "北京",
+    "上海",
+    "苏州"
+   ],
+   "organization": "微软 (Microsoft)",
+   "company": {
+    "nature": "外企 / 科技",
+    "industry": "软件 / 云计算 / AI",
+    "size": "20万人以上（全球）"
+   },
+   "degree": "在读本科 / 硕士 / 博士",
+   "positions": "SWE Intern、PM Intern、MSRA 明日之星科研实习生",
+   "eligibility": "28届为主（MSRA科研实习全年向在读本硕博开放）；✅海外留学生可投；❌往届生需走社招",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "外企",
+    "MSRA",
+    "科研实习",
+    "暑期实习"
+   ],
+   "schedule": [
+    {
+     "name": "28届暑期实习网申",
+     "type": "register",
+     "tbd": "参考往年，预计2026年12月-2027年3月陆续开放"
+    },
+    {
+     "name": "MSRA 明日之星科研实习",
+     "type": "register",
+     "tbd": "全年滚动接收在读本硕博申请"
+    }
+   ],
+   "links": {
+    "announcement": "https://careers.microsoft.com/",
+    "announcement_home": true,
+    "registration": "https://careers.microsoft.com/"
+   },
+   "verified": false,
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "私企外企",
+   "id": "2027-alibaba-campus",
+   "title": "阿里巴巴 2027届春招补录 & 2028届暑期转正实习（预告）",
+   "short": "阿里巴巴",
+   "category": "私企/民企",
+   "cohorts": [
+    "27届",
+    "28届(实习)"
+   ],
+   "recruit_type": "春招/暑期实习",
+   "province": "全国",
+   "locations": [
+    "杭州",
+    "北京",
+    "上海",
+    "深圳",
+    "广州"
+   ],
+   "organization": "阿里巴巴",
+   "company": {
+    "nature": "民企 / 互联网",
+    "industry": "互联网 / 云计算 / AI",
+    "size": "10万人以上"
+   },
+   "degree": "本科及以上",
+   "positions": "研发工程师、大模型算法、数据科学、产品、运营、设计",
+   "eligibility": "27届（2026.11-2027.10毕业）及28届暑期实习；✅海外留学生可投；❌往届生需走社招",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "year": 2027,
+   "tags": [
+    "大厂",
+    "阿里云",
+    "淘天",
+    "大模型"
+   ],
+   "schedule": [
+    {
+     "name": "27届秋招笔面试推进",
+     "type": "exam",
+     "tbd": "2026年8月启动，9-12月集中笔面试"
+    },
+    {
+     "name": "27届春招补录 & 28届暑期实习",
+     "type": "register",
+     "tbd": "参考往年，预计2027年3月-5月"
+    }
+   ],
+   "links": {
+    "announcement": "https://campus.alibaba.com/",
+    "announcement_home": true,
+    "registration": "https://campus.alibaba.com/"
+   },
+   "verified": false,
+   "updated": "2026-12-09"
+  },
+  {
+   "track": "体制内",
+   "id": "2027-beijing-shengkao",
+   "title": "北京市各级机关2027年度考试录用公务员",
+   "short": "北京市考",
+   "category": "省考",
+   "province": "北京",
+   "organization": "北京市公务员局",
+   "degree": "本科及以上为主",
+   "positions": "市区乡镇机关公务员",
+   "eligibility": "应届与京籍往届等（具体见招考简章）；海外学历需留服认证",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "year": 2027,
+   "tags": [
+    "公务员"
+   ],
+   "schedule": [
+    {
+     "name": "网上报名",
+     "start": "2026-11-12",
+     "end": "2026-11-18"
+    },
+    {
+     "name": "资格审查",
+     "type": "other",
+     "start": "2026-11-12",
+     "end": "2026-11-19"
+    },
+    {
+     "name": "公安专业科目笔试",
+     "start": "2026-12-05"
+    },
+    {
+     "name": "公共科目笔试",
+     "start": "2026-12-06"
+    },
+    {
+     "name": "笔试成绩公布",
+     "type": "score",
+     "tbd": "以官方通知为准"
+    }
+   ],
+   "links": {
+    "announcement": "https://rsj.beijing.gov.cn/bjpta/",
+    "announcement_home": true,
+    "registration": "https://rsj.beijing.gov.cn/bjpta/"
+   },
+   "verified": false,
+   "updated": "2026-12-09"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-boxin-postdoc",
+   "title": "2027年度国家资助博士后研究人员计划（含“博新计划”A档，预告）",
+   "short": "博新计划",
+   "category": "博士后",
+   "cohorts": [
+    "26届",
+    "27届",
+    "社招/不限"
+   ],
+   "recruit_type": "国家级博士后项目",
+   "province": "全国",
+   "locations": [
+    "全国各设站高校与院所"
+   ],
+   "organization": "全国博士后管委会办公室 / 中国博士后科学基金会",
+   "degree": "博士学位（近3年或应届博士，一般≤35周岁）",
+   "positions": "国家资助博士后 A/B/C 档（A档即博新计划）",
+   "eligibility": "拟进站或新近进站博士后；✅海外博士回国可报；✅近3年往届博士可报",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "博士学位（或应届博士）",
+    "disciplines": [
+     "自然科学",
+     "工程技术",
+     "人文社科"
+    ],
+    "package": "参考往年A档日常经费28万/年×2年 + 科研经费8万"
+   },
+   "year": 2027,
+   "tags": [
+    "博士后",
+    "博新计划",
+    "国资计划"
+   ],
+   "schedule": [
+    {
+     "name": "2027年度网上申报",
+     "type": "register",
+     "tbd": "参考2025/2026年度，预计2027年2月下旬-4月上旬"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.chinapostdoctor.org.cn/",
+    "announcement_home": true,
+    "registration": "https://www.chinapostdoctor.org.cn/"
+   },
+   "verified": false,
+   "updated": "2026-12-09"
+  },
+  {
+   "track": "私企外企",
+   "id": "2027-byd-campus",
+   "title": "比亚迪 2027届全球校园招聘（秋招收尾及2027春招预告）",
+   "short": "比亚迪",
+   "category": "私企/民企",
+   "cohorts": [
+    "27届"
+   ],
+   "recruit_type": "秋招/春招",
+   "province": "全国",
+   "locations": [
+    "深圳",
+    "西安",
+    "上海",
+    "长沙",
+    "合肥",
+    "郑州",
+    "济南"
+   ],
+   "organization": "比亚迪",
+   "company": {
+    "nature": "民企 / 科技制造",
+    "industry": "新能源汽车 / 制造",
+    "size": "50万人以上（世界500强）"
+   },
+   "degree": "本科 / 硕士 / 博士",
+   "positions": "机械、电气、智驾算法、嵌入式软件、电池材料、供应链与制造",
+   "eligibility": "境内2026.09-2027.08、境外2026.07-2027.12毕业；✅海外可投；❌往届生走社招",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "year": 2027,
+   "tags": [
+    "新能源",
+    "汽车",
+    "硬件",
+    "研发"
+   ],
+   "schedule": [
+    {
+     "name": "27届秋招宣讲与面试",
+     "type": "exam",
+     "tbd": "2026年8月中下旬启动，延续至2026年12月"
+    },
+    {
+     "name": "27届春季校园招聘补录",
+     "type": "register",
+     "tbd": "参考往年，预计2027年2月底-5月"
+    }
+   ],
+   "links": {
+    "announcement": "https://job.byd.com/",
+    "announcement_home": true,
+    "registration": "https://job.byd.com/"
+   },
+   "verified": false,
+   "updated": "2026-12-09"
+  },
+  {
+   "track": "私企外企",
+   "id": "2027-goldman-summer",
+   "title": "高盛 (Goldman Sachs) 2027 Summer Analyst Program（亚太/大中华区）",
+   "short": "高盛实习",
+   "category": "外企",
+   "cohorts": [
+    "28届(实习)"
+   ],
+   "recruit_type": "暑期实习",
+   "province": "香港",
+   "locations": [
+    "香港",
+    "北京",
+    "上海",
+    "新加坡"
+   ],
+   "organization": "高盛 (Goldman Sachs)",
+   "company": {
+    "nature": "外企 / 投行金融",
+    "industry": "投资银行 / 金融",
+    "size": "4万人以上（全球）"
+   },
+   "degree": "在读本科 / 硕士",
+   "positions": "Investment Banking、Global Banking & Markets、Engineering、Quant",
+   "eligibility": "28届在读生为主（滚动审阅）；✅海外留学生可投；❌已毕业往届生不适用",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "外企",
+    "投行",
+    "金融",
+    "Rolling"
+   ],
+   "schedule": [
+    {
+     "name": "Summer Analyst 滚动网申",
+     "type": "register",
+     "tbd": "2026年夏秋起滚动审阅，额满即止"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.goldmansachs.com/careers/students",
+    "announcement_home": true,
+    "registration": "https://www.goldmansachs.com/careers/students"
+   },
+   "verified": false,
+   "updated": "2026-12-09"
+  },
+  {
+   "track": "私企外企",
+   "id": "2027-meituan-campus",
+   "title": "美团 北斗计划（全年开放）及2027春季校招 / 28届转正实习",
+   "short": "美团",
+   "category": "私企/民企",
+   "cohorts": [
+    "26届",
+    "27届",
+    "28届(实习)"
+   ],
+   "recruit_type": "校招/转正实习",
+   "province": "全国",
+   "locations": [
+    "北京",
+    "上海",
+    "成都",
+    "深圳"
+   ],
+   "organization": "美团",
+   "company": {
+    "nature": "民企 / 互联网",
+    "industry": "互联网 / 本地生活 / 无人机",
+    "size": "10万人以上"
+   },
+   "degree": "本科及以上（北斗计划以硕博为主）",
+   "positions": "后端、前端、算法/大模型、自动驾驶/无人机、产品、商业分析",
+   "eligibility": "北斗计划面向2026.01-2027.12毕业；春招面向27届，转正实习面向28届；✅海外可投；✅26届往届可投北斗",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "大厂",
+    "北斗计划",
+    "转正实习"
+   ],
+   "schedule": [
+    {
+     "name": "北斗计划（顶尖科技人才）",
+     "type": "register",
+     "tbd": "全年开放，面向2026.01-2027.12毕业生"
+    },
+    {
+     "name": "27春季校招 & 28届转正实习",
+     "type": "register",
+     "tbd": "参考往年，预计2027年3月上旬-5月底"
+    }
+   ],
+   "links": {
+    "announcement": "https://zhaopin.meituan.com/web/campus",
+    "announcement_home": true,
+    "registration": "https://zhaopin.meituan.com/web/campus"
+   },
+   "verified": false,
+   "updated": "2026-12-09"
+  },
+  {
+   "track": "体制内",
+   "id": "2027-shandong-shengkao",
+   "title": "山东省2027年度考试录用公务员",
+   "short": "山东省考",
+   "category": "省考",
+   "province": "山东",
+   "organization": "山东省公务员局",
+   "degree": "大专及以上",
+   "positions": "省市县乡四级机关公务员",
+   "eligibility": "应届与往届均可（具体看职位表）；海外学历需留服认证",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "year": 2027,
+   "tags": [
+    "公务员"
+   ],
+   "schedule": [
+    {
+     "name": "网上报名",
+     "start": "2026-11-06",
+     "end": "2026-11-09"
+    },
+    {
+     "name": "专业科目笔试",
+     "start": "2026-12-05"
+    },
+    {
+     "name": "公共科目笔试",
+     "start": "2026-12-06"
+    },
+    {
+     "name": "笔试成绩公布",
+     "type": "score",
+     "tbd": "以官方通知为准"
+    }
+   ],
+   "links": {
+    "announcement": "http://hrss.shandong.gov.cn/rsks/",
+    "announcement_home": true,
+    "registration": "http://hrss.shandong.gov.cn/rsks/"
+   },
+   "verified": false,
+   "updated": "2026-12-09"
+  },
+  {
+   "track": "体制内",
+   "id": "2027-shanghai-shengkao",
+   "title": "上海市2027年度考试录用公务员",
+   "short": "上海市考",
+   "category": "省考",
+   "province": "上海",
+   "organization": "上海市公务员局",
+   "degree": "本科及以上为主",
+   "positions": "A类/B类综合及专业管理岗位",
+   "eligibility": "应届与往届均可（非沪籍通常需硕士或应届等条件，见简章）",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "year": 2027,
+   "tags": [
+    "公务员"
+   ],
+   "schedule": [
+    {
+     "name": "网上报名",
+     "start": "2026-11-01",
+     "end": "2026-11-07"
+    },
+    {
+     "name": "笔试",
+     "start": "2026-12-06"
+    },
+    {
+     "name": "笔试成绩公布",
+     "type": "score",
+     "tbd": "以官方通知为准"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.shacs.gov.cn/",
+    "announcement_home": true,
+    "registration": "https://bm.shacs.gov.cn/zlxt"
+   },
+   "verified": false,
+   "note": "该条日期可信度较低（与上一年度日期完全相同，可能混淆），急需志愿者核实。",
+   "updated": "2026-12-09"
+  },
+  {
+   "track": "私企外企",
+   "id": "2027-tesla-intern",
+   "title": "特斯拉中国 (Tesla) 日常及2027春季实习生滚动招聘",
+   "short": "特斯拉实习",
+   "category": "外企",
+   "cohorts": [
+    "27届",
+    "28届(实习)"
+   ],
+   "recruit_type": "日常/春季实习",
+   "province": "上海",
+   "locations": [
+    "上海",
+    "北京"
+   ],
+   "organization": "特斯拉 (Tesla)",
+   "company": {
+    "nature": "外企 / 科技制造",
+    "industry": "智能电动汽车 / AI",
+    "size": "10万人以上（全球）"
+   },
+   "degree": "在读本科 / 硕士 / 博士",
+   "positions": "整车工程、供应链、自动化制造、嵌入式软件、AI与数据实习生",
+   "eligibility": "27/28届在校生为主；✅海外留学生可投；❌已毕业往届生走社招",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "外企",
+    "汽车",
+    "实习"
+   ],
+   "schedule": [
+    {
+     "name": "日常与寒春季实习网申",
+     "type": "register",
+     "tbd": "全年滚动开放"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.tesla.cn/careers",
+    "announcement_home": true,
+    "registration": "https://www.tesla.cn/careers"
+   },
+   "verified": false,
+   "updated": "2026-12-09"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-tsinghua-shuimu-postdoc",
+   "title": "清华大学 2027年“水木学者”博士后项目（第一批次预告）",
+   "short": "清华水木博后",
+   "category": "博士后",
+   "cohorts": [
+    "26届",
+    "27届",
+    "社招/不限"
+   ],
+   "recruit_type": "校级重点博士后",
+   "province": "北京",
+   "locations": [
+    "北京"
+   ],
+   "organization": "清华大学",
+   "degree": "博士学位（近3年获学位或应届博士）",
+   "positions": "清华大学水木学者博士后",
+   "eligibility": "海内外优秀博士（一般≤35周岁）；✅海外博士可报；✅近3年往届博士可报",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "博士学位（近3年获学位或应届博士）",
+    "disciplines": [
+     "全校各院系"
+    ],
+    "package": "重点薪酬资助及博士后公寓支持，以官方简章为准"
+   },
+   "year": 2027,
+   "tags": [
+    "博士后",
+    "水木学者",
+    "清华"
+   ],
+   "schedule": [
+    {
+     "name": "第一批次院系申请提交",
+     "type": "register",
+     "tbd": "参考往年，预计2027年3月底截止"
+    },
+    {
+     "name": "结果公布",
+     "type": "score",
+     "tbd": "参考往年，预计2027年6月"
+    }
+   ],
+   "links": {
+    "announcement": "https://postdoctor.tsinghua.edu.cn/",
+    "announcement_home": true,
+    "registration": "https://postdoctor.tsinghua.edu.cn/"
+   },
+   "verified": false,
+   "updated": "2026-12-09"
+  },
+  {
+   "track": "央国企",
+   "id": "2026-iguopin-rolling",
+   "title": "国聘平台 · 央国企25/26/27届补录及社会招聘专区",
+   "short": "国聘专区",
+   "category": "央企",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "社招/不限"
+   ],
+   "recruit_type": "常年滚动",
+   "province": "全国",
+   "locations": [
+    "全国多城"
+   ],
+   "organization": "国聘（国资委指导平台）",
+   "company": {
+    "nature": "央企 / 国企合集",
+    "industry": "能源 / 通信 / 制造 / 金融",
+    "size": "央国企聚合平台"
+   },
+   "degree": "大专 / 本科 / 硕士 / 博士",
+   "positions": "技术研发、工程管理、财务审计、行政人力、市场营销等",
+   "eligibility": "涵盖25/26届未就业应届与27届校招及社招；✅部分支持海外学历认证；✅往届生可投社招及择业期岗",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "rolling": true,
+   "year": 2027,
+   "tags": [
+    "央企",
+    "国企",
+    "社招",
+    "补录"
+   ],
+   "schedule": [
+    {
+     "name": "简历投递",
+     "type": "register",
+     "tbd": "各央国企按批次滚动发布"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.iguopin.com/",
+    "announcement_home": true,
+    "registration": "https://www.iguopin.com/"
+   },
+   "verified": false,
+   "updated": "2026-12-08"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-ustc-phd",
+   "title": "中国科学技术大学 2027年博士研究生招生（“申请-考核制”预告）",
+   "short": "中科大博士",
+   "category": "博士招生",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "社招/不限"
+   ],
+   "recruit_type": "申请-考核制",
+   "province": "安徽",
+   "locations": [
+    "合肥"
+   ],
+   "organization": "中国科学技术大学",
+   "degree": "硕士及以上",
+   "positions": "数理化/计算机/信息/工程/生命博士生",
+   "eligibility": "应届与往届硕士均可；✅海外需留服认证；✅往届可报",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "硕士及以上",
+    "disciplines": [
+     "数理化",
+     "计算机/AI",
+     "信息",
+     "工程",
+     "生命"
+    ]
+   },
+   "year": 2027,
+   "tags": [
+    "高校",
+    "博士",
+    "PhD",
+    "C9"
+   ],
+   "schedule": [
+    {
+     "name": "普通招考申请-考核网报",
+     "type": "register",
+     "tbd": "参考往年，预计2027年1月-3月"
+    }
+   ],
+   "links": {
+    "announcement": "https://yz.ustc.edu.cn/",
+    "announcement_home": true
+   },
+   "verified": false,
+   "updated": "2026-12-08"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-zju-phd",
+   "title": "浙江大学 2027年博士研究生招生（一/二批“申请-考核制”）",
+   "short": "浙大博士",
+   "category": "博士招生",
+   "cohorts": [
+    "25届",
+    "26届",
+    "27届",
+    "社招/不限"
+   ],
+   "recruit_type": "申请-考核制",
+   "province": "浙江",
+   "locations": [
+    "杭州"
+   ],
+   "organization": "浙江大学",
+   "degree": "硕士及以上",
+   "positions": "全校各学院及工程博士专项",
+   "eligibility": "应届与往届硕士均可；✅海外需留服认证；✅往届可报",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "academic": {
+    "degree": "硕士及以上",
+    "disciplines": [
+     "全校各学院",
+     "工程博士"
+    ]
+   },
+   "year": 2027,
+   "tags": [
+    "高校",
+    "博士",
+    "PhD",
+    "C9"
+   ],
+   "schedule": [
+    {
+     "name": "第一次报名（已截止）",
+     "type": "register",
+     "start": "2026-10-20",
+     "end": "2026-11-20"
+    },
+    {
+     "name": "第一批综合考核",
+     "type": "exam",
+     "tbd": "多安排于2027年1月左右"
+    },
+    {
+     "name": "第二次报名（工程/专项）",
+     "type": "register",
+     "tbd": "预计2027年3月中下旬"
+    }
+   ],
+   "links": {
+    "announcement": "http://www.grs.zju.edu.cn/yjszs/",
+    "announcement_home": true
+   },
+   "verified": false,
+   "updated": "2026-12-08"
+  },
+  {
+   "track": "私企外企",
+   "id": "2028-deloitte-intern",
+   "title": "德勤中国 (Deloitte) 2028届暑期实习生项目（预告）",
+   "short": "德勤实习",
+   "category": "外企",
+   "cohorts": [
+    "28届(实习)"
+   ],
+   "recruit_type": "暑期实习",
+   "province": "全国",
+   "locations": [
+    "上海",
+    "北京",
+    "深圳",
+    "广州",
+    "成都",
+    "重庆"
+   ],
+   "organization": "德勤 (Deloitte)",
+   "company": {
+    "nature": "外企 / 四大",
+    "industry": "审计 / 税务 / 咨询",
+    "size": "1万-10万人（中国区）"
+   },
+   "degree": "本科及以上（专业不限）",
+   "positions": "审计及鉴证、税务及商务咨询、管理咨询、风险咨询",
+   "eligibility": "28届在校生为主；✅海外留学生可投；❌往届生走社招/春招补录",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "year": 2027,
+   "tags": [
+    "外企",
+    "四大",
+    "暑期实习"
+   ],
+   "schedule": [
+    {
+     "name": "28届暑期实习网申",
+     "type": "register",
+     "tbd": "参考往年，预计2027年2月-3月启动"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.deloitte.com/cn/zh/careers/explore-your-fit/students.html",
+    "announcement_home": true,
+    "registration": "https://www.deloitte.com/cn/zh/careers/explore-your-fit/students.html"
+   },
+   "verified": false,
+   "updated": "2026-12-08"
+  },
+  {
+   "track": "私企外企",
+   "id": "2028-pg-intern",
+   "title": "宝洁中国 (P&G) 2028届暑期实习生项目（预告）",
+   "short": "宝洁实习",
+   "category": "外企",
+   "cohorts": [
+    "28届(实习)"
+   ],
+   "recruit_type": "暑期实习",
+   "province": "全国",
+   "locations": [
+    "广州",
+    "北京",
+    "上海",
+    "成都"
+   ],
+   "organization": "宝洁 (P&G)",
+   "company": {
+    "nature": "外企 / 快消",
+    "industry": "快消品",
+    "size": "10万人以上（全球）"
+   },
+   "degree": "本科及以上（专业不限）",
+   "positions": "品牌管理(MKT)、销售(CBD)、供应链(PS)、研发(R&D)、数据分析(IT)",
+   "eligibility": "28届在校生；✅海外留学生可投；❌往届生不适用暑期实习",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "year": 2027,
+   "tags": [
+    "外企",
+    "快消",
+    "暑期实习"
+   ],
+   "schedule": [
+    {
+     "name": "28届暑期实习网申",
+     "type": "register",
+     "tbd": "参考往年，预计2027年3月-5月"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.pgcareers.com/global/zh/china-greater-china-locations",
+    "announcement_home": true,
+    "registration": "https://www.pgcareers.com/global/zh/china-greater-china-locations"
+   },
+   "verified": false,
+   "updated": "2026-12-08"
+  },
+  {
+   "track": "私企外企",
+   "id": "2026-tech-25cohort-social",
+   "title": "头部科技民企 · 25届/26届早期社招与补录汇总入口",
+   "short": "25/26届社招",
+   "category": "私企/民企",
+   "cohorts": [
+    "25届",
+    "26届",
+    "社招/不限"
+   ],
+   "recruit_type": "社招/补录",
+   "province": "全国",
+   "locations": [
+    "北京",
+    "上海",
+    "深圳",
+    "杭州",
+    "成都"
+   ],
+   "organization": "国内头部科技民企（见官方入口）",
+   "company": {
+    "nature": "民企 / 互联网科技",
+    "industry": "互联网 / 芯片 / 新能源",
+    "size": "大型企业合集"
+   },
+   "degree": "本科及以上",
+   "positions": "1-3年经验研发、算法、硬件、产品、运营岗",
+   "eligibility": "面向25/26届往届生与职场新人；✅海外可投；✅往届生均可投",
+   "overseas_ok": true,
+   "previous_grad_ok": true,
+   "rolling": true,
+   "year": 2026,
+   "tags": [
+    "25届",
+    "26届",
+    "社招",
+    "1-3年经验"
+   ],
+   "schedule": [
+    {
+     "name": "社招/往届投递",
+     "type": "register",
+     "tbd": "全年滚动开放"
+    }
+   ],
+   "links": {
+    "announcement": "https://jobs.bytedance.com/campus",
+    "announcement_home": true,
+    "registration": "https://jobs.bytedance.com/"
+   },
+   "verified": false,
+   "note": "可在「官方入口→私企校招」直达17家大厂官网查看社招/往届岗。",
+   "updated": "2026-12-07"
+  },
+  {
+   "track": "体制内",
+   "id": "2026-duosheng-liankao",
+   "title": "2026年多省公务员联考（春季省考·往年参考）",
+   "short": "省考联考",
+   "category": "省考",
+   "province": "多省",
+   "organization": "各联考省份公务员局",
+   "degree": "大专及以上",
+   "positions": "多省公务员岗位",
+   "eligibility": "往年时间参考",
+   "year": 2026,
+   "tags": [
+    "联考",
+    "往年参考"
+   ],
+   "schedule": [
+    {
+     "name": "各省报名",
+     "start": "2026-01-06",
+     "end": "2026-02-04"
+    },
+    {
+     "name": "联考笔试",
+     "start": "2026-03-14",
+     "end": "2026-03-15"
+    }
+   ],
+   "links": {},
+   "verified": false,
+   "note": "各省报名时间不同，例如河南 1月6日-12日、湖北 1月13日-19日、湖南 1月28日-2月4日。",
+   "updated": "2026-12-01"
+  },
+  {
+   "track": "体制内",
+   "id": "2026-guokao",
+   "title": "中央机关及其直属机构2026年度考试录用公务员（国考·往年参考）",
+   "short": "国考",
+   "category": "国考",
+   "province": "全国",
+   "organization": "国家公务员局",
+   "degree": "大专及以上",
+   "positions": "中央及直属机构公务员",
+   "eligibility": "往年时间参考",
+   "year": 2026,
+   "recruit_count": "3.81万",
+   "tags": [
+    "公务员",
+    "往年参考"
+   ],
+   "published": "2025-10-14",
+   "schedule": [
+    {
+     "name": "公告发布",
+     "start": "2025-10-14"
+    },
+    {
+     "name": "网上报名",
+     "start": "2025-10-15",
+     "end": "2025-10-24"
+    },
+    {
+     "name": "公共科目笔试",
+     "start": "2025-11-30"
+    },
+    {
+     "name": "笔试成绩公布",
+     "start": "2026-01-15"
+    }
+   ],
+   "links": {
+    "announcement": "http://www.scs.gov.cn/",
+    "announcement_home": true,
+    "registration": "http://bm.scs.gov.cn/"
+   },
+   "verified": false,
+   "updated": "2026-12-01"
+  },
+  {
+   "track": "体制内",
+   "id": "2026-junduiwenzhi",
+   "title": "2026年军队文职人员公开招考（往年参考）",
+   "short": "军队文职",
+   "category": "军队文职",
+   "province": "全国",
+   "organization": "军队人才网",
+   "degree": "本科及以上",
+   "positions": "管理岗、专业技术岗",
+   "eligibility": "往年时间参考",
+   "year": 2026,
+   "tags": [
+    "文职",
+    "往年参考"
+   ],
+   "schedule": [
+    {
+     "name": "网上报名",
+     "start": "2025-11-03",
+     "end": "2025-11-09"
+    },
+    {
+     "name": "统一笔试",
+     "start": "2025-12-14"
+    },
+    {
+     "name": "第二批（免笔试）报名",
+     "type": "register",
+     "start": "2026-05-11",
+     "end": "2026-05-17"
+    }
+   ],
+   "links": {
+    "announcement": "http://www.81rc.mil.cn/",
+    "announcement_home": true
+   },
+   "verified": false,
+   "updated": "2026-12-01"
+  },
+  {
+   "track": "央国企",
+   "id": "2026-sgcc",
+   "title": "国家电网有限公司2026届高校毕业生招聘（第一批、第二批·往年参考）",
+   "short": "国家电网",
+   "category": "央企",
+   "cohorts": [
+    "26届"
+   ],
+   "recruit_type": "秋招/春招",
+   "province": "全国",
+   "locations": [
+    "全国各省电力公司"
+   ],
+   "organization": "国家电网有限公司",
+   "company": {
+    "nature": "央企",
+    "industry": "电力能源",
+    "size": "100万人以上（世界500强）"
+   },
+   "degree": "本科及以上",
+   "positions": "电工类、计算机、通信、财会等",
+   "eligibility": "26届往年时间参考",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "year": 2026,
+   "tags": [
+    "国企",
+    "电网",
+    "往年参考"
+   ],
+   "schedule": [
+    {
+     "name": "第一批网申",
+     "type": "register",
+     "start": "2025-11-14",
+     "end": "2025-11-24"
+    },
+    {
+     "name": "第一批笔试",
+     "start": "2025-12-07"
+    },
+    {
+     "name": "第二批网申",
+     "type": "register",
+     "start": "2026-02-25",
+     "end": "2026-03-04"
+    },
+    {
+     "name": "第二批笔试",
+     "start": "2026-03-15"
+    }
+   ],
+   "links": {
+    "announcement": "https://zhaopin.sgcc.com.cn/",
+    "announcement_home": true
+   },
+   "verified": false,
+   "updated": "2026-12-01"
+  },
+  {
+   "track": "体制内",
+   "id": "2026-shiye-liankao-h1",
+   "title": "2026年上半年事业单位公开招聘联考（A-E类·往年参考）",
+   "short": "事业单位联考",
+   "category": "事业单位",
+   "province": "多省",
+   "organization": "各省人社厅",
+   "degree": "大专/本科及以上",
+   "positions": "A-E类事业编岗位",
+   "eligibility": "往年时间参考",
+   "year": 2026,
+   "tags": [
+    "事业编",
+    "联考",
+    "往年参考"
+   ],
+   "schedule": [
+    {
+     "name": "各省报名",
+     "start": "2026-01-20",
+     "end": "2026-02-10"
+    },
+    {
+     "name": "联考笔试",
+     "start": "2026-03-28"
+    }
+   ],
+   "links": {},
+   "verified": false,
+   "note": "报名时间为各省大致区间。",
+   "updated": "2026-12-01"
+  },
+  {
+   "track": "体制内",
+   "id": "2026-shiye-liankao-h2",
+   "title": "2026年下半年事业单位公开招聘联考（往年参考）",
+   "short": "事业单位联考",
+   "category": "事业单位",
+   "province": "多省",
+   "organization": "黑龙江/云南/甘肃等省人社厅",
+   "degree": "大专/本科及以上",
+   "positions": "事业单位公开招聘岗位",
+   "eligibility": "往年时间参考",
+   "year": 2026,
+   "tags": [
+    "事业编",
+    "联考",
+    "往年参考"
+   ],
+   "schedule": [
+    {
+     "name": "各省报名",
+     "start": "2026-08-25",
+     "end": "2026-09-11"
+    },
+    {
+     "name": "联考笔试",
+     "start": "2026-10-17"
+    }
+   ],
+   "links": {},
+   "verified": false,
+   "note": "参加省份包括黑龙江、云南、甘肃等，可信度较低，待核实。",
+   "updated": "2026-12-01"
+  }
+ ]
+}

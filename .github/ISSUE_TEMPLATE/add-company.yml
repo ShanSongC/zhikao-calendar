@@ -1,0 +1,87 @@
+name: 新增企业招聘（央国企 / 私企 / 外企）
+description: 提交 25届、26届、27届、28届(实习) 或社招企业招聘时间与官网投递入口
+title: "[企业招聘] "
+labels: ["data:company"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢分享！请附上**企业官方招聘页面链接**，切勿放内推码、引流二维码或个人联系方式。
+  - type: input
+    id: title
+    attributes:
+      label: 招聘名称
+      placeholder: 例如：字节跳动2027届春季校园招聘 / 2028届暑期实习
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 企业性质
+      options:
+        - 私企/民企
+        - 外企
+        - 央企
+        - 国企
+        - 银行
+    validations:
+      required: true
+  - type: checkboxes
+    id: cohorts
+    attributes:
+      label: 面向届别（可多选）
+      options:
+        - label: 25届
+        - label: 26届
+        - label: 27届
+        - label: 28届(实习)
+        - label: 社招/不限
+  - type: dropdown
+    id: recruit_type
+    attributes:
+      label: 招聘批次 / 类型
+      options:
+        - 春招
+        - 秋招
+        - 秋招补录
+        - 提前批
+        - 暑期实习
+        - 日常实习
+        - 社招
+        - 常年招聘
+    validations:
+      required: true
+  - type: input
+    id: industry_locations
+    attributes:
+      label: 行业、学历要求、企业规模与工作城市
+      placeholder: 例如：互联网/AI · 本科及以上 · 10万人以上 · 北京/上海/深圳/杭州
+  - type: input
+    id: positions
+    attributes:
+      label: 招聘岗位
+      placeholder: 例如：研发、算法、产品、运营、设计
+  - type: textarea
+    id: eligibility
+    attributes:
+      label: 投递范围说明（是否支持海外留学生、往届生）
+      placeholder: 例如：27届（2026.09-2027.08毕业）；海外可投；往届走社招
+    validations:
+      required: true
+  - type: textarea
+    id: schedule
+    attributes:
+      label: 关键时间节点（或注明常年/招满即止）
+      placeholder: |
+        网申投递：2027-02-15 至 2027-04-30
+        在线笔试：2027-03 起分批安排
+        面试/Offer：滚动发放
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 官方招聘入口链接
+      placeholder: https://...
+    validations:
+      required: true

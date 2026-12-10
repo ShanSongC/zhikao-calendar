@@ -1,0 +1,60 @@
+name: 新增高校 / 科研招聘（RA / 博士 / 博士后 / 助理教授）
+description: 提交海内外高校与科研院所的研究助理、博士招生、博士后或教职招聘信息
+title: "[高校科研] "
+labels: ["data:academic"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢分享！请提供**高校/学院/实验室/官方招聘平台原始链接**，切勿填写个人隐私信息。
+  - type: input
+    id: title
+    attributes:
+      label: 招聘 / 招生标题
+      placeholder: 例如：西湖大学工学院人工智能实验室招聘研究助理（RA）与博士后
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 岗位 / 招生类型
+      options:
+        - 研究助理/RA
+        - 博士招生
+        - 博士后
+        - 高校教职
+    validations:
+      required: true
+  - type: input
+    id: org_loc
+    attributes:
+      label: 院校/院所 与 所在省市
+      placeholder: 例如：西湖大学 · 浙江 杭州（海外/港澳台请注明）
+    validations:
+      required: true
+  - type: input
+    id: academic_meta
+    attributes:
+      label: 学历要求 & 学科方向
+      placeholder: 例如：本科/硕士及以上 · 计算机/AI/生物医学
+  - type: textarea
+    id: schedule
+    attributes:
+      label: 申请时间 / 考核时间（如常年有效请注明「招满即止」）
+      placeholder: |
+        网上申请：2026-11-01 至 2026-12-31
+        综合考核：2027年3月（以学院通知为准）
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 官方原始公告链接
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 待遇/资助提示或备注（可选）
+      placeholder: 例如：提供校内博后公寓与科研启动经费，以公告原文为准

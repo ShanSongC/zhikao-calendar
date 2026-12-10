@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>职考日历 · 日历总表 / 考公考编 / 企业招聘 / 高校科研</title>
+  <meta name="description" content="开源、免费、无广告：日历总表 + 考公考编、企业招聘（14列Excel表·分25/26/27/28届实习）、高校科研（RA/博士/博后/助理教授）三大独立模块，每日更新优先显示，支持本地投递进度追踪与直达官方公告。" />
+  <meta name="referrer" content="no-referrer" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📅</text></svg>" />
+  <link rel="alternate" type="application/rss+xml" title="职考日历 RSS" href="feed.xml" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="职考日历首页">
+        <span class="brand-logo">📅</span>
+        <span>
+          <strong>职考日历</strong>
+          <small>日历总表 · 考公考编 · 企业招聘 · 高校科研 · 纯开源无广告</small>
+        </span>
+      </a>
+      <nav class="header-links">
+        <a href="calendar.ics" title="下载/订阅全量招考与招聘日历 (.ics)">日历订阅</a>
+        <a href="feed.xml" title="RSS 订阅">RSS</a>
+        <a id="submitLink" href="#" target="_blank" rel="noopener">投稿/纠错</a>
+        <a id="repoLink" href="#" target="_blank" rel="noopener">GitHub</a>
+        <button id="themeToggle" class="icon-btn" title="切换深色/浅色">🌓</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 顶部主模块导航：日历总表 + 三大独立模块 + 投递追踪/每日公告/官方入口 -->
+    <section class="top-shell">
+      <nav class="module-nav" id="moduleNav" role="tablist" aria-label="主模块切换">
+        <button class="mod-btn active" data-mod="calendar">
+          <span class="mod-title">🗓️ 日历总表</span>
+          <small id="cnt-calendar">全部日程</small>
+        </button>
+        <button class="mod-btn" data-mod="civil">
+          <span class="mod-title">🏛️ 考公考编</span>
+          <small id="cnt-civil">0</small>
+        </button>
+        <button class="mod-btn" data-mod="company">
+          <span class="mod-title">🏢 企业招聘</span>
+          <small id="cnt-company">0</small>
+        </button>
+        <button class="mod-btn" data-mod="academic">
+          <span class="mod-title">🎓 高校科研</span>
+          <small id="cnt-academic">0</small>
+        </button>
+        <button class="mod-btn" data-mod="tracker">
+          <span class="mod-title">📌 我的投递</span>
+          <small id="cnt-tracker">0</small>
+        </button>
+        <button class="mod-btn" data-mod="news">
+          <span class="mod-title">📰 每日公告</span>
+          <small id="cnt-news">0</small>
+        </button>
+        <button class="mod-btn" data-mod="sources">
+          <span class="mod-title">🌐 官方入口</span>
+          <small id="cnt-sources">0</small>
+        </button>
+      </nav>
+
+      <div class="search-row">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input id="searchInput" type="search" autocomplete="off"
+            placeholder="搜索企业、考试、高校、届别、岗位、城市或学科，如：28届 实习、字节、博士后 AI、江苏 省考、外企 上海" />
+          <kbd>/</kbd>
+        </div>
+      </div>
+
+      <p class="disclaimer">⚠️ 非官方开源公益项目，信息由程序自动采集与社区整理，<b>可能存在延迟或误差，一切以官方原始公告为准</b>；投递清单仅保存于你的浏览器本地，不上传任何隐私数据。</p>
+    </section>
+
+    <!-- ============ 模块 0：日历总表 ============ -->
+    <section id="view-calendar" class="view active">
+      <div class="stats" id="globalStats"></div>
+
+      <div class="panel">
+        <div class="cal-header-bar">
+          <div class="cal-toolbar">
+            <button class="icon-btn" id="calPrev" aria-label="上个月">‹</button>
+            <h2 id="calTitle"></h2>
+            <button class="icon-btn" id="calNext" aria-label="下个月">›</button>
+            <button class="link-btn" id="calToday">回到今天</button>
+          </div>
+          <div class="chips" id="calModuleChips"></div>
+        </div>
+        <div class="cal-legend">
+          <span><i class="dot t-register"></i>报名/网申</span>
+          <span><i class="dot t-exam"></i>笔试/面试/考核</span>
+          <span><i class="dot t-score"></i>成绩/录用公布</span>
+          <span><i class="dot t-other"></i>其他节点</span>
+          <span class="muted">（点击任意日期查看当天全部事件）</span>
+        </div>
+        <div id="calendar" class="calendar"></div>
+        <div id="calDayDetail" class="cal-detail"></div>
+      </div>
+
+      <div class="panel" style="margin-top:16px">
+        <div class="panel-head">
+          <h3>🔥 每日最新更新速览（跨模块）</h3>
+          <div class="panel-actions">
+            <button class="btn" data-jump="civil">进入考公考编表 →</button>
+            <button class="btn" data-jump="company">进入企业招聘表 →</button>
+            <button class="btn" data-jump="academic">进入高校科研表 →</button>
+          </div>
+        </div>
+        <div id="recentTableWrap" class="excel-wrap"></div>
+      </div>
+    </section>
+
+    <!-- ============ 模块 1/2/3 共用主体：考公考编 / 企业招聘 / 高校科研 ============ -->
+    <section id="view-module" class="view">
+      <div class="stats" id="modStats"></div>
+
+      <section class="filters" id="modFilters">
+        <div class="filter-row" id="cohortRow">
+          <span class="filter-label">届别</span>
+          <div class="chips" id="cohortChips"></div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-label" id="catLabel">类别</span>
+          <div class="chips" id="categoryChips"></div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-label">状态</span>
+          <div class="chips" id="statusChips"></div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-label">地区</span>
+          <select id="provinceSelect"><option value="">全部地区</option></select>
+          <span class="filter-label">排序</span>
+          <select id="sortSelect">
+            <option value="updated">每日更新优先（默认）</option>
+            <option value="smart">状态优先（报名中置顶）</option>
+            <option value="regEnd">截止时间最近</option>
+            <option value="exam">笔试/考核时间</option>
+          </select>
+          <label class="chk" id="chkOverseasWrap"><input type="checkbox" id="chkOverseas" /> 仅看海外可投</label>
+          <label class="chk" id="chkPrevWrap"><input type="checkbox" id="chkPrev" /> 仅看往届可投</label>
+          <label class="chk"><input type="checkbox" id="chkFresh" /> 近3日更新</label>
+          <button id="resetFilters" class="link-btn">重置筛选</button>
+        </div>
+      </section>
+
+      <div class="toolbar-row">
+        <div id="resultInfo" class="result-info"></div>
+        <div class="toolbar-actions">
+          <button class="btn" id="exportCsvBtn" title="导出当前筛选表格为 Excel 兼容 CSV 文件">📥 导出 Excel (.csv)</button>
+          <div class="seg" role="group" aria-label="视图模式">
+            <button class="seg-btn active" data-layout="table">📊 表格视图</button>
+            <button class="seg-btn" data-layout="cards">🃏 卡片视图</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="tableContainer" class="excel-wrap"></div>
+      <div id="cardContainer" class="card-grid" hidden></div>
+    </section>
+
+    <!-- ============ 模块 4：我的投递（纯本地进度追踪） ============ -->
+    <section id="view-tracker" class="view">
+      <p class="hint">📌 投递进度与个人备注仅保存在你的浏览器本地（localStorage），本站不上传、不收集任何个人数据。</p>
+      <div class="stats" id="trackerStats"></div>
+      <div class="toolbar-row" style="margin-top:12px">
+        <div class="chips" id="trackerFilterChips"></div>
+        <div class="toolbar-actions">
+          <button class="btn" id="exportTrackerCsv">📥 导出投递表 (.csv)</button>
+          <button class="btn" id="exportTrackerIcs">🗓️ 导出日历 (.ics)</button>
+        </div>
+      </div>
+      <div id="trackerTableWrap" class="excel-wrap"></div>
+    </section>
+
+    <!-- ============ 模块 5：每日自动公告流 ============ -->
+    <section id="view-news" class="view">
+      <div class="toolbar-row">
+        <p class="hint" style="margin:0">以下为爬虫每日从各地官网与高校研招/博后网自动抓取的最新公告，<b>点击直达官方原页</b>。</p>
+        <div class="chips" id="newsModChips"></div>
+      </div>
+      <div id="newsList" class="news-list"></div>
+      <button id="newsMore" class="more-btn" hidden>加载更多</button>
+    </section>
+
+    <!-- ============ 模块 6：官方入口库 ============ -->
+    <section id="view-sources" class="view">
+      <p class="hint">覆盖全国 31 省市人事考试网、央国企、私企/外企校招官网及海内外高校科研招聘入口。发现链接失效或想补充？欢迎<a id="sourceIssueLink" href="#" target="_blank" rel="noopener">反馈</a>。</p>
+      <div class="source-filter-bar chips" id="sourceGroupChips"></div>
+      <div id="sourceList"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>数据更新于 <span id="updatedAt">—</span> · 每日自动更新 · 数据按 <code>civil.json</code> / <code>company.json</code> / <code>academic.json</code> 分模块开源维护</p>
+      <p>本站为非官方公益项目，与任何政府机关、企事业单位或高校无关；不收集用户数据、无广告、无 Cookie。</p>
+    </div>
+  </footer>
+
+  <!-- 详情弹窗 -->
+  <dialog id="detailDialog" class="dialog">
+    <div id="detailContent"></div>
+    <form method="dialog"><button class="dialog-close" aria-label="关闭">✕</button></form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+name: 新增考试 / 招聘信息
+description: 提交一场未收录的考公、考编或央国企招聘时间安排（不会写 JSON 也能直接填表）
+title: "[新增] "
+labels: ["data:add"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢贡献！请尽量附上**官方网站的原始公告链接**，切勿粘贴个人隐私信息。
+  - type: input
+    id: title
+    attributes:
+      label: 考试 / 招聘全称
+      placeholder: 例如：江苏省2027年度考试录用公务员
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 类别
+      options:
+        - 国考
+        - 省考
+        - 选调生
+        - 事业单位
+        - 教师招聘
+        - 医疗卫生
+        - 军队文职
+        - 三支一扶
+        - 公安政法
+        - 央企
+        - 国企
+        - 银行
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: province
+    attributes:
+      label: 省份 / 地区
+      placeholder: 例如：江苏、全国、多省、广东·深圳
+    validations:
+      required: true
+  - type: textarea
+    id: schedule
+    attributes:
+      label: 关键时间节点
+      description: 每行一个节点，尽量写清起止日期（YYYY-MM-DD）
+      placeholder: |
+        公告发布：2026-10-30
+        网上报名：2026-11-03 至 2026-11-09
+        笔试：2026-12-06
+        成绩公布：预计2027年1月中旬
+    validations:
+      required: true
+  - type: input
+    id: announcement_url
+    attributes:
+      label: 官方原始公告链接
+      placeholder: https://...（请提供 .gov.cn 或央国企官网链接）
+    validations:
+      required: true
+  - type: input
+    id: registration_url
+    attributes:
+      label: 官方报名入口链接（可选）
+      placeholder: https://...
+  - type: textarea
+    id: note
+    attributes:
+      label: 补充说明（可选）
+      placeholder: 例如招录人数、特殊报考条件提示等

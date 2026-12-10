@@ -1,0 +1,25 @@
+{
+  "name": "gongkao-calendar",
+  "version": "2.0.0",
+  "private": true,
+  "description": "开源的全赛道招考与招聘日历（考公考编 / 企业招聘 / 高校科研）",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "merge": "node scripts/merge-data.mjs",
+    "crawl": "node scripts/crawl.mjs",
+    "validate": "node scripts/validate.mjs",
+    "feed": "node scripts/build-feed.mjs",
+    "build": "node scripts/merge-data.mjs && node scripts/validate.mjs && node scripts/build-feed.mjs",
+    "update": "node scripts/merge-data.mjs && node scripts/crawl.mjs && node scripts/validate.mjs && node scripts/build-feed.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "iconv-lite": "^0.6.3",
+    "undici": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
