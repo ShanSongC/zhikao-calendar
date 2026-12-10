@@ -5,7 +5,7 @@
   <link>https://shansongc.github.io/zhikao-calendar/</link>
   <description>开源、免费、无广告：汇总全国考公考编、央国企、私企外企（分25/26/27/28届实习）及高校研究助理/博士/博士后/助理教授招聘时间。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 07:45:57 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 07:54:04 GMT</lastBuildDate>
   <item>
     <title>[公告·全国] “百万英才汇南粤”2026年秋季大型综合招聘会</title>
     <link>https://career.nankai.edu.cn/recruitment/content/type/1/id/394.html</link>
@@ -119,11 +119,32 @@
     <description>公告发布：2026-10-30；网上报名：2026-11-03 至 2026-11-09；公安专业科目笔试：2026-12-05；公共科目笔试：2026-12-06；笔试成绩公布：以官方通知为准（一切以官方原始公告为准）</description>
   </item>
   <item>
+    <title>[浙江·教师招聘·27届] 浙江省嘉兴市教育局直属学校2027年公开招聘事业编制教师（第一批）</title>
+    <link>https://www.zjks.gov.cn/</link>
+    <guid isPermaLink="false">exam:2027-jiaxing-teacher-1</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <description>网上报名：以嘉兴教育局系统时间为准。备注：报名于 2026-12-15 截止，请尽快核对嘉兴市教育局官网及对应学校原公告。（一切以官方原始公告为准）</description>
+  </item>
+  <item>
     <title>[全国·军队文职] 2027年军队文职人员公开招考</title>
     <link>http://www.81rc.mil.cn/</link>
     <guid isPermaLink="false">exam:2027-junduiwenzhi</guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <description>公告发布：2026-11-04；网上报名：2026-11-05 至 2026-11-10；统一笔试：2026-12-13；笔试成绩公布：以官方通知为准。备注：公开报道对笔试日期的描述存在不一致，请务必以军队人才网公告及准考证为准。（一切以官方原始公告为准）</description>
+  </item>
+  <item>
+    <title>[江西·国企·27届] 江西铜业集团产融控股（江铜投资 / 江铜基金）2027届第一次校园招聘</title>
+    <link>https://www.iguopin.com/</link>
+    <guid isPermaLink="false">exam:2027-jxcopper-finance-campus</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <description>网上报名：12月16日24:00截止。备注：报名于 2026-12-16 24:00 截止，投递前请核对江西铜业集团官方招聘入口。（一切以官方原始公告为准）</description>
+  </item>
+  <item>
+    <title>[天津·博士招生·27届] 南开大学 2027年博士研究生招生（硕博连读申请）</title>
+    <link>https://yzb.nankai.edu.cn/</link>
+    <guid isPermaLink="false">exam:2027-nankai-phd-sbld</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <description>网上报名与材料提交：2026-12-10 09:00 至 2026-12-15 23:59。备注：2026-12-10 09:00 至 12-15 24:00 截止，具体学院材料清单以南开大学研招网原文为准。（一切以官方原始公告为准）</description>
   </item>
   <item>
     <title>[全国·教师招聘] 2027年上半年中小学教师资格考试（笔试）</title>
@@ -682,27 +703,6 @@
     <title>[公告·北京] 清华大学创新领军工程博士项目2027年博士研究生招生简章</title>
     <link>https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/c37efd4f-8f49-4590-b1d5-3885af8d38a3</link>
     <guid isPermaLink="false">news:https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/c37efd4f-8f49-4590-b1d5-3885af8d38a3</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <description>来源：清华大学研究生招生网（博士与公告）。 请点击链接查看原始公告。</description>
-  </item>
-  <item>
-    <title>[公告·北京] 清华大学2027年招收香港、澳门、台湾地区研究生简章</title>
-    <link>https://yzbm.tsinghua.edu.cn/publish/s04/s0402/detail/0a18e9a7-641a-41f7-a708-1ec3094ecba5</link>
-    <guid isPermaLink="false">news:https://yzbm.tsinghua.edu.cn/publish/s04/s0402/detail/0a18e9a7-641a-41f7-a708-1ec3094ecba5</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <description>来源：清华大学研究生招生网（博士与公告）。 请点击链接查看原始公告。</description>
-  </item>
-  <item>
-    <title>[公告·北京] 清华大学2027年招收港澳台地区博士研究生专业目录</title>
-    <link>https://yzbm.tsinghua.edu.cn/publish/s04/s0403/detail/d94dee44-4e7b-426e-90d9-cd56f726ea78/2</link>
-    <guid isPermaLink="false">news:https://yzbm.tsinghua.edu.cn/publish/s04/s0403/detail/d94dee44-4e7b-426e-90d9-cd56f726ea78/2</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <description>来源：清华大学研究生招生网（博士与公告）。 请点击链接查看原始公告。</description>
-  </item>
-  <item>
-    <title>[公告·北京] 清华大学2027年非全日制博士生项目招生专业目录（不断更新，创领工博已更新）</title>
-    <link>https://yz.tsinghua.edu.cn/info/1024/3303.htm</link>
-    <guid isPermaLink="false">news:https://yz.tsinghua.edu.cn/info/1024/3303.htm</guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <description>来源：清华大学研究生招生网（博士与公告）。 请点击链接查看原始公告。</description>
   </item>

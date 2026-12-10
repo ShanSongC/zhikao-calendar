@@ -3,6 +3,33 @@
  "updated_at": "2026-12-10T14:05:00+08:00",
  "items": [
   {
+   "id": "2027-jxcopper-finance-campus",
+   "title": "江西铜业集团产融控股（江铜投资 / 江铜基金）2027届第一次校园招聘",
+   "short": "江铜产融",
+   "track": "央国企",
+   "category": "国企",
+   "cohorts": ["27届"],
+   "recruit_type": "校招第一批",
+   "province": "江西",
+   "locations": ["南昌", "上海", "深圳"],
+   "organization": "江西铜业集团产融控股有限公司",
+   "company": {"nature": "国企 / 金融投资", "industry": "金融 / 投资 / 基金", "size": "世界500强旗下产融平台"},
+   "degree": "硕士研究生及以上",
+   "positions": "投资研究、股权投资、基金业务相关岗位",
+   "eligibility": "面向2027届硕士及以上应届毕业生；✅符合条件的海外留学生可投；❌往届生一般不可投",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "year": 2027,
+   "tags": ["国企", "金融", "投资", "27届"],
+   "schedule": [
+    {"name": "网上报名", "type": "register", "end": "2026-12-16 23:59", "tbd": "12月16日24:00截止"}
+   ],
+   "links": {"announcement": "https://www.iguopin.com/", "announcement_home": true, "registration": "https://www.iguopin.com/"},
+   "verified": false,
+   "note": "报名于 2026-12-16 24:00 截止，投递前请核对江西铜业集团官方招聘入口。",
+   "updated": "2026-12-10"
+  },
+  {
    "id": "2027-bytedance-campus",
    "title": "字节跳动 2027届校园招聘（全年滚动/含春招补录）",
    "short": "字节跳动",

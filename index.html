@@ -38,6 +38,10 @@
           <span class="mod-title">🗓️ 日历总表</span>
           <small id="cnt-calendar">全部日程</small>
         </button>
+        <button class="mod-btn mod-urgent" data-mod="deadlines">
+          <span class="mod-title">⏰ 本周截止</span>
+          <small id="cnt-deadlines">0</small>
+        </button>
         <button class="mod-btn" data-mod="civil">
           <span class="mod-title">🏛️ 考公考编</span>
           <small id="cnt-civil">0</small>
@@ -118,6 +122,54 @@
         </div>
         <div id="recentTableWrap" class="excel-wrap"></div>
       </div>
+    </section>
+
+    <!-- ============ 模块 0.5：本周截止（催投提醒） ============ -->
+    <section id="view-deadlines" class="view">
+      <div class="stats" id="dlStats"></div>
+
+      <section class="filters" id="dlFilters">
+        <div class="filter-row">
+          <span class="filter-label">范围</span>
+          <div class="chips" id="dlWindowChips"></div>
+          <span class="filter-label" style="margin-left:6px">模块</span>
+          <div class="chips" id="dlModChips"></div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-label">届别</span>
+          <div class="chips" id="dlCohortChips"></div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-label">类别</span>
+          <div class="chips" id="dlCatChips"></div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-label">地区</span>
+          <select id="dlProvinceSelect"><option value="">全部地区</option></select>
+          <span class="filter-label">行业</span>
+          <select id="dlIndustrySelect"><option value="">全部行业</option></select>
+          <span class="filter-label">学历</span>
+          <select id="dlDegreeSelect"><option value="">全部学历</option></select>
+          <label class="chk"><input type="checkbox" id="dlUnappliedOnly" checked /> <b>仅看还未投递</b></label>
+          <label class="chk"><input type="checkbox" id="dlOverseas" /> 仅看海外可投</label>
+          <label class="chk"><input type="checkbox" id="dlPrev" /> 仅看往届可投</label>
+          <button id="dlResetFilters" class="link-btn">重置筛选</button>
+        </div>
+      </section>
+
+      <div class="toolbar-row">
+        <div id="dlResultInfo" class="result-info"></div>
+        <div class="toolbar-actions">
+          <button class="btn" id="exportDlCsvBtn" title="导出当前即将截止列表为 Excel 兼容 CSV">📥 导出 Excel (.csv)</button>
+          <div class="seg" role="group" aria-label="视图模式">
+            <button class="seg-btn active" data-layout="table">📊 表格视图</button>
+            <button class="seg-btn" data-layout="cards">🃏 卡片视图</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="dlTableContainer" class="excel-wrap"></div>
+      <div id="dlCardContainer" class="card-grid" hidden></div>
     </section>
 
     <!-- ============ 模块 1/2/3 共用主体：考公考编 / 企业招聘 / 高校科研 ============ -->

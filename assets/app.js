@@ -148,12 +148,15 @@
     sources: [],
     crawlReport: null,
     updatedAt: "",
-    mod: "calendar",     // calendar | civil | company | academic | tracker | news | sources
+    mod: "calendar",     // calendar | deadlines | civil | company | academic | tracker | news | sources
     layout: "table",     // table | cards
     q: "",
     calMod: "",          // "" | civil | company | academic
     newsMod: "",         // "" | civil | company | academic
     trackerStage: "",    // "" | todo | applied | test | interview | offer | closed
+    dlWindow: "7",       // "7" | "15" | "30" | "all"
+    dlMod: "",           // "" | civil | company | academic
+    dlUnappliedOnly: true,
     cohort: "",
     cat: "",
     status: "",
@@ -278,6 +281,15 @@
     const lastDate = dated.reduce((m, p) => (p._e > m ? p._e : m), new Date(0));
     const _published = parseDate(e.published) || updatedDate;
 
+    // 最近一个尚未截止的报名/网申截止节点（用于「本周截止」催投提醒）
+    const upcomingRegs = regs
+      .filter((p) => p._e && p._e >= today && (p.end || (p.start && !p.tbd)))
+      .sort((a, b) => a._e - b._e);
+    const nextDeadline = upcomingRegs[0] || null;
+    const deadlineDays = nextDeadline ? dayDiff(nextDeadline._e, today) : null;
+    const deadlineDateStr = nextDeadline ? toKey(nextDeadline._e) : "";
+    const deadlinePhase = nextDeadline ? nextDeadline.name : "";
+
     const hay = [
       e.title, e.track, MODULES[mod]?.label, e.category, e.province, e.city, locations.join(" "),
       e.organization, e.recruit_type, cohorts.join(" "),
@@ -290,6 +302,7 @@
     return {
       ...e, mod, cohorts, locations, schedule, status, isRolling, next,
       regStartText, regEndText, regEndDate, examText, scoreText,
+      deadlineDays, deadlineDateStr, deadlinePhase,
       updatedStr, updatedDate, updatedAge,
       regEnd, examDate, lastDate, _published, _hay: hay,
     };
@@ -760,6 +773,210 @@
       <p class="hint" style="margin-top:10px">💡 部分政府或企业官网因反爬/动态接口无法自动抓取，可直接到「🌐 官方入口」点击直达，也欢迎通过 GitHub Issue 补充新源。</p>`;
     const dlg = $("#crawlReportDialog");
     if (!dlg.open) dlg.showModal();
+  }
+
+  // ---------- 「本周截止」模块（催投提醒 + 表格/卡片双视图 + 届别/多维筛选） ----------
+  const DL_WINDOWS = [
+    { id: "7",   label: "🔥 本周内 (7天内)", max: 7 },
+    { id: "15",  label: "⏳ 近15天内",       max: 15 },
+    { id: "30",  label: "📅 近30天内",       max: 30 },
+    { id: "all", label: "📌 全部待截止",     max: Infinity },
+  ];
+  const isSubmitted = (id) => Boolean(state.tracker[id] && state.tracker[id].stage !== "todo");
+  const dlUrgencyCls = (d) => (d <= 1 ? "dl-crit" : d <= 7 ? "dl-week" : d <= 15 ? "dl-soon" : "dl-ok");
+  const dlUrgencyText = (d) => (d === 0 ? "今天截止!" : d === 1 ? "明天截止!" : `剩 ${d} 天`);
+
+  function deadlineCandidates({ ignoreWindow = false, ignoreMod = false, ignoreCohort = false, ignoreCat = false, ignoreUnapplied = false } = {}) {
+    const maxDays = (DL_WINDOWS.find((w) => w.id === state.dlWindow) || DL_WINDOWS[0]).max;
+    return state.items.filter((e) =>
+      e.deadlineDays !== null && e.deadlineDays >= 0 &&
+      (ignoreWindow || e.deadlineDays <= maxDays) &&
+      (ignoreMod || !state.dlMod || e.mod === state.dlMod) &&
+      (ignoreUnapplied || !state.dlUnappliedOnly || !isSubmitted(e.id)) &&
+      matchQuery(e._hay, state.q) &&
+      (ignoreCohort || !state.cohort || e.cohorts.includes(state.cohort)) &&
+      (ignoreCat || !state.cat || e.category === state.cat) &&
+      matchProv(e) &&
+      matchIndustry(e) &&
+      matchDegree(e) &&
+      (!state.overseasOnly || e.overseas_ok === true) &&
+      (!state.prevOnly || e.previous_grad_ok === true)
+    ).sort((a, b) => a.deadlineDays - b.deadlineDays || b.updatedStr.localeCompare(a.updatedStr));
+  }
+
+  function renderDeadlineTable(list) {
+    if (!list.length) {
+      const more15 = deadlineCandidates({ ignoreWindow: true }).filter((e) => e.deadlineDays <= 30).length;
+      const hintMore = state.dlWindow === "7" && more15 > 0
+        ? `<br><button class="btn primary" style="margin-top:10px" data-dl-win="30">查看未来 30 天内即将截止的 ${more15} 条 →</button>` : "";
+      return `<div class="empty">🎉 当前筛选范围内没有待催投的截止项！${state.dlUnappliedOnly ? "（已自动隐藏你标记为已投递的条目）" : ""}${hintMore}</div>`;
+    }
+    const head = `<thead><tr>
+      <th>🔥 剩余时间</th>
+      <th>截止日期 / 阶段</th>
+      <th>所属模块</th>
+      <th>名称 / 企业 / 院校（含届别）</th>
+      <th>性质 / 类别</th>
+      <th>行业 / 学科</th>
+      <th>学历要求</th>
+      <th>招聘岗位</th>
+      <th>地点</th>
+      <th>投递状态（标记已投即消）</th>
+      <th>官方公告</th>
+      <th>抓紧投递</th>
+      <th>投递范围说明（海外/往届）</th>
+    </tr></thead>`;
+
+    const rows = list.map((e) => {
+      const submitted = isSubmitted(e.id);
+      const uCls = dlUrgencyCls(e.deadlineDays);
+      const loc = e.locations.length ? e.locations.slice(0, 3).join("、") + (e.locations.length > 3 ? `等${e.locations.length}城` : "") : (e.province || "—");
+      const indOrDisc = e.company?.industry || (e.academic?.disciplines || []).join(" / ") || "—";
+      const cohortPills = e.cohorts.map((c) => `<span class="tag ${/实习/.test(c) ? "intern" : "cohort"}">${esc(c)}</span>`).join("");
+      return `<tr class="${submitted ? "row-applied" : (e.deadlineDays <= 7 ? "is-today" : "")}">
+        <td class="col-short"><span class="dl-pill ${uCls}">${dlUrgencyText(e.deadlineDays)}</span></td>
+        <td class="col-date"><b>${esc(e.deadlineDateStr)}</b><div class="muted" style="font-size:11px">${esc(e.deadlinePhase)}</div></td>
+        <td class="col-short"><span class="tag">${MODULES[e.mod].icon} ${MODULES[e.mod].label}</span></td>
+        <td class="col-name">
+          <span class="cell-title" data-act="detail" data-id="${esc(e.id)}">${esc(e.organization && e.mod === "company" ? e.organization : e.title)}</span>
+          <div class="cell-sub">${cohortPills}${e.recruit_type ? `<span class="tag">${esc(e.recruit_type)}</span>` : ""}</div>
+        </td>
+        <td class="col-short"><span class="tag cat">${esc(e.company?.nature || e.category)}</span></td>
+        <td class="col-mid">${esc(indOrDisc)}</td>
+        <td class="col-mid">${esc(e.degree || e.academic?.degree || "—")}</td>
+        <td class="col-pos">${esc(e.positions || e.title)}</td>
+        <td class="col-mid">${esc(loc)}</td>
+        <td class="col-btn">${trackControlHtml(e)}</td>
+        <td class="col-btn">${annBtnHtml(e)}</td>
+        <td class="col-btn">${applyBtnHtml(e, e.mod === "civil" ? "✍️ 去报名" : e.mod === "academic" ? "📬 去申请" : "🚀 去投递")}</td>
+        <td class="col-elig">${esc(e.eligibility || e.note || "以官方公告为准")}</td>
+      </tr>`;
+    }).join("");
+    return `<table class="excel-table">${head}<tbody>${rows}</tbody></table>`;
+  }
+
+  function deadlineCardHtml(e) {
+    const uCls = dlUrgencyCls(e.deadlineDays);
+    const submitted = isSubmitted(e.id);
+    const loc = e.locations.length ? e.locations.slice(0, 3).join("·") + (e.locations.length > 3 ? ` 等${e.locations.length}城` : "") : e.province;
+    const indOrDisc = e.company?.industry || (e.academic?.disciplines || []).join(" / ");
+    const tags = [
+      `<span class="tag">${MODULES[e.mod].icon} ${MODULES[e.mod].label}</span>`,
+      `<span class="tag cat">${esc(e.company?.nature || e.category)}</span>`,
+      ...e.cohorts.map((c) => `<span class="tag ${/实习/.test(c) ? "intern" : "cohort"}">${/实习/.test(c) ? "🌱" : "🎓"} ${esc(c)}</span>`),
+      loc ? `<span class="tag">📍${esc(loc)}</span>` : "",
+      indOrDisc ? `<span class="tag">${esc(indOrDisc)}</span>` : "",
+    ].filter(Boolean).join("");
+    return `<article class="card" style="${submitted ? "opacity:.65" : ""}">
+      <div class="dl-banner ${uCls}">
+        <span>⏰ ${dlUrgencyText(e.deadlineDays)} · ${esc(e.deadlinePhase)}</span>
+        <span>截止 ${esc(e.deadlineDateStr)}</span>
+      </div>
+      <div class="card-head">
+        <h3 class="card-title" data-act="detail" data-id="${esc(e.id)}">${esc(e.title)}</h3>
+      </div>
+      <div class="tags">${tags}</div>
+      ${e.degree ? `<div class="sub-meta">🎓 ${esc(e.degree)}</div>` : ""}
+      ${e.positions ? `<div class="sub-meta">💼 ${esc(e.positions)}</div>` : ""}
+      ${e.eligibility ? `<div class="sub-meta">📋 ${esc(e.eligibility)}</div>` : ""}
+      <div class="card-actions">
+        ${annBtnHtml(e)}
+        ${applyBtnHtml(e, e.mod === "civil" ? "✍️ 抓紧报名" : e.mod === "academic" ? "📬 抓紧申请" : "🚀 抓紧投递")}
+        ${trackControlHtml(e)}
+        <button class="tbl-btn" data-act="ics" data-id="${esc(e.id)}">🗓️ 日历</button>
+      </div>
+    </article>`;
+  }
+
+  function renderDeadlinesView() {
+    const allOpen = deadlineCandidates({ ignoreWindow: true, ignoreMod: true, ignoreCohort: true, ignoreCat: true, ignoreUnapplied: true });
+    const unapplied = allOpen.filter((e) => !isSubmitted(e.id));
+    const boxes = [
+      { w: "7",   cls: "s-fresh",   n: unapplied.filter((e) => e.deadlineDays <= 1).length,  l: "今/明截止（未投）" },
+      { w: "7",   cls: "s-exam",    n: unapplied.filter((e) => e.deadlineDays <= 7).length,  l: "本周7天内（未投）" },
+      { w: "15",  cls: "s-soon",    n: unapplied.filter((e) => e.deadlineDays <= 15).length, l: "近15天内（未投）" },
+      { w: "30",  cls: "s-score",   n: unapplied.filter((e) => e.deadlineDays <= 30).length, l: "近30天内（未投）" },
+      { w: "all", cls: "s-open",    n: unapplied.length,                                     l: "全部待截止（未投）" },
+      { w: "applied", cls: "s-rolling", n: allOpen.length - unapplied.length,                l: "其中我已投递" },
+    ];
+    $("#dlStats").innerHTML = boxes.map((b) =>
+      `<div class="stat ${b.cls} ${state.dlWindow === b.w ? "active" : ""}" data-dl-win="${b.w}"><b>${b.n}</b><span>${b.l}</span></div>`
+    ).join("");
+
+    // 范围 chips
+    const winBase = deadlineCandidates({ ignoreWindow: true });
+    $("#dlWindowChips").innerHTML = DL_WINDOWS.map((w) => {
+      const cnt = winBase.filter((e) => e.deadlineDays <= w.max).length;
+      return `<button class="chip ${state.dlWindow === w.id ? "active" : ""}" data-dl-win="${w.id}">${w.label}<small>${cnt}</small></button>`;
+    }).join("");
+
+    // 模块 chips
+    const modBase = deadlineCandidates({ ignoreMod: true });
+    $("#dlModChips").innerHTML = [
+      { id: "", l: "全部模块" },
+      { id: "civil", l: "🏛️ 考公考编" },
+      { id: "company", l: "🏢 企业招聘" },
+      { id: "academic", l: "🎓 高校科研" },
+    ].map((m) => {
+      const cnt = m.id ? modBase.filter((e) => e.mod === m.id).length : modBase.length;
+      return `<button class="chip ${state.dlMod === m.id ? "active" : ""}" data-dl-mod="${m.id}">${m.l}<small>${cnt}</small></button>`;
+    }).join("");
+
+    // 届别 chips
+    const cohBase = deadlineCandidates({ ignoreCohort: true });
+    const cCounts = {};
+    COHORT_ORDER.forEach((c) => (cCounts[c] = 0));
+    cohBase.forEach((e) => e.cohorts.forEach((c) => (cCounts[c] = (cCounts[c] || 0) + 1)));
+    $("#dlCohortChips").innerHTML = [`<button class="chip cohort-chip ${!state.cohort ? "active" : ""}" data-cohort="">全部届别</button>`]
+      .concat(COHORT_ORDER.map((k) => `<button class="chip cohort-chip ${state.cohort === k ? "active" : ""}" data-cohort="${esc(k)}">${esc(k)}<small>${cCounts[k]}</small></button>`)).join("");
+
+    // 类别 chips
+    const catBase = deadlineCandidates({ ignoreCat: true });
+    const cats = {};
+    catBase.forEach((e) => (cats[e.category] = (cats[e.category] || 0) + 1));
+    const catKeys = Object.keys(cats).sort((a, b) => (CAT_ORDER.indexOf(a) + 1 || 99) - (CAT_ORDER.indexOf(b) + 1 || 99));
+    $("#dlCatChips").innerHTML = [`<button class="chip ${!state.cat ? "active" : ""}" data-cat="">全部</button>`]
+      .concat(catKeys.map((k) => `<button class="chip ${state.cat === k ? "active" : ""}" data-cat="${esc(k)}">${esc(k)}<small>${cats[k]}</small></button>`)).join("");
+
+    $("#dlProvinceSelect").value = state.prov;
+    $("#dlIndustrySelect").value = state.industry;
+    $("#dlDegreeSelect").value = state.degree;
+    $("#dlUnappliedOnly").checked = state.dlUnappliedOnly;
+    $("#dlOverseas").checked = state.overseasOnly;
+    $("#dlPrev").checked = state.prevOnly;
+
+    const list = deadlineCandidates();
+    const winLabel = (DL_WINDOWS.find((w) => w.id === state.dlWindow) || DL_WINDOWS[0]).label;
+    $("#dlResultInfo").textContent = `${winLabel} · 共 ${list.length} 条${state.dlUnappliedOnly ? "待投递" : ""} · 按剩余天数从紧到缓排序`;
+
+    $$(".seg-btn").forEach((b) => b.classList.toggle("active", b.dataset.layout === state.layout));
+    if (state.layout === "table") {
+      $("#dlTableContainer").hidden = false;
+      $("#dlCardContainer").hidden = true;
+      $("#dlCardContainer").innerHTML = "";
+      $("#dlTableContainer").innerHTML = renderDeadlineTable(list);
+    } else {
+      $("#dlTableContainer").hidden = true;
+      $("#dlTableContainer").innerHTML = "";
+      $("#dlCardContainer").hidden = false;
+      $("#dlCardContainer").innerHTML = list.length ? list.map(deadlineCardHtml).join("") : renderDeadlineTable([]);
+    }
+  }
+
+  function exportDeadlinesCsv() {
+    const list = deadlineCandidates();
+    if (!list.length) return toast("当前没有可导出的截止记录");
+    const headers = ["剩余天数", "截止日期", "截止阶段", "所属模块", "名称/企业/院校", "面向届别", "性质/类别", "行业/学科", "学历要求", "招聘岗位", "地点", "投递状态", "官方公告", "投递入口", "投递范围说明"];
+    const rows = list.map((e) => [
+      dlUrgencyText(e.deadlineDays), e.deadlineDateStr, e.deadlinePhase, MODULES[e.mod].label,
+      e.title, e.cohorts.join("/"), e.company?.nature || e.category,
+      e.company?.industry || (e.academic?.disciplines || []).join("/"),
+      e.degree || e.academic?.degree || "", e.positions || "", e.locations.join("、") || e.province,
+      stageLabel(e.id), e.links?.announcement || "", e.links?.registration || e.links?.announcement || "", e.eligibility || "",
+    ]);
+    const csv = "\uFEFF" + [headers, ...rows].map((r) => r.map(csvEsc).join(",")).join("\r\n");
+    download(`职考日历-即将截止-${todayKey}.csv`, csv, "text/csv");
+    toast(`已导出 ${list.length} 条即将截止记录`);
   }
 
   // ---------- 渲染：三大独立模块（考公考编 / 企业招聘 / 高校科研） ----------
@@ -1245,9 +1462,15 @@
   // ---------- 地区下拉 & URL Hash ----------
   function renderFilterSelects() {
     const PROVS = ["全国", "多省", "海外/港澳台", "北京", "天津", "河北", "山西", "内蒙古", "辽宁", "吉林", "黑龙江", "上海", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "海南", "重庆", "四川", "贵州", "云南", "西藏", "陕西", "甘肃", "青海", "宁夏", "新疆"];
-    $("#provinceSelect").innerHTML = `<option value="">全部地区</option>` + PROVS.map((p) => `<option ${state.prov === p ? "selected" : ""}>${p}</option>`).join("");
-    $("#industrySelect").innerHTML = `<option value="">全部行业</option>` + INDUSTRY_OPTS.map((o) => `<option value="${o.id}" ${state.industry === o.id ? "selected" : ""}>${o.label}</option>`).join("");
-    $("#degreeSelect").innerHTML = `<option value="">全部学历</option>` + DEGREE_OPTS.map((o) => `<option value="${o.id}" ${state.degree === o.id ? "selected" : ""}>${o.label}</option>`).join("");
+    const provHtml = `<option value="">全部地区</option>` + PROVS.map((p) => `<option ${state.prov === p ? "selected" : ""}>${p}</option>`).join("");
+    const indHtml = `<option value="">全部行业</option>` + INDUSTRY_OPTS.map((o) => `<option value="${o.id}" ${state.industry === o.id ? "selected" : ""}>${o.label}</option>`).join("");
+    const degHtml = `<option value="">全部学历</option>` + DEGREE_OPTS.map((o) => `<option value="${o.id}" ${state.degree === o.id ? "selected" : ""}>${o.label}</option>`).join("");
+    $("#provinceSelect").innerHTML = provHtml;
+    $("#industrySelect").innerHTML = indHtml;
+    $("#degreeSelect").innerHTML = degHtml;
+    $("#dlProvinceSelect").innerHTML = provHtml;
+    $("#dlIndustrySelect").innerHTML = indHtml;
+    $("#dlDegreeSelect").innerHTML = degHtml;
   }
 
   function readHash() {
@@ -1282,7 +1505,9 @@
 
   // ---------- 总渲染 ----------
   function updateNavBadges() {
+    const weekUnapplied = state.items.filter((e) => e.deadlineDays !== null && e.deadlineDays >= 0 && e.deadlineDays <= 7 && !isSubmitted(e.id)).length;
     $("#cnt-calendar").textContent = `${state.items.length} 条`;
+    $("#cnt-deadlines").textContent = `${weekUnapplied} 待投`;
     $("#cnt-civil").textContent = state.items.filter((e) => e.mod === "civil").length;
     $("#cnt-company").textContent = state.items.filter((e) => e.mod === "company").length;
     $("#cnt-academic").textContent = state.items.filter((e) => e.mod === "academic").length;
@@ -1297,12 +1522,14 @@
 
     const isDataMod = ["civil", "company", "academic"].includes(state.mod);
     $("#view-calendar").classList.toggle("active", state.mod === "calendar");
+    $("#view-deadlines").classList.toggle("active", state.mod === "deadlines");
     $("#view-module").classList.toggle("active", isDataMod);
     $("#view-tracker").classList.toggle("active", state.mod === "tracker");
     $("#view-news").classList.toggle("active", state.mod === "news");
     $("#view-sources").classList.toggle("active", state.mod === "sources");
 
     if (state.mod === "calendar") renderCalendarView();
+    if (state.mod === "deadlines") renderDeadlinesView();
     if (isDataMod) renderModuleView();
     if (state.mod === "tracker") renderTrackerView();
     if (state.mod === "news") renderNewsView();
@@ -1357,6 +1584,31 @@
       const s = ev.target.closest(".stat"); if (!s) return;
       if (s.dataset.stat === "tracker") switchMod("tracker");
     });
+
+    // 本周截止模块筛选事件
+    $("#dlModChips").addEventListener("click", (ev) => {
+      const c = ev.target.closest(".chip"); if (!c) return;
+      state.dlMod = c.dataset.dlMod; state.cat = ""; renderDeadlinesView();
+    });
+    $("#dlCohortChips").addEventListener("click", (ev) => {
+      const c = ev.target.closest(".chip"); if (!c) return;
+      state.cohort = c.dataset.cohort; setHash(); renderDeadlinesView();
+    });
+    $("#dlCatChips").addEventListener("click", (ev) => {
+      const c = ev.target.closest(".chip"); if (!c) return;
+      state.cat = c.dataset.cat; setHash(); renderDeadlinesView();
+    });
+    $("#dlProvinceSelect").addEventListener("change", (ev) => { state.prov = ev.target.value; setHash(); renderDeadlinesView(); });
+    $("#dlIndustrySelect").addEventListener("change", (ev) => { state.industry = ev.target.value; setHash(); renderDeadlinesView(); });
+    $("#dlDegreeSelect").addEventListener("change", (ev) => { state.degree = ev.target.value; setHash(); renderDeadlinesView(); });
+    $("#dlUnappliedOnly").addEventListener("change", (ev) => { state.dlUnappliedOnly = ev.target.checked; renderDeadlinesView(); });
+    $("#dlOverseas").addEventListener("change", (ev) => { state.overseasOnly = ev.target.checked; renderDeadlinesView(); });
+    $("#dlPrev").addEventListener("change", (ev) => { state.prevOnly = ev.target.checked; renderDeadlinesView(); });
+    $("#dlResetFilters").addEventListener("click", () => {
+      Object.assign(state, { q: "", dlWindow: "7", dlMod: "", dlUnappliedOnly: true, cohort: "", cat: "", prov: "", industry: "", degree: "", overseasOnly: false, prevOnly: false });
+      $("#searchInput").value = ""; renderFilterSelects(); setHash(); renderDeadlinesView();
+    });
+    $("#exportDlCsvBtn").addEventListener("click", exportDeadlinesCsv);
 
     // 模块筛选器事件
     $("#cohortChips").addEventListener("click", (ev) => {
@@ -1444,6 +1696,14 @@
 
     // 全局事件委托：详情、加入投递、修改进度、移除、日历导出、跨模块跳转
     document.addEventListener("click", (ev) => {
+      const dlWin = ev.target.closest("[data-dl-win]");
+      if (dlWin) {
+        const w = dlWin.dataset.dlWin;
+        if (w === "applied") { state.dlUnappliedOnly = false; state.dlWindow = "all"; }
+        else state.dlWindow = w;
+        renderDeadlinesView();
+        return;
+      }
       const openNewsMod = ev.target.closest("[data-open-news-mod]");
       if (openNewsMod) {
         state.newsMod = openNewsMod.dataset.openNewsMod;

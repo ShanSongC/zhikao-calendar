@@ -712,6 +712,49 @@
   },
   {
    "track": "体制内",
+   "id": "2027-jiaxing-teacher-1",
+   "title": "浙江省嘉兴市教育局直属学校2027年公开招聘事业编制教师（第一批）",
+   "short": "嘉兴教师编",
+   "category": "教师招聘",
+   "cohorts": [
+    "27届"
+   ],
+   "recruit_type": "事业编教师招聘",
+   "province": "浙江",
+   "locations": [
+    "嘉兴"
+   ],
+   "organization": "嘉兴市教育局",
+   "degree": "本科及以上（应届毕业生）",
+   "positions": "直属中小学各学科事业编制教师",
+   "eligibility": "面向2027届本科及以上应届毕业生（具体专业与教资要求见官方公告）",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "year": 2027,
+   "tags": [
+    "教师",
+    "教招",
+    "事业编",
+    "27届"
+   ],
+   "schedule": [
+    {
+     "name": "网上报名",
+     "type": "register",
+     "end": "2026-12-15",
+     "tbd": "以嘉兴教育局系统时间为准"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.zjks.gov.cn/",
+    "announcement_home": true
+   },
+   "verified": false,
+   "note": "报名于 2026-12-15 截止，请尽快核对嘉兴市教育局官网及对应学校原公告。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "体制内",
    "id": "2027-junduiwenzhi",
    "title": "2027年军队文职人员公开招考",
    "short": "军队文职",
@@ -755,6 +798,107 @@
    },
    "verified": false,
    "note": "公开报道对笔试日期的描述存在不一致，请务必以军队人才网公告及准考证为准。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "央国企",
+   "id": "2027-jxcopper-finance-campus",
+   "title": "江西铜业集团产融控股（江铜投资 / 江铜基金）2027届第一次校园招聘",
+   "short": "江铜产融",
+   "category": "国企",
+   "cohorts": [
+    "27届"
+   ],
+   "recruit_type": "校招第一批",
+   "province": "江西",
+   "locations": [
+    "南昌",
+    "上海",
+    "深圳"
+   ],
+   "organization": "江西铜业集团产融控股有限公司",
+   "company": {
+    "nature": "国企 / 金融投资",
+    "industry": "金融 / 投资 / 基金",
+    "size": "世界500强旗下产融平台"
+   },
+   "degree": "硕士研究生及以上",
+   "positions": "投资研究、股权投资、基金业务相关岗位",
+   "eligibility": "面向2027届硕士及以上应届毕业生；✅符合条件的海外留学生可投；❌往届生一般不可投",
+   "overseas_ok": true,
+   "previous_grad_ok": false,
+   "year": 2027,
+   "tags": [
+    "国企",
+    "金融",
+    "投资",
+    "27届"
+   ],
+   "schedule": [
+    {
+     "name": "网上报名",
+     "type": "register",
+     "end": "2026-12-16 23:59",
+     "tbd": "12月16日24:00截止"
+    }
+   ],
+   "links": {
+    "announcement": "https://www.iguopin.com/",
+    "announcement_home": true,
+    "registration": "https://www.iguopin.com/"
+   },
+   "verified": false,
+   "note": "报名于 2026-12-16 24:00 截止，投递前请核对江西铜业集团官方招聘入口。",
+   "updated": "2026-12-10"
+  },
+  {
+   "track": "高校科研",
+   "id": "2027-nankai-phd-sbld",
+   "title": "南开大学 2027年博士研究生招生（硕博连读申请）",
+   "short": "南开博士",
+   "category": "博士招生",
+   "cohorts": [
+    "27届"
+   ],
+   "recruit_type": "硕博连读",
+   "province": "天津",
+   "locations": [
+    "天津"
+   ],
+   "organization": "南开大学",
+   "degree": "本校在读硕士研究生",
+   "positions": "各学院硕博连读博士研究生",
+   "eligibility": "面向本校在读硕士生申请2027年硕博连读；普通申请-考核制请同步关注南开研招网",
+   "overseas_ok": false,
+   "previous_grad_ok": false,
+   "academic": {
+    "degree": "在读硕士（硕博连读）",
+    "disciplines": [
+     "全校各招生学院"
+    ]
+   },
+   "year": 2027,
+   "tags": [
+    "高校",
+    "博士",
+    "PhD",
+    "硕博连读"
+   ],
+   "schedule": [
+    {
+     "name": "网上报名与材料提交",
+     "type": "register",
+     "start": "2026-12-10 09:00",
+     "end": "2026-12-15 23:59"
+    }
+   ],
+   "links": {
+    "announcement": "https://yzb.nankai.edu.cn/",
+    "announcement_home": true,
+    "registration": "https://yzb.nankai.edu.cn/"
+   },
+   "verified": false,
+   "note": "2026-12-10 09:00 至 12-15 24:00 截止，具体学院材料清单以南开大学研招网原文为准。",
    "updated": "2026-12-10"
   },
   {

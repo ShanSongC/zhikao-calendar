@@ -3,6 +3,33 @@
  "updated_at": "2026-12-10T14:05:00+08:00",
  "items": [
   {
+   "id": "2027-nankai-phd-sbld",
+   "title": "南开大学 2027年博士研究生招生（硕博连读申请）",
+   "short": "南开博士",
+   "track": "高校科研",
+   "category": "博士招生",
+   "cohorts": ["27届"],
+   "recruit_type": "硕博连读",
+   "province": "天津",
+   "locations": ["天津"],
+   "organization": "南开大学",
+   "degree": "本校在读硕士研究生",
+   "positions": "各学院硕博连读博士研究生",
+   "eligibility": "面向本校在读硕士生申请2027年硕博连读；普通申请-考核制请同步关注南开研招网",
+   "overseas_ok": false,
+   "previous_grad_ok": false,
+   "academic": {"degree": "在读硕士（硕博连读）", "disciplines": ["全校各招生学院"]},
+   "year": 2027,
+   "tags": ["高校", "博士", "PhD", "硕博连读"],
+   "schedule": [
+    {"name": "网上报名与材料提交", "type": "register", "start": "2026-12-10 09:00", "end": "2026-12-15 23:59"}
+   ],
+   "links": {"announcement": "https://yzb.nankai.edu.cn/", "announcement_home": true, "registration": "https://yzb.nankai.edu.cn/"},
+   "verified": false,
+   "note": "2026-12-10 09:00 至 12-15 24:00 截止，具体学院材料清单以南开大学研招网原文为准。",
+   "updated": "2026-12-10"
+  },
+  {
    "id": "2027-fudan-phd",
    "title": "复旦大学 2027年博士研究生招生（“申请-考核制”及硕博连读）",
    "short": "复旦博士",
