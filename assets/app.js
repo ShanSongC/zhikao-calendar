@@ -154,7 +154,7 @@
     calMod: "",          // "" | civil | company | academic
     newsMod: "",         // "" | civil | company | academic
     trackerStage: "",    // "" | todo | applied | test | interview | offer | closed
-    dlWindow: "7",       // "7" | "15" | "30" | "all"
+    dlWindow: "week",    // "week" | "nextWeek" | "30" | "all"
     dlMod: "",           // "" | civil | company | academic
     dlUnappliedOnly: true,
     cohort: "",
@@ -775,22 +775,35 @@
     if (!dlg.open) dlg.showModal();
   }
 
-  // ---------- 「本周截止」模块（催投提醒 + 表格/卡片双视图 + 届别/多维筛选） ----------
+  // ---------- 自然周计算（周一 00:00 至 本周日 23:59，下周一自动切到新一周） ----------
+  const monOffset = (today.getDay() + 6) % 7;
+  const weekStart = new Date(today.getFullYear(), today.getMonth(), today.getDate() - monOffset);
+  const weekEnd = new Date(weekStart.getFullYear(), weekStart.getMonth(), weekStart.getDate() + 6);
+  const nextWeekStart = new Date(weekEnd.getFullYear(), weekEnd.getMonth(), weekEnd.getDate() + 1);
+  const nextWeekEnd = new Date(nextWeekStart.getFullYear(), nextWeekStart.getMonth(), nextWeekStart.getDate() + 6);
+  const daysToWeekEnd = dayDiff(weekEnd, today);
+  const daysToNextWeekStart = dayDiff(nextWeekStart, today);
+  const daysToNextWeekEnd = dayDiff(nextWeekEnd, today);
+  const fmtMD = (d) => `${pad(d.getMonth() + 1)}.${pad(d.getDate())}`;
+  const thisWeekRange = `${fmtMD(weekStart)}–${fmtMD(weekEnd)}`;
+  const nextWeekRange = `${fmtMD(nextWeekStart)}–${fmtMD(nextWeekEnd)}`;
+
+  // ---------- 「本周截止」模块（按自然周周一~周日 23:59，含表格/卡片双视图与届别筛选） ----------
   const DL_WINDOWS = [
-    { id: "7",   label: "🔥 本周内 (7天内)", max: 7 },
-    { id: "15",  label: "⏳ 近15天内",       max: 15 },
-    { id: "30",  label: "📅 近30天内",       max: 30 },
-    { id: "all", label: "📌 全部待截止",     max: Infinity },
+    { id: "week",     label: `🔥 本周截止 (${thisWeekRange})`,     match: (d) => d >= 0 && d <= daysToWeekEnd },
+    { id: "nextWeek", label: `📆 下周截止 (${nextWeekRange})`,     match: (d) => d >= daysToNextWeekStart && d <= daysToNextWeekEnd },
+    { id: "30",       label: "📅 近30天内",                         match: (d) => d >= 0 && d <= 30 },
+    { id: "all",      label: "📌 全部待截止",                       match: (d) => d >= 0 },
   ];
   const isSubmitted = (id) => Boolean(state.tracker[id] && state.tracker[id].stage !== "todo");
-  const dlUrgencyCls = (d) => (d <= 1 ? "dl-crit" : d <= 7 ? "dl-week" : d <= 15 ? "dl-soon" : "dl-ok");
+  const dlUrgencyCls = (d) => (d <= 1 ? "dl-crit" : d <= daysToWeekEnd ? "dl-week" : d <= daysToNextWeekEnd ? "dl-soon" : "dl-ok");
   const dlUrgencyText = (d) => (d === 0 ? "今天截止!" : d === 1 ? "明天截止!" : `剩 ${d} 天`);
 
   function deadlineCandidates({ ignoreWindow = false, ignoreMod = false, ignoreCohort = false, ignoreCat = false, ignoreUnapplied = false } = {}) {
-    const maxDays = (DL_WINDOWS.find((w) => w.id === state.dlWindow) || DL_WINDOWS[0]).max;
+    const win = DL_WINDOWS.find((w) => w.id === state.dlWindow) || DL_WINDOWS[0];
     return state.items.filter((e) =>
       e.deadlineDays !== null && e.deadlineDays >= 0 &&
-      (ignoreWindow || e.deadlineDays <= maxDays) &&
+      (ignoreWindow || win.match(e.deadlineDays)) &&
       (ignoreMod || !state.dlMod || e.mod === state.dlMod) &&
       (ignoreUnapplied || !state.dlUnappliedOnly || !isSubmitted(e.id)) &&
       matchQuery(e._hay, state.q) &&
@@ -806,10 +819,18 @@
 
   function renderDeadlineTable(list) {
     if (!list.length) {
-      const more15 = deadlineCandidates({ ignoreWindow: true }).filter((e) => e.deadlineDays <= 30).length;
-      const hintMore = state.dlWindow === "7" && more15 > 0
-        ? `<br><button class="btn primary" style="margin-top:10px" data-dl-win="30">查看未来 30 天内即将截止的 ${more15} 条 →</button>` : "";
-      return `<div class="empty">🎉 当前筛选范围内没有待催投的截止项！${state.dlUnappliedOnly ? "（已自动隐藏你标记为已投递的条目）" : ""}${hintMore}</div>`;
+      const base = deadlineCandidates({ ignoreWindow: true });
+      const nwCnt = base.filter((e) => DL_WINDOWS[1].match(e.deadlineDays)).length;
+      const d30Cnt = base.filter((e) => e.deadlineDays <= 30).length;
+      const btns = [];
+      if (state.dlWindow === "week" && nwCnt > 0) {
+        btns.push(`<button class="btn primary" data-dl-win="nextWeek">查看下周 (${nextWeekRange}) 截止的 ${nwCnt} 条 →</button>`);
+      }
+      if (state.dlWindow !== "30" && state.dlWindow !== "all" && d30Cnt > 0) {
+        btns.push(`<button class="btn" data-dl-win="30">查看近 30 天内 ${d30Cnt} 条 →</button>`);
+      }
+      const winDesc = state.dlWindow === "week" ? `本周（${thisWeekRange} 23:59 前）` : "当前筛选范围内";
+      return `<div class="empty">🎉 ${winDesc}暂时没有未投递的截止项！${state.dlUnappliedOnly ? "（已自动隐藏标记为已投递的条目，下周一自动更新为下周区间）" : ""}${btns.length ? `<div style="margin-top:10px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap">${btns.join("")}</div>` : ""}</div>`;
     }
     const head = `<thead><tr>
       <th>🔥 剩余时间</th>
@@ -833,7 +854,7 @@
       const loc = e.locations.length ? e.locations.slice(0, 3).join("、") + (e.locations.length > 3 ? `等${e.locations.length}城` : "") : (e.province || "—");
       const indOrDisc = e.company?.industry || (e.academic?.disciplines || []).join(" / ") || "—";
       const cohortPills = e.cohorts.map((c) => `<span class="tag ${/实习/.test(c) ? "intern" : "cohort"}">${esc(c)}</span>`).join("");
-      return `<tr class="${submitted ? "row-applied" : (e.deadlineDays <= 7 ? "is-today" : "")}">
+      return `<tr class="${submitted ? "row-applied" : (e.deadlineDays <= daysToWeekEnd ? "is-today" : "")}">
         <td class="col-short"><span class="dl-pill ${uCls}">${dlUrgencyText(e.deadlineDays)}</span></td>
         <td class="col-date"><b>${esc(e.deadlineDateStr)}</b><div class="muted" style="font-size:11px">${esc(e.deadlinePhase)}</div></td>
         <td class="col-short"><span class="tag">${MODULES[e.mod].icon} ${MODULES[e.mod].label}</span></td>
@@ -892,12 +913,12 @@
     const allOpen = deadlineCandidates({ ignoreWindow: true, ignoreMod: true, ignoreCohort: true, ignoreCat: true, ignoreUnapplied: true });
     const unapplied = allOpen.filter((e) => !isSubmitted(e.id));
     const boxes = [
-      { w: "7",   cls: "s-fresh",   n: unapplied.filter((e) => e.deadlineDays <= 1).length,  l: "今/明截止（未投）" },
-      { w: "7",   cls: "s-exam",    n: unapplied.filter((e) => e.deadlineDays <= 7).length,  l: "本周7天内（未投）" },
-      { w: "15",  cls: "s-soon",    n: unapplied.filter((e) => e.deadlineDays <= 15).length, l: "近15天内（未投）" },
-      { w: "30",  cls: "s-score",   n: unapplied.filter((e) => e.deadlineDays <= 30).length, l: "近30天内（未投）" },
-      { w: "all", cls: "s-open",    n: unapplied.length,                                     l: "全部待截止（未投）" },
-      { w: "applied", cls: "s-rolling", n: allOpen.length - unapplied.length,                l: "其中我已投递" },
+      { w: "week",     cls: "s-fresh",   n: unapplied.filter((e) => e.deadlineDays <= 1).length,                    l: "今/明截止（未投）" },
+      { w: "week",     cls: "s-exam",    n: unapplied.filter((e) => DL_WINDOWS[0].match(e.deadlineDays)).length,    l: `本周 ${thisWeekRange}（未投）` },
+      { w: "nextWeek", cls: "s-soon",    n: unapplied.filter((e) => DL_WINDOWS[1].match(e.deadlineDays)).length,    l: `下周 ${nextWeekRange}（未投）` },
+      { w: "30",       cls: "s-score",   n: unapplied.filter((e) => e.deadlineDays <= 30).length,                   l: "近30天内（未投）" },
+      { w: "all",      cls: "s-open",    n: unapplied.length,                                                       l: "全部待截止（未投）" },
+      { w: "applied",  cls: "s-rolling", n: allOpen.length - unapplied.length,                                      l: "其中我已投递" },
     ];
     $("#dlStats").innerHTML = boxes.map((b) =>
       `<div class="stat ${b.cls} ${state.dlWindow === b.w ? "active" : ""}" data-dl-win="${b.w}"><b>${b.n}</b><span>${b.l}</span></div>`
@@ -906,7 +927,7 @@
     // 范围 chips
     const winBase = deadlineCandidates({ ignoreWindow: true });
     $("#dlWindowChips").innerHTML = DL_WINDOWS.map((w) => {
-      const cnt = winBase.filter((e) => e.deadlineDays <= w.max).length;
+      const cnt = winBase.filter((e) => w.match(e.deadlineDays)).length;
       return `<button class="chip ${state.dlWindow === w.id ? "active" : ""}" data-dl-win="${w.id}">${w.label}<small>${cnt}</small></button>`;
     }).join("");
 
@@ -1505,7 +1526,7 @@
 
   // ---------- 总渲染 ----------
   function updateNavBadges() {
-    const weekUnapplied = state.items.filter((e) => e.deadlineDays !== null && e.deadlineDays >= 0 && e.deadlineDays <= 7 && !isSubmitted(e.id)).length;
+    const weekUnapplied = state.items.filter((e) => e.deadlineDays !== null && e.deadlineDays >= 0 && e.deadlineDays <= daysToWeekEnd && !isSubmitted(e.id)).length;
     $("#cnt-calendar").textContent = `${state.items.length} 条`;
     $("#cnt-deadlines").textContent = `${weekUnapplied} 待投`;
     $("#cnt-civil").textContent = state.items.filter((e) => e.mod === "civil").length;
@@ -1605,7 +1626,7 @@
     $("#dlOverseas").addEventListener("change", (ev) => { state.overseasOnly = ev.target.checked; renderDeadlinesView(); });
     $("#dlPrev").addEventListener("change", (ev) => { state.prevOnly = ev.target.checked; renderDeadlinesView(); });
     $("#dlResetFilters").addEventListener("click", () => {
-      Object.assign(state, { q: "", dlWindow: "7", dlMod: "", dlUnappliedOnly: true, cohort: "", cat: "", prov: "", industry: "", degree: "", overseasOnly: false, prevOnly: false });
+      Object.assign(state, { q: "", dlWindow: "week", dlMod: "", dlUnappliedOnly: true, cohort: "", cat: "", prov: "", industry: "", degree: "", overseasOnly: false, prevOnly: false });
       $("#searchInput").value = ""; renderFilterSelects(); setHash(); renderDeadlinesView();
     });
     $("#exportDlCsvBtn").addEventListener("click", exportDeadlinesCsv);
