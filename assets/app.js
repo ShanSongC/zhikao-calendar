@@ -95,6 +95,24 @@
     "ai": ["ai", "人工智能", "大模型", "机器学习", "计算机"],
   };
 
+  const INDUSTRY_OPTS = [
+    { id: "internet", label: "互联网 / 软件 / AI", re: /互联网|软件|AI|人工智能|云计算|游戏|大模型/i },
+    { id: "chip",     label: "芯片 / 半导体 / 硬件", re: /芯片|半导体|GPU|通信|硬件|电子|终端/i },
+    { id: "auto",     label: "汽车 / 新能源 / 制造", re: /汽车|新能源|制造|电池|无人机/i },
+    { id: "energy",   label: "能源 / 电力 / 基建", re: /电力|能源|石油|石化|基建/i },
+    { id: "finance",  label: "金融 / 投行 / 银行", re: /金融|投行|银行|投资/i },
+    { id: "big4",     label: "四大 / 审计 / 咨询", re: /四大|审计|税务|咨询/i },
+    { id: "consumer", label: "快消 / 零售 / 医药", re: /快消|零售|美妆|医药|生物|本地生活/i },
+  ];
+
+  const DEGREE_OPTS = [
+    { id: "college",  label: "大专可投",     test: (s) => /大专|专科|学历不限|^不限$/.test(s) },
+    { id: "bachelor", label: "本科可投",     test: (s) => /本科|本硕|大专|专科|学历不限|^不限$/.test(s) },
+    { id: "master",   label: "硕士可投",     test: (s) => /硕士|硕博|本硕|本科及以上|大专及以上|学历不限|^不限$/.test(s) && !/^博士学位/.test(s) },
+    { id: "phd",      label: "博士 / 博后",  test: (s) => /博士|博后|硕博|本科及以上|硕士及以上|学历不限|^不限$/.test(s) },
+    { id: "gradOnly", label: "仅看硕博门槛", test: (s) => (/硕士|硕博|博士/.test(s)) && !/大专|专科|本科及以上|在读本科|本科\s*\/\s*硕士/.test(s) },
+  ];
+
   const WEEK = ["日", "一", "二", "三", "四", "五", "六"];
   const TRACKER_KEY = "gk_applications_v1";
   const LEGACY_FAV_KEY = "gk_favs";
@@ -139,6 +157,8 @@
     cat: "",
     status: "",
     prov: "",
+    industry: "",
+    degree: "",
     overseasOnly: false,
     prevOnly: false,
     freshOnly: false,
@@ -303,6 +323,21 @@
       (item.locations || []).some((loc) => loc.includes(state.prov));
   }
 
+  function matchIndustry(item) {
+    if (!state.industry) return true;
+    const opt = INDUSTRY_OPTS.find((o) => o.id === state.industry);
+    if (!opt) return true;
+    const text = [item.company?.industry, item.company?.nature, (item.tags || []).join(" ")].filter(Boolean).join(" ");
+    return opt.re.test(text);
+  }
+  function matchDegree(item) {
+    if (!state.degree) return true;
+    const opt = DEGREE_OPTS.find((o) => o.id === state.degree);
+    if (!opt) return true;
+    const text = (item.degree || item.academic?.degree || "").trim();
+    return text ? opt.test(text) : false;
+  }
+
   function filteredModuleItems({ mod = state.mod, ignoreCohort = false, ignoreCat = false, ignoreStatus = false } = {}) {
     return state.items.filter((e) =>
       (!mod || e.mod === mod) &&
@@ -311,6 +346,8 @@
       (ignoreCat || !state.cat || e.category === state.cat) &&
       (ignoreStatus || !state.status || e.status === state.status) &&
       matchProv(e) &&
+      matchIndustry(e) &&
+      matchDegree(e) &&
       (!state.overseasOnly || e.overseas_ok === true) &&
       (!state.prevOnly || e.previous_grad_ok === true) &&
       (!state.freshOnly || e.updatedAge <= 3)
@@ -715,6 +752,12 @@
     $("#statusChips").innerHTML = [`<button class="chip ${!state.status ? "active" : ""}" data-status="">全部</button>`]
       .concat(Object.entries(STATUS).map(([k, v]) => `<button class="chip ${state.status === k ? "active" : ""}" data-status="${k}">${v.label}<small>${sBase.filter((e) => e.status === k).length}</small></button>`)).join("");
 
+    // 行业下拉仅在「企业招聘」模块显示，避免考公/高校页出现空筛选
+    const showIndustry = mod === "company";
+    $("#industryLabel").hidden = !showIndustry;
+    $("#industrySelect").hidden = !showIndustry;
+    $("#industrySelect").value = state.industry;
+    $("#degreeSelect").value = state.degree;
     $("#chkOverseas").checked = state.overseasOnly;
     $("#chkPrev").checked = state.prevOnly;
     $("#chkFresh").checked = state.freshOnly;
@@ -724,6 +767,8 @@
     const infoParts = [`${MODULES[mod].icon} ${MODULES[mod].label} · 共 ${list.length} 条`];
     if (state.cohort) infoParts.push(`届别：${state.cohort}`);
     if (state.cat) infoParts.push(`${MODULES[mod].catLabel}：${state.cat}`);
+    if (showIndustry && state.industry) infoParts.push(`行业：${INDUSTRY_OPTS.find((o) => o.id === state.industry)?.label || state.industry}`);
+    if (state.degree) infoParts.push(`学历：${DEGREE_OPTS.find((o) => o.id === state.degree)?.label || state.degree}`);
     if (state.q) infoParts.push(`关键词「${state.q}」`);
     infoParts.push("默认按每日更新倒序显示，支持横向滚动查看全部列");
     $("#resultInfo").textContent = infoParts.join(" · ");
@@ -732,12 +777,14 @@
     if (state.layout === "table") {
       $("#tableContainer").hidden = false;
       $("#cardContainer").hidden = true;
+      $("#cardContainer").innerHTML = "";
       $("#tableContainer").innerHTML =
         mod === "company" ? renderCompanyTable(list) :
         mod === "academic" ? renderAcademicTable(list) :
         renderCivilTable(list);
     } else {
       $("#tableContainer").hidden = true;
+      $("#tableContainer").innerHTML = "";
       $("#cardContainer").hidden = false;
       $("#cardContainer").innerHTML = list.length ? list.map(cardHtml).join("") : emptyHtml();
     }
@@ -1136,9 +1183,11 @@
   }
 
   // ---------- 地区下拉 & URL Hash ----------
-  function renderProvinceSelect() {
+  function renderFilterSelects() {
     const PROVS = ["全国", "多省", "海外/港澳台", "北京", "天津", "河北", "山西", "内蒙古", "辽宁", "吉林", "黑龙江", "上海", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "海南", "重庆", "四川", "贵州", "云南", "西藏", "陕西", "甘肃", "青海", "宁夏", "新疆"];
     $("#provinceSelect").innerHTML = `<option value="">全部地区</option>` + PROVS.map((p) => `<option ${state.prov === p ? "selected" : ""}>${p}</option>`).join("");
+    $("#industrySelect").innerHTML = `<option value="">全部行业</option>` + INDUSTRY_OPTS.map((o) => `<option value="${o.id}" ${state.industry === o.id ? "selected" : ""}>${o.label}</option>`).join("");
+    $("#degreeSelect").innerHTML = `<option value="">全部学历</option>` + DEGREE_OPTS.map((o) => `<option value="${o.id}" ${state.degree === o.id ? "selected" : ""}>${o.label}</option>`).join("");
   }
 
   function readHash() {
@@ -1149,6 +1198,8 @@
     state.cat = p.get("cat") || "";
     state.status = p.get("status") || "";
     state.prov = p.get("prov") || "";
+    state.industry = p.get("ind") || "";
+    state.degree = p.get("deg") || "";
     if (p.get("layout")) state.layout = p.get("layout");
     return p;
   }
@@ -1161,6 +1212,8 @@
     if (state.cat) p.set("cat", state.cat);
     if (state.status) p.set("status", state.status);
     if (state.prov) p.set("prov", state.prov);
+    if (state.industry) p.set("ind", state.industry);
+    if (state.degree) p.set("deg", state.degree);
     if (state.layout !== "table") p.set("layout", state.layout);
     Object.entries(extra).forEach(([k, v]) => v && p.set(k, v));
     const s = p.toString();
@@ -1201,6 +1254,8 @@
     state.cat = "";
     state.status = "";
     state.cohort = "";
+    state.industry = "";
+    state.degree = "";
     state.overseasOnly = false;
     state.prevOnly = false;
     state.freshOnly = false;
@@ -1264,13 +1319,15 @@
       setHash(); render();
     });
     $("#provinceSelect").addEventListener("change", (ev) => { state.prov = ev.target.value; setHash(); render(); });
+    $("#industrySelect").addEventListener("change", (ev) => { state.industry = ev.target.value; setHash(); render(); });
+    $("#degreeSelect").addEventListener("change", (ev) => { state.degree = ev.target.value; setHash(); render(); });
     $("#sortSelect").addEventListener("change", (ev) => { state.sort = ev.target.value; render(); });
     $("#chkOverseas").addEventListener("change", (ev) => { state.overseasOnly = ev.target.checked; render(); });
     $("#chkPrev").addEventListener("change", (ev) => { state.prevOnly = ev.target.checked; render(); });
     $("#chkFresh").addEventListener("change", (ev) => { state.freshOnly = ev.target.checked; render(); });
     $("#resetFilters").addEventListener("click", () => {
-      Object.assign(state, { q: "", cohort: "", cat: "", status: "", prov: "", overseasOnly: false, prevOnly: false, freshOnly: false, sort: "updated" });
-      $("#searchInput").value = ""; renderProvinceSelect(); setHash(); render();
+      Object.assign(state, { q: "", cohort: "", cat: "", status: "", prov: "", industry: "", degree: "", overseasOnly: false, prevOnly: false, freshOnly: false, sort: "updated" });
+      $("#searchInput").value = ""; renderFilterSelects(); setHash(); render();
     });
     $$(".seg-btn").forEach((b) => b.addEventListener("click", () => { state.layout = b.dataset.layout; setHash(); render(); }));
     $("#exportCsvBtn").addEventListener("click", exportCurrentCsv);
@@ -1419,7 +1476,7 @@
     $("#sourceIssueLink").href = `${CFG.repoUrl}/issues/new?title=${encodeURIComponent("[入口失效/新增] ")}`;
     const p = readHash();
     $("#searchInput").value = state.q;
-    renderProvinceSelect();
+    renderFilterSelects();
     bind();
 
     const [civil, company, academic, news, src] = await Promise.all([
