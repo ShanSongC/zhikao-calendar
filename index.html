@@ -170,6 +170,7 @@
       <div class="toolbar-row" style="margin-top:12px">
         <div class="chips" id="trackerFilterChips"></div>
         <div class="toolbar-actions">
+          <button class="btn primary" id="copySyncLink" title="生成换浏览器/换手机同步链接（数据仅在本地编码，不上传服务器）">🔗 复制同步链接</button>
           <button class="btn" id="exportTrackerCsv">📥 导出投递表 (.csv)</button>
           <button class="btn" id="exportTrackerIcs">🗓️ 导出日历 (.ics)</button>
         </div>
@@ -205,6 +206,12 @@
   <!-- 详情弹窗 -->
   <dialog id="detailDialog" class="dialog">
     <div id="detailContent"></div>
+    <form method="dialog"><button class="dialog-close" aria-label="关闭">✕</button></form>
+  </dialog>
+
+  <!-- 跨浏览器同步恢复确认弹窗 -->
+  <dialog id="syncDialog" class="dialog sync-dialog">
+    <div id="syncContent"></div>
     <form method="dialog"><button class="dialog-close" aria-label="关闭">✕</button></form>
   </dialog>
 

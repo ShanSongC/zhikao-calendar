@@ -429,6 +429,16 @@ select {
 .detail-table td:first-child { color: var(--muted); width: 120px; }
 .detail-note { background: var(--amber-soft); color: var(--amber); padding: 9px 12px; border-radius: 9px; font-size: 12.5px; }
 
+.sync-dialog { width: min(520px, 94vw); }
+#syncContent { padding: 22px; }
+#syncContent h2 { margin: 0 32px 8px 0; font-size: 18px; }
+.sync-preview {
+  list-style: none; margin: 10px 0 12px; padding: 8px 12px;
+  background: var(--bg); border: 1px solid var(--border); border-radius: 9px; font-size: 13px;
+}
+.sync-preview li { padding: 3px 0; display: flex; justify-content: space-between; gap: 8px; }
+.sync-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+
 .toast {
   position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%) translateY(20px);
   background: #111827; color: #fff; padding: 8px 16px; border-radius: 9px; font-size: 13.5px;

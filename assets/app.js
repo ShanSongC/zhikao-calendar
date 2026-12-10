@@ -112,6 +112,7 @@
           if (!map[id]) { map[id] = { stage: "todo", note: "", addedAt: todayKey }; changed = true; }
         });
         if (changed) localStorage.setItem(TRACKER_KEY, JSON.stringify(map));
+        localStorage.removeItem(LEGACY_FAV_KEY);
       }
     } catch { /* ignore */ }
     return map;
@@ -889,6 +890,153 @@
     setHash({ exam: id });
   }
 
+  // ---------- 跨浏览器同步链接（方式 A：纯前端 Hash 压缩编码，不经过服务器） ----------
+  const STAGE_IDS = TRACK_STAGES.map((s) => s.id);
+  const b64uEncode = (bytes) => {
+    let bin = "";
+    bytes.forEach((b) => (bin += String.fromCharCode(b)));
+    return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  };
+  const b64uDecode = (str) => {
+    const padStr = str.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((str.length + 3) % 4);
+    const bin = atob(padStr);
+    const out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  };
+  async function encodeSyncPayload(obj) {
+    const raw = new TextEncoder().encode(JSON.stringify(obj));
+    if (typeof CompressionStream !== "undefined") {
+      const cs = new CompressionStream("deflate-raw");
+      const writer = cs.writable.getWriter();
+      writer.write(raw);
+      writer.close();
+      const buf = new Uint8Array(await new Response(cs.readable).arrayBuffer());
+      return "z." + b64uEncode(buf);
+    }
+    return "p." + b64uEncode(raw);
+  }
+  async function decodeSyncPayload(token) {
+    if (!token || typeof token !== "string") return null;
+    const isZip = token.startsWith("z.");
+    const body = isZip || token.startsWith("p.") ? token.slice(2) : token;
+    const bytes = b64uDecode(body);
+    let text;
+    if (isZip) {
+      if (typeof DecompressionStream === "undefined") throw new Error("当前浏览器不支持解压");
+      const ds = new DecompressionStream("deflate-raw");
+      const writer = ds.writable.getWriter();
+      writer.write(bytes);
+      writer.close();
+      text = await new Response(ds.readable).text();
+    } else {
+      text = new TextDecoder().decode(bytes);
+    }
+    const obj = JSON.parse(text);
+    if (!obj || typeof obj !== "object" || !Array.isArray(obj.t)) return null;
+    const entries = {};
+    for (const row of obj.t) {
+      if (!Array.isArray(row) || typeof row[0] !== "string" || !row[0] || row[0].length > 100) continue;
+      const stage = STAGE_IDS[Number(row[1])] || (STAGE_IDS.includes(row[1]) ? row[1] : "todo");
+      entries[row[0]] = {
+        stage,
+        note: typeof row[2] === "string" ? row[2].slice(0, 500) : "",
+        addedAt: typeof row[3] === "string" && /^\d{4}-\d{2}-\d{2}$/.test(row[3]) ? row[3] : todayKey,
+      };
+    }
+    const theme = obj.th === "dark" || obj.th === "light" ? obj.th : null;
+    return { entries, theme };
+  }
+
+  async function copySyncLink() {
+    const keys = Object.keys(state.tracker);
+    if (!keys.length) return toast("投递清单为空，先加入几条记录再生成同步链接");
+    const payload = {
+      v: 1,
+      th: document.documentElement.dataset.theme || "light",
+      t: keys.map((id) => {
+        const rec = state.tracker[id];
+        return [id, Math.max(0, STAGE_IDS.indexOf(rec.stage)), rec.note || "", rec.addedAt || todayKey];
+      }),
+    };
+    try {
+      const token = await encodeSyncPayload(payload);
+      const url = `${location.origin}${location.pathname}#sync=${token}`;
+      const ok = await navigator.clipboard?.writeText(url).then(() => true, () => false);
+      if (ok) {
+        toast(url.length > 4000
+          ? "同步链接已复制（记录较多链接偏长，建议发到电脑浏览器打开）"
+          : "同步链接已复制！发给自己并在其他浏览器打开即可恢复（勿公开分享）");
+      } else {
+        prompt("请复制下面这条同步链接（仅限本人跨浏览器使用，勿公开分享）：", url);
+      }
+    } catch (err) {
+      console.error(err);
+      toast("生成同步链接失败");
+    }
+  }
+
+  let pendingSync = null;
+  async function checkIncomingSync(token) {
+    if (!token) return;
+    // 立刻清理地址栏中的 #sync=...，防止刷新重复弹窗或误分享
+    setHash();
+    try {
+      const data = await decodeSyncPayload(token);
+      if (!data || !Object.keys(data.entries).length) return toast("同步链接中没有有效记录");
+      pendingSync = data;
+      const ids = Object.keys(data.entries);
+      const curCount = Object.keys(state.tracker).length;
+      const preview = ids.slice(0, 6).map((id) => {
+        const item = state.items.find((x) => x.id === id);
+        const st = TRACK_STAGES.find((s) => s.id === data.entries[id].stage) || TRACK_STAGES[0];
+        return `<li><span>${esc(item ? item.title : id)}</span><span class="tag">${st.label}</span></li>`;
+      }).join("") + (ids.length > 6 ? `<li class="muted">…… 还有 ${ids.length - 6} 条记录</li>` : "");
+
+      $("#syncContent").innerHTML = `
+        <h2>🔗 检测到跨浏览器同步数据</h2>
+        <p class="hint" style="margin:4px 0">此同步链接包含 <b>${ids.length} 条</b>投递记录${curCount ? `（当前浏览器已有 ${curCount} 条）` : ""}：</p>
+        <ul class="sync-preview">${preview}</ul>
+        <p class="hint" style="margin:6px 0">🔒 所有数据仅在你的浏览器本地解码，未经过任何服务器。</p>
+        <div class="sync-actions">
+          <button class="btn primary" data-sync-apply="merge">✅ 合并到现有记录（推荐）</button>
+          <button class="btn" data-sync-apply="replace">🔄 完全覆盖现有记录</button>
+          <button class="btn" data-sync-apply="cancel">取消</button>
+        </div>`;
+      const dlg = $("#syncDialog");
+      if (!dlg.open) dlg.showModal();
+    } catch (err) {
+      console.warn("同步链接解析失败", err);
+      toast("同步链接格式无效或已损坏");
+    }
+  }
+
+  function applySync(mode) {
+    const dlg = $("#syncDialog");
+    if (mode === "cancel" || !pendingSync) {
+      pendingSync = null;
+      if (dlg.open) dlg.close();
+      return;
+    }
+    if (mode === "replace") {
+      state.tracker = { ...pendingSync.entries };
+    } else {
+      state.tracker = { ...state.tracker, ...pendingSync.entries };
+    }
+    if (pendingSync.theme) {
+      document.documentElement.dataset.theme = pendingSync.theme;
+      localStorage.setItem(THEME_KEY, pendingSync.theme);
+    }
+    const n = Object.keys(pendingSync.entries).length;
+    pendingSync = null;
+    saveTracker();
+    state.mod = "tracker";
+    setHash();
+    render();
+    if (dlg.open) dlg.close();
+    toast(mode === "replace" ? `已覆盖恢复 ${n} 条投递记录` : `已成功合并 ${n} 条投递记录`);
+  }
+
   // ---------- 导出 CSV（UTF-8 BOM，Windows Excel 直接打开不乱码）与 ICS ----------
   const csvEsc = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
   function exportCurrentCsv() {
@@ -952,6 +1100,7 @@
     const escI = (s) => String(s || "").replace(/([,;\\])/g, "\\$1").replace(/\n/g, "\\n");
     const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
     const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//gongkao-calendar//CN", "CALSCALE:GREGORIAN", "X-WR-CALNAME:职考日历"];
+    let count = 0;
     exams.forEach((e) => e.schedule.forEach((p, i) => {
       if (!p._s && !p._e) return;
       const startD = p._s || p._e;
@@ -966,9 +1115,10 @@
         url ? `URL:${url}` : "",
         "BEGIN:VALARM", "TRIGGER:-P1D", "ACTION:DISPLAY", `DESCRIPTION:${escI("明天：" + p.name + " - " + e.title)}`, "END:VALARM",
         "END:VEVENT");
+      count++;
     }));
     lines.push("END:VCALENDAR");
-    return lines.filter(Boolean).join("\r\n");
+    return { text: lines.filter(Boolean).join("\r\n"), count };
   }
 
   function download(name, text, type = "text/calendar") {
@@ -1144,12 +1294,24 @@
       const el = ev.target.closest("[data-tstage]"); if (!el) return;
       state.trackerStage = el.dataset.tstage; renderTrackerView();
     });
+    $("#copySyncLink").addEventListener("click", copySyncLink);
     $("#exportTrackerCsv").addEventListener("click", exportTrackerCsv);
     $("#exportTrackerIcs").addEventListener("click", () => {
       const list = Object.keys(state.tracker).map((id) => state.items.find((x) => x.id === id)).filter(Boolean);
       if (!list.length) return toast("投递清单为空");
-      download("我的投递日程.ics", icsFor(list));
-      toast(`已导出 ${list.length} 条投递日程`);
+      const { text, count } = icsFor(list);
+      if (!count) return toast("当前投递项均为常年滚动/暂无具体日期，无法生成日历节点");
+      download("我的投递日程.ics", text);
+      toast(`已导出 ${count} 个日程节点（打开 .ics 即可导入系统日历）`);
+    });
+    $("#syncDialog").addEventListener("click", (ev) => {
+      if (ev.target.id === "syncDialog") { applySync("cancel"); return; }
+      const b = ev.target.closest("[data-sync-apply]");
+      if (b) applySync(b.dataset.syncApply);
+    });
+    window.addEventListener("hashchange", () => {
+      const sp = new URLSearchParams(location.hash.slice(1)).get("sync");
+      if (sp) checkIncomingSync(sp);
     });
 
     // 公告 & 入口分组
@@ -1184,7 +1346,12 @@
           saveTracker(); toast("已从投递列表移除"); render();
           break;
         case "ics":
-          if (e) { download(`${e.short || e.title}.ics`, icsFor([e])); toast("已下载日历文件"); }
+          if (e) {
+            const { text, count } = icsFor([e]);
+            if (!count) return toast("该条为常年滚动/暂无具体日期，有明确日期时可导入日历");
+            download(`${e.short || e.title}.ics`, text);
+            toast(`已下载日历文件（含 ${count} 个提醒节点），双击即可导入日历`);
+          }
           break;
         case "share": {
           const url = `${location.origin}${location.pathname}#exam=${encodeURIComponent(id)}`;
@@ -1288,7 +1455,8 @@
     $("#updatedAt").textContent = upd ? upd.replace("T", " ").slice(0, 16) : "—";
     render();
     if (location.protocol === "file:") toast("请用本地服务器打开（npm run serve）");
-    if (p.get("exam")) openDetail(p.get("exam"));
+    if (p.get("sync")) checkIncomingSync(p.get("sync"));
+    else if (p.get("exam")) openDetail(p.get("exam"));
   }
 
   init();
