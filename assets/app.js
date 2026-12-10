@@ -748,7 +748,7 @@
     $("#crawlReportContent").innerHTML = `
       <h2>📊 每日自动采集状态</h2>
       <p class="hint" style="margin:4px 0 8px">
-        定时刷新时间：<b>每天北京时间 08:30、12:30、17:30、21:30</b>（GitHub Actions 云端自动运行，遇高峰期可能延迟 5～20 分钟，刷新完约 1 分钟自动上线）。<br>
+        定时刷新时间：<b>每天北京时间 07:30、19:30</b>（GitHub Actions 云端自动运行，遇高峰期可能延迟 5～20 分钟，刷新完约 1 分钟自动上线）。<br>
         最近一次爬虫运行：<b>${esc((rep?.run_at || state.updatedAt || "—").replace("T", " ").slice(0, 16))}</b> · 累计收录实时公告 <b>${state.news.length}</b> 条。
       </p>
       <div class="excel-wrap" style="max-height:46vh">
@@ -775,7 +775,7 @@
     if (modNews.length) {
       strip.hidden = false;
       strip.innerHTML = `<div class="mod-news-head">
-        <span>📡 <b>自动爬虫最新抓到的${MODULES[mod].label}公告</b>（共 ${modNews.length} 条，每日 4 次自动刷新）</span>
+        <span>📡 <b>自动爬虫最新抓到的${MODULES[mod].label}公告</b>（共 ${modNews.length} 条，每日 07:30 / 19:30 自动刷新）</span>
         <button class="link-btn" data-open-news-mod="${mod}">查看全部 ${modNews.length} 条 →</button>
       </div>
       <div class="mod-news-list">${modNews.slice(0, 3).map((n) =>
