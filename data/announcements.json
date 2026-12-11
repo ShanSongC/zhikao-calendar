@@ -1,6 +1,17 @@
 {
- "updated_at": "2026-12-11T12:38:27+08:00",
+ "updated_at": "2026-12-11T20:13:48+08:00",
  "items": [
+  {
+   "title": "新质引擎 智领未来——全国巡回博士、博士后高层次人才专场签约洽谈会",
+   "url": "https://career.nankai.edu.cn/recruitment/content/type/1/id/398.html",
+   "date": "2026-12-14",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-11"
+  },
   {
    "title": "“百万英才汇南粤”2026年秋季大型综合招聘会",
    "url": "https://career.nankai.edu.cn/recruitment/content/type/1/id/394.html",
@@ -22,6 +33,151 @@
    "category": "私企/民企",
    "track": "私企外企",
    "first_seen": "2026-12-10"
+  },
+  {
+   "title": "首都医科大学脑重大疾病研究中心（北京脑重大疾病研究院）2026年度公开招聘公告（第三批）",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261211_4984130.html",
+   "date": "2026-12-11",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-11",
+   "extracted": {
+    "报名": "2026-12-31"
+   }
+  },
+  {
+   "title": "首都医科大学附属北京佑安医院2026年肝病与肿瘤介入治疗中心（二病区）学科带头人公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261211_4984083.html",
+   "date": "2026-12-11",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-11",
+   "extracted": {
+    "报名": "2026-12-22"
+   }
+  },
+  {
+   "title": "首都医科大学附属北京安贞医院2027年第一批面向应届毕业生（含社会人员）公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261211_4984061.html",
+   "date": "2026-12-11",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-11",
+   "extracted": {
+    "报名": "2026-12-23"
+   }
+  },
+  {
+   "title": "民航西南空管局2027年应届毕业生招聘公告",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120986.html",
+   "date": "2026-12-11",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-11",
+   "extracted": {
+    "报名": "2026-12-21"
+   }
+  },
+  {
+   "title": "武汉大学2027年附属中小学事业编教师招聘启事",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120985.html",
+   "date": "2026-12-11",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-11",
+   "extracted": {
+    "报名": "2026-12-18"
+   }
+  },
+  {
+   "title": "中电信量子集团2027届校园招聘科研助理岗位招聘简章",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120983.html",
+   "date": "2026-12-11",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "央企",
+   "track": "私企外企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "title": "中国科学技术大学2026年管理岗位招聘启事",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120982.html",
+   "date": "2026-12-11",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-11",
+   "extracted": {
+    "报名": "2026-12-27"
+   }
+  },
+  {
+   "title": "国家外汇管理局中央外汇业务中心2027年度应届生公开 招聘公告",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120980.html",
+   "date": "2026-12-11",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-11",
+   "extracted": {
+    "报名": "2026-12-25"
+   }
+  },
+  {
+   "title": "浙江大学2027年面向香港、澳门、台湾地区招收博士研究生招生专业目录",
+   "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssGatList?zsnf=2027",
+   "date": "2026-12-11",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "title": "浙江大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/1211/c28499a3237432/page.htm",
+   "date": "2026-12-11",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "title": "关于硕士研究生申请2027级硕博连读资格的名单公示",
+   "url": "https://grawww.nju.edu.cn/ff/9e/c905a851870/page.htm",
+   "date": "2026-12-11",
+   "source": "南京大学研究生院招生通知",
+   "source_id": "nju_yz",
+   "province": "江苏",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-11"
   },
   {
    "title": "天津银行2027校园招聘",
