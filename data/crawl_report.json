@@ -1,23 +1,15 @@
 {
- "run_at": "2026-12-12T20:25:50+08:00",
- "new_total": 28,
- "detail_parsed": 19,
+ "run_at": "2026-12-13T11:11:31+08:00",
+ "new_total": 11,
+ "detail_parsed": 10,
  "sources": [
   {
-   "id": "js",
-   "name": "江苏省人社厅·人事考试专栏",
-   "ok": true,
-   "found": 7,
-   "new": 1,
-   "error": null
-  },
-  {
-   "id": "ha",
-   "name": "河南人事考试网",
-   "ok": true,
-   "found": 8,
+   "id": "sd",
+   "name": "山东人事考试信息网",
+   "ok": false,
+   "found": 0,
    "new": 0,
-   "error": null
+   "error": "Error: HTTP 403"
   },
   {
    "id": "bj",
@@ -28,12 +20,20 @@
    "error": null
   },
   {
-   "id": "sd",
-   "name": "山东人事考试信息网",
+   "id": "js",
+   "name": "江苏省人社厅·人事考试专栏",
    "ok": false,
    "found": 0,
    "new": 0,
-   "error": "Error: HTTP 403"
+   "error": "TypeError: fetch failed"
+  },
+  {
+   "id": "gd",
+   "name": "广东省人事考试网",
+   "ok": true,
+   "found": 22,
+   "new": 2,
+   "error": null
   },
   {
    "id": "gx",
@@ -46,9 +46,17 @@
   {
    "id": "fj",
    "name": "福建省人社厅·招考聘与事业单位",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "TypeError: fetch failed"
+  },
+  {
+   "id": "ha",
+   "name": "河南人事考试网",
    "ok": true,
-   "found": 40,
-   "new": 16,
+   "found": 8,
+   "new": 0,
    "error": null
   },
   {
@@ -60,40 +68,8 @@
    "error": null
   },
   {
-   "id": "gd",
-   "name": "广东省人事考试网",
-   "ok": true,
-   "found": 22,
-   "new": 2,
-   "error": null
-  },
-  {
    "id": "cq",
    "name": "重庆市人社局·人事考试",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "TypeError: fetch failed"
-  },
-  {
-   "id": "sasac",
-   "name": "国务院国资委·央企招聘信息",
-   "ok": true,
-   "found": 29,
-   "new": 0,
-   "error": null
-  },
-  {
-   "id": "sn",
-   "name": "陕西人事考试网（通知公告）",
-   "ok": true,
-   "found": 4,
-   "new": 0,
-   "error": null
-  },
-  {
-   "id": "nankai_career",
-   "name": "南开大学就业信息网·全国企业校招",
    "ok": false,
    "found": 0,
    "new": 0,
@@ -108,12 +84,28 @@
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "ucas_admission",
-   "name": "中国科学院大学招生信息网",
+   "id": "sn",
+   "name": "陕西人事考试网（通知公告）",
    "ok": true,
    "found": 4,
    "new": 0,
    "error": null
+  },
+  {
+   "id": "sasac",
+   "name": "国务院国资委·央企招聘信息",
+   "ok": true,
+   "found": 29,
+   "new": 0,
+   "error": null
+  },
+  {
+   "id": "nankai_career",
+   "name": "南开大学就业信息网·全国企业校招",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "TypeError: fetch failed"
   },
   {
    "id": "sysu_bus_career",
@@ -124,8 +116,24 @@
    "error": "TypeError: fetch failed"
   },
   {
+   "id": "ucas_admission",
+   "name": "中国科学院大学招生信息网",
+   "ok": true,
+   "found": 4,
+   "new": 0,
+   "error": null
+  },
+  {
    "id": "tsinghua_postdoc",
    "name": "清华大学博士后网",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "TypeError: fetch failed"
+  },
+  {
+   "id": "tsinghua_yz",
+   "name": "清华大学研究生招生网（博士与公告）",
    "ok": false,
    "found": 0,
    "new": 0,
@@ -140,8 +148,8 @@
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "tsinghua_yz",
-   "name": "清华大学研究生招生网（博士与公告）",
+   "id": "pku_yz",
+   "name": "北京大学研究生招生网（博士招生）",
    "ok": false,
    "found": 0,
    "new": 0,
@@ -162,14 +170,6 @@
    "found": 0,
    "new": 0,
    "error": "TypeError: fetch failed"
-  },
-  {
-   "id": "pku_yz",
-   "name": "北京大学研究生招生网（博士招生）",
-   "ok": true,
-   "found": 18,
-   "new": 0,
-   "error": null
   },
   {
    "id": "ustc_yz",
@@ -204,6 +204,14 @@
    "error": "TypeError: fetch failed"
   },
   {
+   "id": "sysu_rc",
+   "name": "中山大学人才招聘网（教职/博后/RA）",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "TypeError: fetch failed"
+  },
+  {
    "id": "hust_yz",
    "name": "华中科技大学研招网（博士招生）",
    "ok": false,
@@ -212,8 +220,8 @@
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "sysu_rc",
-   "name": "中山大学人才招聘网（教职/博后/RA）",
+   "id": "hit_hr",
+   "name": "哈尔滨工业大学人事处（博后/英才招聘）",
    "ok": false,
    "found": 0,
    "new": 0,
@@ -226,14 +234,6 @@
    "found": 0,
    "new": 0,
    "error": "AbortError: This operation was aborted"
-  },
-  {
-   "id": "hit_hr",
-   "name": "哈尔滨工业大学人事处（博后/英才招聘）",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "TypeError: fetch failed"
   },
   {
    "id": "ln",
