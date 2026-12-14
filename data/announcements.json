@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T10:37:29+08:00",
+ "updated_at": "2026-12-14T18:56:20+08:00",
  "items": [
   {
    "title": "深圳市直属公办高中事业编制教师招聘宣讲会",
@@ -22,6 +22,45 @@
    "category": "私企/民企",
    "track": "私企外企",
    "first_seen": "2026-12-13"
+  },
+  {
+   "title": "北京市体育局所属事业单位2026年下半年第二次公开招聘教练员、运动员公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261214_4990846.html",
+   "date": "2026-12-14",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-14",
+   "extracted": {
+    "报名": "2026-12-17 至 2026-12-23"
+   }
+  },
+  {
+   "title": "首都医科大学附属北京中医医院面向2027年度应届毕业生（含社会人员）公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261214_4989950.html",
+   "date": "2026-12-14",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-14",
+   "extracted": {
+    "报名": "2026-12-27"
+   }
+  },
+  {
+   "title": "2026年宁德师范学院公开招聘博士高层次人才拟聘人员公示（八）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202612/t20261214_7266038.htm",
+   "date": "2026-12-14",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-14"
   },
   {
    "title": "新质引擎 智领未来——全国巡回博士、博士后高层次人才专场签约洽谈会",
