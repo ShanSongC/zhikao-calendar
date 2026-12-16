@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T13:10:45+08:00",
+ "updated_at": "2026-12-16T18:16:13+08:00",
  "items": [
   {
    "title": "北京市中医药研究所面向2027年度应届毕业生（含社会人员）公开招聘公告",
@@ -10,6 +10,17 @@
    "province": "北京",
    "category": "事业单位",
    "track": "体制内",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "2026年福建省老年医院公开招聘高层次人才工作方案拟聘人员公示名单",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202612/t20261216_7267892.htm",
+   "date": "2026-12-16",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
    "first_seen": "2026-12-16"
   },
   {
