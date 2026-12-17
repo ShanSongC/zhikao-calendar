@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T11:26:34+08:00",
+ "updated_at": "2026-12-18T01:17:52+08:00",
  "items": [
   {
    "title": "北京市怀柔区教育委员会所属事业单位2026年第二批面向全国公开招聘教育人才公告",
@@ -521,6 +521,17 @@
    "category": "央企",
    "track": "私企外企",
    "first_seen": "2026-12-10"
+  },
+  {
+   "title": "深圳理工大学-中山大学2027年联合培养博士研究生专项计划招生公告",
+   "url": "https://graduate.sysu.edu.cn/zsw/article/561",
+   "date": "2026-12-10",
+   "source": "中山大学研招网（博士招生）",
+   "source_id": "sysu_yz",
+   "province": "广东",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-18"
   },
   {
    "title": "江苏省2026年基层事业单位专项招聘“三支一扶”计划服务期满考核合格人员笔试",
@@ -5241,17 +5252,6 @@
    "source_id": "sysu_rc",
    "province": "广东",
    "category": "事业单位",
-   "track": "高校科研",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "title": "中山大学2026年招收海外高校优秀中国籍本科毕业生直接攻读博士学位网上报名通知",
-   "url": "https://graduate.sysu.edu.cn/zsw/article/515",
-   "date": "2025-11-12",
-   "source": "中山大学研招网（博士招生）",
-   "source_id": "sysu_yz",
-   "province": "广东",
-   "category": "博士招生",
    "track": "高校科研",
    "first_seen": "2026-12-10"
   }
