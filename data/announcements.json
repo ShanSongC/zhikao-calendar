@@ -1,6 +1,156 @@
 {
- "updated_at": "2026-12-17T04:24:28+08:00",
+ "updated_at": "2026-12-17T11:26:34+08:00",
  "items": [
+  {
+   "title": "北京市怀柔区教育委员会所属事业单位2026年第二批面向全国公开招聘教育人才公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261217_4997882.html",
+   "date": "2026-12-17",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-17",
+   "extracted": {
+    "报名": "2026-12-18 至 2027-01-08"
+   }
+  },
+  {
+   "title": "广发证券IT 2027届校园招聘(寒假实习转正）",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120576.html",
+   "date": "2026-12-17",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "湖南宸木科技有限公司2027年校园招聘",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121040.html",
+   "date": "2026-12-17",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "广州市卓越教育集团2027届秋季校园招聘开展中",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121034.html",
+   "date": "2026-12-17",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "电商独角兽 - 掌上先机 / 慧策 - 2027校园招聘",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121033.html",
+   "date": "2026-12-17",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "天津银行 2027校园招聘公告",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121029.html",
+   "date": "2026-12-17",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "央企",
+   "track": "私企外企",
+   "first_seen": "2026-12-17",
+   "extracted": {
+    "报名": "2026-12-27"
+   }
+  },
+  {
+   "title": "中国光大集团2027年博士后招收启事",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121028.html",
+   "date": "2026-12-17",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-17",
+   "extracted": {
+    "报名": "2027-01-31"
+   }
+  },
+  {
+   "title": "天津滨海高新产业发展集团有限公司本部及下属融资租赁公司、产业服务公司招聘实习生",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121039.html",
+   "date": "2026-12-17",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "2027“气候拓新者”中国项目（名企暑期实习）",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/120478.html",
+   "date": "2026-12-17",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "cohorts": [
+    "28届(实习)"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "2027年全国硕士研究生招生考试 上海交通大学考点公告",
+   "url": "https://yzb.sjtu.edu.cn/post/3863",
+   "date": "2026-12-17",
+   "source": "上海交通大学研究生招生网",
+   "source_id": "sjtu_yz",
+   "province": "上海",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "上海交通大学2027年面向港澳台地区研究生招生简章（校本部）",
+   "url": "https://yzb.sjtu.edu.cn/post/3854",
+   "date": "2026-12-17",
+   "source": "上海交通大学研究生招生网",
+   "source_id": "sjtu_yz",
+   "province": "上海",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "关于 2019 级博士研究生、2023 级全日制和 2022 级非全日制硕士研究生即将达到最长修业年限的预警通知",
+   "url": "https://grawww.nju.edu.cn/01/50/c905a852304/page.htm",
+   "date": "2026-12-17",
+   "source": "南京大学研究生院招生通知",
+   "source_id": "nju_yz",
+   "province": "江苏",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-17"
+  },
   {
    "title": "中国融通集团2026年12月社会招聘公告",
    "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36355146/content.html",
@@ -4410,6 +4560,20 @@
    "category": "博士招生",
    "track": "高校科研",
    "first_seen": "2026-12-10"
+  },
+  {
+   "title": "中山大学孙逸仙纪念医院公开招聘事业单位工作人员公告（第一批）",
+   "url": "https://rcb.sysu.edu.cn/article/753",
+   "date": "2026-06-23",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "医疗卫生",
+   "track": "高校科研",
+   "first_seen": "2026-12-17",
+   "extracted": {
+    "报名": "2026-06-26 至 2026-07-02"
+   }
   },
   {
    "title": "广东省2026年高校毕业生“三支一扶”计划招募公告",
