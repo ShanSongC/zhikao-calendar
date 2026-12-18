@@ -1,7 +1,7 @@
 {
- "run_at": "2026-12-18T01:17:52+08:00",
- "new_total": 45,
- "detail_parsed": 36,
+ "run_at": "2026-12-18T10:37:11+08:00",
+ "new_total": 31,
+ "detail_parsed": 22,
  "sources": [
   {
    "id": "js",
@@ -20,14 +20,6 @@
    "error": null
   },
   {
-   "id": "ha",
-   "name": "河南人事考试网",
-   "ok": true,
-   "found": 8,
-   "new": 0,
-   "error": null
-  },
-  {
    "id": "sd",
    "name": "山东人事考试信息网",
    "ok": false,
@@ -36,19 +28,19 @@
    "error": "Error: HTTP 403"
   },
   {
+   "id": "ha",
+   "name": "河南人事考试网",
+   "ok": true,
+   "found": 8,
+   "new": 0,
+   "error": null
+  },
+  {
    "id": "gd",
    "name": "广东省人事考试网",
    "ok": true,
    "found": 22,
    "new": 2,
-   "error": null
-  },
-  {
-   "id": "fj",
-   "name": "福建省人社厅·招考聘与事业单位",
-   "ok": true,
-   "found": 40,
-   "new": 16,
    "error": null
   },
   {
@@ -84,6 +76,14 @@
    "error": null
   },
   {
+   "id": "fj",
+   "name": "福建省人社厅·招考聘与事业单位",
+   "ok": true,
+   "found": 40,
+   "new": 16,
+   "error": null
+  },
+  {
    "id": "sasac",
    "name": "国务院国资委·央企招聘信息",
    "ok": true,
@@ -98,6 +98,14 @@
    "found": 0,
    "new": 0,
    "error": "Error: HTTP 403"
+  },
+  {
+   "id": "ucas_admission",
+   "name": "中国科学院大学招生信息网",
+   "ok": true,
+   "found": 4,
+   "new": 0,
+   "error": null
   },
   {
    "id": "nankai_career",
@@ -116,14 +124,6 @@
    "error": null
   },
   {
-   "id": "ucas_admission",
-   "name": "中国科学院大学招生信息网",
-   "ok": true,
-   "found": 4,
-   "new": 0,
-   "error": null
-  },
-  {
    "id": "tsinghua_postdoc",
    "name": "清华大学博士后网",
    "ok": true,
@@ -134,34 +134,26 @@
   {
    "id": "pku_hr",
    "name": "北京大学人事部·教学科研岗招聘",
-   "ok": true,
-   "found": 20,
+   "ok": false,
+   "found": 0,
    "new": 0,
-   "error": null
+   "error": "TypeError: fetch failed"
   },
   {
    "id": "tsinghua_yz",
    "name": "清华大学研究生招生网（博士与公告）",
-   "ok": true,
-   "found": 18,
+   "ok": false,
+   "found": 0,
    "new": 0,
-   "error": null
+   "error": "TypeError: fetch failed"
   },
   {
    "id": "zju_yz",
    "name": "浙江大学研究生招生网（博士最新通知）",
-   "ok": true,
-   "found": 14,
+   "ok": false,
+   "found": 0,
    "new": 0,
-   "error": null
-  },
-  {
-   "id": "pku_yz",
-   "name": "北京大学研究生招生网（博士招生）",
-   "ok": true,
-   "found": 18,
-   "new": 0,
-   "error": null
+   "error": "TypeError: fetch failed"
   },
   {
    "id": "sjtu_yz",
@@ -172,18 +164,18 @@
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "ustc_yz",
-   "name": "中国科学技术大学研究生招生（博士）",
+   "id": "pku_yz",
+   "name": "北京大学研究生招生网（博士招生）",
    "ok": true,
-   "found": 19,
+   "found": 18,
    "new": 0,
    "error": null
   },
   {
-   "id": "fudan_yz",
-   "name": "复旦大学研究生招生网",
+   "id": "ustc_yz",
+   "name": "中国科学技术大学研究生招生（博士）",
    "ok": true,
-   "found": 8,
+   "found": 19,
    "new": 0,
    "error": null
   },
@@ -196,12 +188,12 @@
    "error": null
   },
   {
-   "id": "sysu_yz",
-   "name": "中山大学研招网（博士招生）",
-   "ok": true,
-   "found": 17,
-   "new": 2,
-   "error": null
+   "id": "fudan_yz",
+   "name": "复旦大学研究生招生网",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "TypeError: fetch failed"
   },
   {
    "id": "sysu_rc",
@@ -212,12 +204,20 @@
    "error": null
   },
   {
+   "id": "sysu_yz",
+   "name": "中山大学研招网（博士招生）",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "TypeError: fetch failed"
+  },
+  {
    "id": "hust_yz",
    "name": "华中科技大学研招网（博士招生）",
-   "ok": true,
-   "found": 13,
-   "new": 12,
-   "error": null
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "TypeError: fetch failed"
   },
   {
    "id": "hit_hr",
