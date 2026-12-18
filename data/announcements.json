@@ -1,6 +1,73 @@
 {
- "updated_at": "2026-12-18T10:37:11+08:00",
+ "updated_at": "2026-12-19T00:53:39+08:00",
  "items": [
+  {
+   "title": "中建八局三公司2027年校园招聘",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121051.html",
+   "date": "2026-12-19",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "央企",
+   "track": "私企外企",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "中证信息技术服务有限责任公司 2026年下半年公开招聘公告",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121050.html",
+   "date": "2026-12-19",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-19",
+   "extracted": {
+    "报名": "2026-12-10 至 2027-01-03"
+   }
+  },
+  {
+   "title": "中国大地保险2027届校园招聘 炽热理想，大地开场！",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121042.html",
+   "date": "2026-12-19",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "首都医科大学附属北京口腔医院面向2027年应届毕业生（含社会人员）公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261218_5000312.html",
+   "date": "2026-12-18",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-19",
+   "extracted": {
+    "报名": "2027-01-08"
+   }
+  },
+  {
+   "title": "首都医科大学附属北京回龙观医院面向2027年应届毕业生公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261218_5000286.html",
+   "date": "2026-12-18",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-19",
+   "extracted": {
+    "报名": "2027-01-03"
+   }
+  },
   {
    "title": "北京市怀柔区教育委员会所属事业单位2026年第二批面向全国公开招聘教育人才公告",
    "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261217_4997882.html",
