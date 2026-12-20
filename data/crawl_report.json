@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-20T00:00:14+08:00",
+ "run_at": "2026-12-20T10:10:19+08:00",
  "new_total": 26,
  "detail_parsed": 18,
  "sources": [
@@ -20,6 +20,14 @@
    "error": null
   },
   {
+   "id": "ha",
+   "name": "河南人事考试网",
+   "ok": true,
+   "found": 8,
+   "new": 0,
+   "error": null
+  },
+  {
    "id": "sd",
    "name": "山东人事考试信息网",
    "ok": false,
@@ -36,16 +44,16 @@
    "error": null
   },
   {
-   "id": "gd",
-   "name": "广东省人事考试网",
+   "id": "gx",
+   "name": "广西人事考试网",
    "ok": false,
    "found": 0,
    "new": 0,
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "gx",
-   "name": "广西人事考试网",
+   "id": "gd",
+   "name": "广东省人事考试网",
    "ok": false,
    "found": 0,
    "new": 0,
@@ -89,19 +97,11 @@
    "ok": false,
    "found": 0,
    "new": 0,
-   "error": "Error: HTTP 403"
+   "error": "TypeError: fetch failed"
   },
   {
    "id": "nankai_career",
    "name": "南开大学就业信息网·全国企业校招",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "TypeError: fetch failed"
-  },
-  {
-   "id": "sysu_bus_career",
-   "name": "中山大学管院·企业校园招聘",
    "ok": false,
    "found": 0,
    "new": 0,
@@ -116,12 +116,12 @@
    "error": null
   },
   {
-   "id": "tsinghua_yz",
-   "name": "清华大学研究生招生网（博士与公告）",
-   "ok": true,
-   "found": 18,
+   "id": "sysu_bus_career",
+   "name": "中山大学管院·企业校园招聘",
+   "ok": false,
+   "found": 0,
    "new": 0,
-   "error": null
+   "error": "TypeError: fetch failed"
   },
   {
    "id": "tsinghua_postdoc",
@@ -132,12 +132,12 @@
    "error": null
   },
   {
-   "id": "ha",
-   "name": "河南人事考试网",
-   "ok": false,
-   "found": 0,
+   "id": "tsinghua_yz",
+   "name": "清华大学研究生招生网（博士与公告）",
+   "ok": true,
+   "found": 18,
    "new": 0,
-   "error": "AbortError: This operation was aborted"
+   "error": null
   },
   {
    "id": "pku_hr",
@@ -172,14 +172,6 @@
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "ustc_yz",
-   "name": "中国科学技术大学研究生招生（博士）",
-   "ok": true,
-   "found": 19,
-   "new": 0,
-   "error": null
-  },
-  {
    "id": "fudan_yz",
    "name": "复旦大学研究生招生网",
    "ok": false,
@@ -188,12 +180,12 @@
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "sc",
-   "name": "四川人事考试网（招考通知）",
-   "ok": false,
-   "found": 0,
+   "id": "ustc_yz",
+   "name": "中国科学技术大学研究生招生（博士）",
+   "ok": true,
+   "found": 19,
    "new": 0,
-   "error": "AbortError: This operation was aborted"
+   "error": null
   },
   {
    "id": "nju_yz",
@@ -234,6 +226,14 @@
    "found": 0,
    "new": 0,
    "error": "TypeError: fetch failed"
+  },
+  {
+   "id": "sc",
+   "name": "四川人事考试网（招考通知）",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "AbortError: This operation was aborted"
   },
   {
    "id": "ln",
