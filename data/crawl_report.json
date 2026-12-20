@@ -1,31 +1,15 @@
 {
- "run_at": "2026-12-20T10:10:19+08:00",
- "new_total": 26,
- "detail_parsed": 18,
+ "run_at": "2026-12-21T00:17:22+08:00",
+ "new_total": 13,
+ "detail_parsed": 9,
  "sources": [
-  {
-   "id": "js",
-   "name": "江苏省人社厅·人事考试专栏",
-   "ok": true,
-   "found": 7,
-   "new": 1,
-   "error": null
-  },
   {
    "id": "bj",
    "name": "北京市人社局·人事考试与公开招聘",
-   "ok": true,
-   "found": 12,
+   "ok": false,
+   "found": 0,
    "new": 0,
-   "error": null
-  },
-  {
-   "id": "ha",
-   "name": "河南人事考试网",
-   "ok": true,
-   "found": 8,
-   "new": 0,
-   "error": null
+   "error": "TypeError: fetch failed"
   },
   {
    "id": "sd",
@@ -36,16 +20,8 @@
    "error": "Error: HTTP 403"
   },
   {
-   "id": "fj",
-   "name": "福建省人社厅·招考聘与事业单位",
-   "ok": true,
-   "found": 40,
-   "new": 16,
-   "error": null
-  },
-  {
-   "id": "gx",
-   "name": "广西人事考试网",
+   "id": "js",
+   "name": "江苏省人社厅·人事考试专栏",
    "ok": false,
    "found": 0,
    "new": 0,
@@ -58,6 +34,30 @@
    "found": 0,
    "new": 0,
    "error": "TypeError: fetch failed"
+  },
+  {
+   "id": "fj",
+   "name": "福建省人社厅·招考聘与事业单位",
+   "ok": false,
+   "found": 23,
+   "new": 4,
+   "error": "TypeError: fetch failed"
+  },
+  {
+   "id": "gx",
+   "name": "广西人事考试网",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "TypeError: fetch failed"
+  },
+  {
+   "id": "ha",
+   "name": "河南人事考试网",
+   "ok": true,
+   "found": 8,
+   "new": 0,
+   "error": null
   },
   {
    "id": "hb",
@@ -84,14 +84,6 @@
    "error": null
   },
   {
-   "id": "sasac",
-   "name": "国务院国资委·央企招聘信息",
-   "ok": true,
-   "found": 29,
-   "new": 0,
-   "error": null
-  },
-  {
    "id": "nx",
    "name": "宁夏人事考试中心",
    "ok": false,
@@ -102,6 +94,14 @@
   {
    "id": "nankai_career",
    "name": "南开大学就业信息网·全国企业校招",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "TypeError: fetch failed"
+  },
+  {
+   "id": "sasac",
+   "name": "国务院国资委·央企招聘信息",
    "ok": false,
    "found": 0,
    "new": 0,
@@ -126,18 +126,18 @@
   {
    "id": "tsinghua_postdoc",
    "name": "清华大学博士后网",
-   "ok": true,
-   "found": 4,
+   "ok": false,
+   "found": 0,
    "new": 0,
-   "error": null
+   "error": "TypeError: fetch failed"
   },
   {
    "id": "tsinghua_yz",
    "name": "清华大学研究生招生网（博士与公告）",
-   "ok": true,
-   "found": 18,
+   "ok": false,
+   "found": 0,
    "new": 0,
-   "error": null
+   "error": "TypeError: fetch failed"
   },
   {
    "id": "pku_hr",
@@ -146,14 +146,6 @@
    "found": 0,
    "new": 0,
    "error": "TypeError: fetch failed"
-  },
-  {
-   "id": "pku_yz",
-   "name": "北京大学研究生招生网（博士招生）",
-   "ok": true,
-   "found": 18,
-   "new": 0,
-   "error": null
   },
   {
    "id": "zju_yz",
@@ -166,6 +158,14 @@
   {
    "id": "sjtu_yz",
    "name": "上海交通大学研究生招生网",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "TypeError: fetch failed"
+  },
+  {
+   "id": "pku_yz",
+   "name": "北京大学研究生招生网（博士招生）",
    "ok": false,
    "found": 0,
    "new": 0,
@@ -196,16 +196,16 @@
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "sysu_yz",
-   "name": "中山大学研招网（博士招生）",
+   "id": "sysu_rc",
+   "name": "中山大学人才招聘网（教职/博后/RA）",
    "ok": false,
    "found": 0,
    "new": 0,
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "sysu_rc",
-   "name": "中山大学人才招聘网（教职/博后/RA）",
+   "id": "sysu_yz",
+   "name": "中山大学研招网（博士招生）",
    "ok": false,
    "found": 0,
    "new": 0,
@@ -220,20 +220,20 @@
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "hit_hr",
-   "name": "哈尔滨工业大学人事处（博后/英才招聘）",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "TypeError: fetch failed"
-  },
-  {
    "id": "sc",
    "name": "四川人事考试网（招考通知）",
    "ok": false,
    "found": 0,
    "new": 0,
    "error": "AbortError: This operation was aborted"
+  },
+  {
+   "id": "hit_hr",
+   "name": "哈尔滨工业大学人事处（博后/英才招聘）",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "TypeError: fetch failed"
   },
   {
    "id": "ln",
