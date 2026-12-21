@@ -1,15 +1,15 @@
 {
- "run_at": "2026-12-21T00:17:22+08:00",
- "new_total": 13,
- "detail_parsed": 9,
+ "run_at": "2026-12-21T10:28:54+08:00",
+ "new_total": 12,
+ "detail_parsed": 11,
  "sources": [
   {
-   "id": "bj",
-   "name": "北京市人社局·人事考试与公开招聘",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "TypeError: fetch failed"
+   "id": "js",
+   "name": "江苏省人社厅·人事考试专栏",
+   "ok": true,
+   "found": 7,
+   "new": 1,
+   "error": null
   },
   {
    "id": "sd",
@@ -20,12 +20,20 @@
    "error": "Error: HTTP 403"
   },
   {
-   "id": "js",
-   "name": "江苏省人社厅·人事考试专栏",
-   "ok": false,
-   "found": 0,
+   "id": "bj",
+   "name": "北京市人社局·人事考试与公开招聘",
+   "ok": true,
+   "found": 12,
    "new": 0,
-   "error": "TypeError: fetch failed"
+   "error": null
+  },
+  {
+   "id": "ha",
+   "name": "河南人事考试网",
+   "ok": true,
+   "found": 8,
+   "new": 0,
+   "error": null
   },
   {
    "id": "gd",
@@ -33,14 +41,6 @@
    "ok": false,
    "found": 0,
    "new": 0,
-   "error": "TypeError: fetch failed"
-  },
-  {
-   "id": "fj",
-   "name": "福建省人社厅·招考聘与事业单位",
-   "ok": false,
-   "found": 23,
-   "new": 4,
    "error": "TypeError: fetch failed"
   },
   {
@@ -52,19 +52,19 @@
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "ha",
-   "name": "河南人事考试网",
-   "ok": true,
-   "found": 8,
-   "new": 0,
-   "error": null
-  },
-  {
    "id": "hb",
    "name": "湖北省人事考试网与省直事业单位",
    "ok": true,
    "found": 31,
    "new": 9,
+   "error": null
+  },
+  {
+   "id": "sn",
+   "name": "陕西人事考试网（通知公告）",
+   "ok": true,
+   "found": 4,
+   "new": 0,
    "error": null
   },
   {
@@ -76,11 +76,11 @@
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "sn",
-   "name": "陕西人事考试网（通知公告）",
+   "id": "sasac",
+   "name": "国务院国资委·央企招聘信息",
    "ok": true,
-   "found": 4,
-   "new": 0,
+   "found": 30,
+   "new": 1,
    "error": null
   },
   {
@@ -89,19 +89,19 @@
    "ok": false,
    "found": 0,
    "new": 0,
-   "error": "TypeError: fetch failed"
+   "error": "Error: HTTP 403"
   },
   {
    "id": "nankai_career",
    "name": "南开大学就业信息网·全国企业校招",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "TypeError: fetch failed"
+   "ok": true,
+   "found": 15,
+   "new": 1,
+   "error": null
   },
   {
-   "id": "sasac",
-   "name": "国务院国资委·央企招聘信息",
+   "id": "sysu_bus_career",
+   "name": "中山大学管院·企业校园招聘",
    "ok": false,
    "found": 0,
    "new": 0,
@@ -116,12 +116,12 @@
    "error": null
   },
   {
-   "id": "sysu_bus_career",
-   "name": "中山大学管院·企业校园招聘",
+   "id": "fj",
+   "name": "福建省人社厅·招考聘与事业单位",
    "ok": false,
    "found": 0,
    "new": 0,
-   "error": "TypeError: fetch failed"
+   "error": "AbortError: This operation was aborted"
   },
   {
    "id": "tsinghua_postdoc",
@@ -142,6 +142,22 @@
   {
    "id": "pku_hr",
    "name": "北京大学人事部·教学科研岗招聘",
+   "ok": true,
+   "found": 20,
+   "new": 0,
+   "error": null
+  },
+  {
+   "id": "sc",
+   "name": "四川人事考试网（招考通知）",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "AbortError: This operation was aborted"
+  },
+  {
+   "id": "pku_yz",
+   "name": "北京大学研究生招生网（博士招生）",
    "ok": false,
    "found": 0,
    "new": 0,
@@ -158,14 +174,6 @@
   {
    "id": "sjtu_yz",
    "name": "上海交通大学研究生招生网",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "TypeError: fetch failed"
-  },
-  {
-   "id": "pku_yz",
-   "name": "北京大学研究生招生网（博士招生）",
    "ok": false,
    "found": 0,
    "new": 0,
@@ -196,16 +204,16 @@
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "sysu_rc",
-   "name": "中山大学人才招聘网（教职/博后/RA）",
+   "id": "sysu_yz",
+   "name": "中山大学研招网（博士招生）",
    "ok": false,
    "found": 0,
    "new": 0,
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "sysu_yz",
-   "name": "中山大学研招网（博士招生）",
+   "id": "sysu_rc",
+   "name": "中山大学人才招聘网（教职/博后/RA）",
    "ok": false,
    "found": 0,
    "new": 0,
@@ -218,14 +226,6 @@
    "found": 0,
    "new": 0,
    "error": "TypeError: fetch failed"
-  },
-  {
-   "id": "sc",
-   "name": "四川人事考试网（招考通知）",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "AbortError: This operation was aborted"
   },
   {
    "id": "hit_hr",

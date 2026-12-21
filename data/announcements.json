@@ -1,6 +1,31 @@
 {
- "updated_at": "2026-12-21T00:17:22+08:00",
+ "updated_at": "2026-12-21T10:28:54+08:00",
  "items": [
+  {
+   "title": "与优秀同行 | 方田教育2027校园招聘",
+   "url": "https://career.nankai.edu.cn/recruitment/content/type/2/id/6345.html",
+   "date": "2026-12-22",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "中国航空研究院/航空工业智航院2027届校园招聘正式启动",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36372555/content.html",
+   "date": "2026-12-21",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-21"
+  },
   {
    "title": "中建八局三公司2027年校园招聘",
    "url": "https://career.nankai.edu.cn/correcruit/content/id/121051.html",
