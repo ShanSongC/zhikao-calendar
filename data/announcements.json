@@ -1,6 +1,78 @@
 {
- "updated_at": "2026-12-22T12:04:42+08:00",
+ "updated_at": "2026-12-23T02:09:22+08:00",
  "items": [
+  {
+   "title": "首都医科大学附属北京妇产医院面向2027年应届毕业生（含社会人员）公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261222_5010316.html",
+   "date": "2026-12-22",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-23",
+   "extracted": {
+    "报名": "2027-01-05"
+   }
+  },
+  {
+   "title": "北京妇幼保健院面向2027年应届毕业生（含社会人员）公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261222_5010284.html",
+   "date": "2026-12-22",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-23",
+   "extracted": {
+    "报名": "2027-01-05"
+   }
+  },
+  {
+   "title": "北京市感染性疾病研究中心面向2027年应届毕业生（含社会人员）公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261222_5010226.html",
+   "date": "2026-12-22",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "首都医科大学附属北京地坛医院面向2027年应届毕业生（含社会人员）公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261222_5010177.html",
+   "date": "2026-12-22",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "2026年福建水利电力职业技术学院招聘总量控制高层次人才拟聘人员公示（二）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202612/t20261222_7270823.htm",
+   "date": "2026-12-22",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "2026年福建师范大学高层次教学科研人员招聘拟聘用人选公示（十三）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202612/t20261222_7270820.htm",
+   "date": "2026-12-22",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-23"
+  },
   {
    "title": "年薪28万起，东莞市步步高学校招聘中小学教师公告！",
    "url": "https://career.nankai.edu.cn/correcruit/content/id/119812.html",
