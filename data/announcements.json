@@ -1,6 +1,42 @@
 {
- "updated_at": "2026-12-23T11:31:22+08:00",
+ "updated_at": "2026-12-24T02:06:08+08:00",
  "items": [
+  {
+   "title": "清华大学社会科学学院社会治理领军人才（非全日制）专业博士项目2027年博士研究生招生简章",
+   "url": "https://yz.tsinghua.edu.cn/info/1024/3358.htm",
+   "date": "2026-12-24",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "首都医科大学宣武医院面向2027年应届毕业生（含社会人员）公开招聘公告（第一批）",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261223_5012320.html",
+   "date": "2026-12-23",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-24",
+   "extracted": {
+    "报名": "2027-01-04"
+   }
+  },
+  {
+   "title": "中国绿发天目湖储能院高管人员社会招聘公告",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36391620/content.html",
+   "date": "2026-12-23",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-24"
+  },
   {
    "title": "国家烟草专卖局 中国烟草总公司机关及所属单位2027年度公开招聘笔试陕西考区温馨提示",
    "url": "https://www.sxrsks.cn/website/news_show.aspx?id=8953",
