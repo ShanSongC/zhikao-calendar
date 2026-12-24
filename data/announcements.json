@@ -1,6 +1,89 @@
 {
- "updated_at": "2026-12-24T11:36:14+08:00",
+ "updated_at": "2026-12-25T01:53:13+08:00",
  "items": [
+  {
+   "title": "诚聘英才｜百年名校顺德一中，公办事业编，职等你来！",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121081.html",
+   "date": "2026-12-25",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "山东黄金集团2027“试金石”管培生校园招聘",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121080.html",
+   "date": "2026-12-25",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-25",
+   "extracted": {
+    "报名": "2027-01-05"
+   }
+  },
+  {
+   "title": "光大永明资产 2027 校园招聘",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121077.html",
+   "date": "2026-12-25",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "中国印钞造币集团有限公司 2027年度校园招聘公告",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121076.html",
+   "date": "2026-12-25",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2026-12-25",
+   "extracted": {
+    "报名": "2027-01-11"
+   }
+  },
+  {
+   "title": "广东省2027年度选调优秀大学毕业生笔试准考证打印入口",
+   "url": "https://ggfw.hrss.gd.gov.cn/yxks/index.do",
+   "date": "2026-12-24",
+   "source": "广东省人事考试网",
+   "source_id": "gd",
+   "province": "广东",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "广东省2027年度选调优秀大学毕业生笔试考前温馨提示",
+   "url": "https://rsks.gd.gov.cn/zwgk/gzdt/content/post_5009104.html",
+   "date": "2026-12-24",
+   "source": "广东省人事考试网",
+   "source_id": "gd",
+   "province": "广东",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "2026年莆田学院公开招聘博士高层次人才方案拟聘人员公示（十）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202612/t20261224_7272420.htm",
+   "date": "2026-12-24",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-25"
+  },
   {
    "title": "清华大学社会科学学院社会治理领军人才（非全日制）专业博士项目2027年博士研究生招生简章",
    "url": "https://yz.tsinghua.edu.cn/info/1024/3358.htm",
