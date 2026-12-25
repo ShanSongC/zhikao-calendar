@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T01:53:13+08:00",
+ "updated_at": "2026-12-25T11:18:26+08:00",
  "items": [
   {
    "title": "诚聘英才｜百年名校顺德一中，公办事业编，职等你来！",
@@ -49,6 +49,34 @@
    "first_seen": "2026-12-25",
    "extracted": {
     "报名": "2027-01-11"
+   }
+  },
+  {
+   "title": "北京肿瘤医院面向2027年应届毕业生（含社会人员）公开招聘工作人员公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261225_5016840.html",
+   "date": "2026-12-25",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-25",
+   "extracted": {
+    "报名": "2027-01-08"
+   }
+  },
+  {
+   "title": "广东省2027年度选调优秀大学毕业生笔试考生身份核验报到温馨提示",
+   "url": "https://rsks.gd.gov.cn/zwgk/gzdt/content/post_5009665.html",
+   "date": "2026-12-25",
+   "source": "广东省人事考试网",
+   "source_id": "gd",
+   "province": "广东",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-25",
+   "extracted": {
+    "笔试": "2026-12-25"
    }
   },
   {
@@ -227,6 +255,17 @@
    "extracted": {
     "准考证": "2026-12-23"
    }
+  },
+  {
+   "title": "国家烟草专卖局 中国烟草总公司机关及所属单位2027年度公开招聘考试湖北考区笔试温馨提示",
+   "url": "https://rst.hubei.gov.cn/hbrsksw/zwgk/zygg/202612/t20261225_6153697.shtml",
+   "date": "2026-12-22",
+   "source": "湖北省人事考试网与省直事业单位",
+   "source_id": "hb",
+   "province": "湖北",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-25"
   },
   {
    "title": "首都医科大学附属北京妇产医院面向2027年应届毕业生（含社会人员）公开招聘公告",
