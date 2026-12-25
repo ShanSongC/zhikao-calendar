@@ -1,6 +1,87 @@
 {
- "updated_at": "2026-12-25T11:18:26+08:00",
+ "updated_at": "2026-12-26T01:54:36+08:00",
  "items": [
+  {
+   "title": "益丰集团2027届校园招聘简章",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121103.html",
+   "date": "2026-12-26",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "山东融汇2027届校园招聘公告",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121097.html",
+   "date": "2026-12-26",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "尚太科技27届春季校园招聘补录简章",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121094.html",
+   "date": "2026-12-26",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "清华大学2027年非全日制博士生项目招生专业目录（不断更新）",
+   "url": "https://yz.tsinghua.edu.cn/info/1010/3302.htm",
+   "date": "2026-12-26",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "北京小汤山医院面向2027年应届毕业生（含社会人员）公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261225_5017296.html",
+   "date": "2026-12-25",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-26",
+   "extracted": {
+    "报名": "2027-01-08"
+   }
+  },
+  {
+   "title": "2026年房山区教育委员会所属事业单位公开招聘高层次教育人才的公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261225_5017267.html",
+   "date": "2026-12-25",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-26",
+   "extracted": {
+    "报名": "2027-01-04 至 2027-01-08"
+   }
+  },
   {
    "title": "诚聘英才｜百年名校顺德一中，公办事业编，职等你来！",
    "url": "https://career.nankai.edu.cn/correcruit/content/id/121081.html",
@@ -399,6 +480,17 @@
    "category": "私企/民企",
    "track": "私企外企",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "复旦大学2027年面向香港、澳门、台湾地区招收研究生简章",
+   "url": "https://gsao.fudan.edu.cn/4a/5a/c15015a805466/page.htm",
+   "date": "2026-12-21",
+   "source": "复旦大学研究生招生网",
+   "source_id": "fudan_yz",
+   "province": "上海",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-26"
   },
   {
    "title": "首都儿科研究所、首都医科大学附属首都儿童医学中心面向2027年应届毕业生公开招聘公告",
