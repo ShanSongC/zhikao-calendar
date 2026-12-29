@@ -1,7 +1,7 @@
 {
- "run_at": "2026-12-29T12:48:28+08:00",
- "new_total": 29,
- "detail_parsed": 20,
+ "run_at": "2026-12-30T03:00:37+08:00",
+ "new_total": 48,
+ "detail_parsed": 21,
  "sources": [
   {
    "id": "js",
@@ -16,7 +16,7 @@
    "name": "北京市人社局·人事考试与公开招聘",
    "ok": true,
    "found": 12,
-   "new": 0,
+   "new": 7,
    "error": null
   },
   {
@@ -28,11 +28,11 @@
    "error": "Error: HTTP 403"
   },
   {
-   "id": "ha",
-   "name": "河南人事考试网",
+   "id": "fj",
+   "name": "福建省人社厅·招考聘与事业单位",
    "ok": true,
-   "found": 8,
-   "new": 0,
+   "found": 33,
+   "new": 19,
    "error": null
   },
   {
@@ -44,6 +44,14 @@
    "error": null
   },
   {
+   "id": "hb",
+   "name": "湖北省人事考试网与省直事业单位",
+   "ok": true,
+   "found": 32,
+   "new": 9,
+   "error": null
+  },
+  {
    "id": "gx",
    "name": "广西人事考试网",
    "ok": false,
@@ -52,28 +60,12 @@
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "fj",
-   "name": "福建省人社厅·招考聘与事业单位",
-   "ok": true,
-   "found": 33,
-   "new": 16,
-   "error": null
-  },
-  {
    "id": "cq",
    "name": "重庆市人社局·人事考试",
    "ok": false,
    "found": 0,
    "new": 0,
    "error": "TypeError: fetch failed"
-  },
-  {
-   "id": "hb",
-   "name": "湖北省人事考试网与省直事业单位",
-   "ok": true,
-   "found": 32,
-   "new": 9,
-   "error": null
   },
   {
    "id": "sn",
@@ -88,7 +80,7 @@
    "name": "国务院国资委·央企招聘信息",
    "ok": true,
    "found": 30,
-   "new": 1,
+   "new": 0,
    "error": null
   },
   {
@@ -97,23 +89,15 @@
    "ok": false,
    "found": 0,
    "new": 0,
-   "error": "Error: HTTP 403"
-  },
-  {
-   "id": "ucas_admission",
-   "name": "中国科学院大学招生信息网",
-   "ok": true,
-   "found": 4,
-   "new": 0,
-   "error": null
+   "error": "TypeError: fetch failed"
   },
   {
    "id": "nankai_career",
    "name": "南开大学就业信息网·全国企业校招",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "TypeError: fetch failed"
+   "ok": true,
+   "found": 9,
+   "new": 2,
+   "error": null
   },
   {
    "id": "sysu_bus_career",
@@ -124,28 +108,52 @@
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "tsinghua_postdoc",
-   "name": "清华大学博士后网",
-   "ok": false,
-   "found": 0,
+   "id": "ucas_admission",
+   "name": "中国科学院大学招生信息网",
+   "ok": true,
+   "found": 4,
    "new": 0,
-   "error": "TypeError: fetch failed"
-  },
-  {
-   "id": "pku_hr",
-   "name": "北京大学人事部·教学科研岗招聘",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "TypeError: fetch failed"
+   "error": null
   },
   {
    "id": "tsinghua_yz",
    "name": "清华大学研究生招生网（博士与公告）",
+   "ok": true,
+   "found": 18,
+   "new": 0,
+   "error": null
+  },
+  {
+   "id": "tsinghua_postdoc",
+   "name": "清华大学博士后网",
+   "ok": true,
+   "found": 4,
+   "new": 0,
+   "error": null
+  },
+  {
+   "id": "pku_hr",
+   "name": "北京大学人事部·教学科研岗招聘",
+   "ok": true,
+   "found": 20,
+   "new": 0,
+   "error": null
+  },
+  {
+   "id": "pku_yz",
+   "name": "北京大学研究生招生网（博士招生）",
+   "ok": true,
+   "found": 18,
+   "new": 0,
+   "error": null
+  },
+  {
+   "id": "ha",
+   "name": "河南人事考试网",
    "ok": false,
    "found": 0,
    "new": 0,
-   "error": "TypeError: fetch failed"
+   "error": "AbortError: This operation was aborted"
   },
   {
    "id": "zju_yz",
@@ -162,14 +170,6 @@
    "found": 0,
    "new": 0,
    "error": "TypeError: fetch failed"
-  },
-  {
-   "id": "pku_yz",
-   "name": "北京大学研究生招生网（博士招生）",
-   "ok": true,
-   "found": 18,
-   "new": 0,
-   "error": null
   },
   {
    "id": "fudan_yz",
@@ -204,6 +204,14 @@
    "error": "TypeError: fetch failed"
   },
   {
+   "id": "sc",
+   "name": "四川人事考试网（招考通知）",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "AbortError: This operation was aborted"
+  },
+  {
    "id": "sysu_rc",
    "name": "中山大学人才招聘网（教职/博后/RA）",
    "ok": false,
@@ -222,18 +230,10 @@
   {
    "id": "hit_hr",
    "name": "哈尔滨工业大学人事处（博后/英才招聘）",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "TypeError: fetch failed"
-  },
-  {
-   "id": "sc",
-   "name": "四川人事考试网（招考通知）",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "AbortError: This operation was aborted"
+   "ok": true,
+   "found": 12,
+   "new": 8,
+   "error": null
   },
   {
    "id": "ln",
