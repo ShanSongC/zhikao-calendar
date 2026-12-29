@@ -1,7 +1,7 @@
 {
- "run_at": "2026-12-29T05:39:19+08:00",
- "new_total": 28,
- "detail_parsed": 19,
+ "run_at": "2026-12-29T12:48:28+08:00",
+ "new_total": 29,
+ "detail_parsed": 20,
  "sources": [
   {
    "id": "js",
@@ -20,20 +20,20 @@
    "error": null
   },
   {
-   "id": "ha",
-   "name": "河南人事考试网",
-   "ok": true,
-   "found": 8,
-   "new": 0,
-   "error": null
-  },
-  {
    "id": "sd",
    "name": "山东人事考试信息网",
    "ok": false,
    "found": 0,
    "new": 0,
    "error": "Error: HTTP 403"
+  },
+  {
+   "id": "ha",
+   "name": "河南人事考试网",
+   "ok": true,
+   "found": 8,
+   "new": 0,
+   "error": null
   },
   {
    "id": "gd",
@@ -44,20 +44,20 @@
    "error": null
   },
   {
-   "id": "fj",
-   "name": "福建省人社厅·招考聘与事业单位",
-   "ok": true,
-   "found": 33,
-   "new": 16,
-   "error": null
-  },
-  {
    "id": "gx",
    "name": "广西人事考试网",
    "ok": false,
    "found": 0,
    "new": 0,
    "error": "TypeError: fetch failed"
+  },
+  {
+   "id": "fj",
+   "name": "福建省人社厅·招考聘与事业单位",
+   "ok": true,
+   "found": 33,
+   "new": 16,
+   "error": null
   },
   {
    "id": "cq",
@@ -79,7 +79,7 @@
    "id": "sn",
    "name": "陕西人事考试网（通知公告）",
    "ok": true,
-   "found": 4,
+   "found": 3,
    "new": 0,
    "error": null
   },
@@ -88,7 +88,7 @@
    "name": "国务院国资委·央企招聘信息",
    "ok": true,
    "found": 30,
-   "new": 0,
+   "new": 1,
    "error": null
   },
   {
@@ -98,6 +98,14 @@
    "found": 0,
    "new": 0,
    "error": "Error: HTTP 403"
+  },
+  {
+   "id": "ucas_admission",
+   "name": "中国科学院大学招生信息网",
+   "ok": true,
+   "found": 4,
+   "new": 0,
+   "error": null
   },
   {
    "id": "nankai_career",
@@ -116,32 +124,24 @@
    "error": "TypeError: fetch failed"
   },
   {
-   "id": "ucas_admission",
-   "name": "中国科学院大学招生信息网",
-   "ok": true,
-   "found": 4,
-   "new": 0,
-   "error": null
-  },
-  {
    "id": "tsinghua_postdoc",
    "name": "清华大学博士后网",
-   "ok": true,
-   "found": 4,
+   "ok": false,
+   "found": 0,
    "new": 0,
-   "error": null
-  },
-  {
-   "id": "tsinghua_yz",
-   "name": "清华大学研究生招生网（博士与公告）",
-   "ok": true,
-   "found": 18,
-   "new": 0,
-   "error": null
+   "error": "TypeError: fetch failed"
   },
   {
    "id": "pku_hr",
    "name": "北京大学人事部·教学科研岗招聘",
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "TypeError: fetch failed"
+  },
+  {
+   "id": "tsinghua_yz",
+   "name": "清华大学研究生招生网（博士与公告）",
    "ok": false,
    "found": 0,
    "new": 0,
