@@ -1,6 +1,78 @@
 {
- "updated_at": "2026-12-30T11:39:45+08:00",
+ "updated_at": "2026-12-31T07:20:58+08:00",
  "items": [
+  {
+   "title": "北京老舍文学院公开招聘专业作家的公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261230_5029266.html",
+   "date": "2026-12-30",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-31",
+   "extracted": {
+    "报名": "2027-02-01"
+   }
+  },
+  {
+   "title": "首都医科大学附属北京同仁医院面向2027年应届毕业生（含社会人员）公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261230_5028452.html",
+   "date": "2026-12-30",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-31",
+   "extracted": {
+    "报名": "2027-01-09"
+   }
+  },
+  {
+   "title": "北京老年医院面向2027年应届毕业生公开招聘公告",
+   "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261230_5028033.html",
+   "date": "2026-12-30",
+   "source": "北京市人社局·人事考试与公开招聘",
+   "source_id": "bj",
+   "province": "北京",
+   "category": "医疗卫生",
+   "track": "体制内",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "2026年福州大学高层次教学科研人员招聘方案拟聘人选公示（十三）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202612/t20261230_7275918.htm",
+   "date": "2026-12-30",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "2026年福建师范大学公开招聘工作人员拟聘用人选公示（三）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202612/t20261230_7275917.htm",
+   "date": "2026-12-30",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "事业单位",
+   "track": "体制内",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "陕西省2026年从优秀村（社区）干部中考试录用乡镇（街道）机关公务员笔试成绩查询",
+   "url": "https://www.sxrsks.cn/website/news_show.aspx?id=8959",
+   "date": "2026-12-30",
+   "source": "陕西人事考试网（通知公告）",
+   "source_id": "sn",
+   "province": "陕西",
+   "category": "省考",
+   "track": "体制内",
+   "first_seen": "2026-12-31"
+  },
   {
    "title": "安东油田27届校招-全球化管理培训生项目Global Management Trainee",
    "url": "https://career.nankai.edu.cn/correcruit/content/id/121115.html",
