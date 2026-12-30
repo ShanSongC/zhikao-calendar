@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T03:00:37+08:00",
+ "updated_at": "2026-12-30T11:39:45+08:00",
  "items": [
   {
    "title": "安东油田27届校招-全球化管理培训生项目Global Management Trainee",
@@ -27,6 +27,75 @@
    "cohorts": [
     "28届(实习)"
    ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "2026年三明学院公开招聘高层次人才拟聘人员公示（十三）",
+   "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpgs/202612/t20261230_7275015.htm",
+   "date": "2026-12-30",
+   "source": "福建省人社厅·招考聘与事业单位",
+   "source_id": "fj",
+   "province": "福建",
+   "category": "高校教职",
+   "track": "高校科研",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "中国机械科学研究总院集团有限公司社会招聘公告",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36417246/content.html",
+   "date": "2026-12-30",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-30",
+   "extracted": {
+    "报名": "2027-01-29"
+   }
+  },
+  {
+   "title": "陕西飞机工业有限责任公司招聘2026年社会成熟人才",
+   "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36417350/content.html",
+   "date": "2026-12-30",
+   "source": "国务院国资委·央企招聘信息",
+   "source_id": "sasac",
+   "province": "全国",
+   "category": "央企",
+   "track": "央国企",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "关于“博士＋硕士”双学位项目试点设置的公示",
+   "url": "https://grawww.nju.edu.cn/04/db/c905a853211/page.htm",
+   "date": "2026-12-30",
+   "source": "南京大学研究生院招生通知",
+   "source_id": "nju_yz",
+   "province": "江苏",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "关于南京大学 2027 年“优质研究生生源”项目拟入选名单的公示",
+   "url": "https://grawww.nju.edu.cn/04/88/c905a853128/page.htm",
+   "date": "2026-12-30",
+   "source": "南京大学研究生院招生通知",
+   "source_id": "nju_yz",
+   "province": "江苏",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "关于南京大学 2026 年度研究生招生工作先进集体和先进个人拟入选名单的公示",
+   "url": "https://grawww.nju.edu.cn/04/87/c905a853127/page.htm",
+   "date": "2026-12-30",
+   "source": "南京大学研究生院招生通知",
+   "source_id": "nju_yz",
+   "province": "江苏",
+   "category": "博士招生",
+   "track": "高校科研",
    "first_seen": "2026-12-30"
   },
   {
