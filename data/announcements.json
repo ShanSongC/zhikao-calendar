@@ -1,6 +1,78 @@
 {
- "updated_at": "2026-12-31T11:48:40+08:00",
+ "updated_at": "2027-01-01T02:56:43+08:00",
  "items": [
+  {
+   "title": "电商独角兽-掌上先机 / 慧策 2027校园招聘",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121137.html",
+   "date": "2027-01-01",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "上海汇众2027届校园招聘",
+   "url": "https://career.nankai.edu.cn/correcruit/content/id/121135.html",
+   "date": "2027-01-01",
+   "source": "南开大学就业信息网·全国企业校招",
+   "source_id": "nankai_career",
+   "province": "全国",
+   "category": "私企/民企",
+   "track": "私企外企",
+   "cohorts": [
+    "27届"
+   ],
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "清华大学经济管理学院财经领军人才（非全日制）会计专业博士项目2027年博士研究生招生简章",
+   "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/c61d9956-3470-4ebe-a4a9-5610a3171a8f",
+   "date": "2027-01-01",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "清华大学美术学院设计领军人才（非全日制）专业博士项目2027年博士研究生招生简章",
+   "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/19166629-02b7-409b-b646-b4f1fc1f58bb",
+   "date": "2027-01-01",
+   "source": "清华大学研究生招生网（博士与公告）",
+   "source_id": "tsinghua_yz",
+   "province": "北京",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2027-01-01",
+   "extracted": {
+    "报名": "2026-11-30"
+   }
+  },
+  {
+   "title": "关于公示浙江大学2027年春季博士研究生拟录取名单的通知",
+   "url": "http://www.grs.zju.edu.cn/yjszs/2026/1231/c28499a3248010/page.htm",
+   "date": "2026-12-31",
+   "source": "浙江大学研究生招生网（博士最新通知）",
+   "source_id": "zju_yz",
+   "province": "浙江",
+   "category": "博士招生",
+   "track": "高校科研",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "中山大学公开招聘专职辅导员、党政管理人员启事",
+   "url": "https://rcb.sysu.edu.cn/article/765",
+   "date": "2026-12-31",
+   "source": "中山大学人才招聘网（教职/博后/RA）",
+   "source_id": "sysu_rc",
+   "province": "广东",
+   "category": "事业单位",
+   "track": "高校科研",
+   "first_seen": "2027-01-01"
+  },
   {
    "title": "心有山海，敢为先！ ——中建八局第二建设有限公司2027届校园招聘",
    "url": "https://career.nankai.edu.cn/correcruit/content/id/121132.html",
